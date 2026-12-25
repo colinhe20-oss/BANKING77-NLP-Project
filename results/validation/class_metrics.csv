@@ -1,0 +1,617 @@
+﻿run,code,display,label_id,label_name,n,correct,accuracy,f1,invalid
+B-G,01,activate my card,0,activate_my_card,16,16,1.0,0.18497109826589594,0
+B-G,02,age limit,1,age_limit,11,1,0.09090909090909091,0.08695652173913043,0
+B-G,03,apple pay or google pay,2,apple_pay_or_google_pay,13,5,0.38461538461538464,0.45454545454545453,0
+B-G,04,atm support,3,atm_support,9,1,0.1111111111111111,0.10526315789473684,0
+B-G,05,automatic top up,4,automatic_top_up,13,3,0.23076923076923078,0.08695652173913043,0
+B-G,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,2,0.11764705882352941,0.07692307692307693,0
+B-G,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,5,0.2777777777777778,0.2777777777777778,0
+B-G,08,beneficiary not allowed,7,beneficiary_not_allowed,16,0,0.0,0.0,0
+B-G,09,cancel transfer,8,cancel_transfer,16,6,0.375,0.41379310344827586,3
+B-G,10,card about to expire,9,card_about_to_expire,13,7,0.5384615384615384,0.5185185185185185,0
+B-G,11,card acceptance,10,card_acceptance,6,0,0.0,0.0,0
+B-G,12,card arrival,11,card_arrival,15,4,0.26666666666666666,0.23529411764705882,0
+B-G,13,card delivery estimate,12,card_delivery_estimate,11,4,0.36363636363636365,0.26666666666666666,0
+B-G,14,card linking,13,card_linking,14,0,0.0,0.0,0
+B-G,15,card not working,14,card_not_working,11,1,0.09090909090909091,0.16666666666666666,0
+B-G,16,card payment fee charged,15,card_payment_fee_charged,19,0,0.0,0.0,0
+B-G,17,card payment not recognised,16,card_payment_not_recognised,17,2,0.11764705882352941,0.2,0
+B-G,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,0,0.0,0.0,0
+B-G,19,card swallowed,18,card_swallowed,6,1,0.16666666666666666,0.2857142857142857,0
+B-G,20,cash withdrawal charge,19,cash_withdrawal_charge,18,0,0.0,0.0,0
+B-G,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,2,0.125,0.2222222222222222,0
+B-G,22,change pin,21,change_pin,12,8,0.6666666666666666,0.4,0
+B-G,23,compromised card,22,compromised_card,9,1,0.1111111111111111,0.2,0
+B-G,24,contactless not working,23,contactless_not_working,4,0,0.0,0.0,0
+B-G,25,country support,24,country_support,13,0,0.0,0.0,0
+B-G,26,declined card payment,25,declined_card_payment,15,0,0.0,0.0,0
+B-G,27,declined cash withdrawal,26,declined_cash_withdrawal,17,0,0.0,0.0,0
+B-G,28,declined transfer,27,declined_transfer,13,0,0.0,0.0,0
+B-G,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,0,0.0,0.0,0
+B-G,30,disposable card limits,29,disposable_card_limits,12,4,0.3333333333333333,0.5,0
+B-G,31,edit personal details,30,edit_personal_details,12,3,0.25,0.3333333333333333,0
+B-G,32,exchange charge,31,exchange_charge,12,0,0.0,0.0,0
+B-G,33,exchange rate,32,exchange_rate,11,0,0.0,0.0,0
+B-G,34,exchange via app,33,exchange_via_app,12,0,0.0,0.0,0
+B-G,35,extra charge on statement,34,extra_charge_on_statement,17,0,0.0,0.0,0
+B-G,36,failed transfer,35,failed_transfer,14,0,0.0,0.0,0
+B-G,37,fiat currency support,36,fiat_currency_support,13,0,0.0,0.0,0
+B-G,38,get disposable virtual card,37,get_disposable_virtual_card,10,0,0.0,0.0,0
+B-G,39,get physical card,38,get_physical_card,11,0,0.0,0.0,0
+B-G,40,getting spare card,39,getting_spare_card,13,0,0.0,0.0,0
+B-G,41,getting virtual card,40,getting_virtual_card,10,5,0.5,0.5,0
+B-G,42,lost or stolen card,41,lost_or_stolen_card,8,1,0.125,0.14285714285714285,0
+B-G,43,lost or stolen phone,42,lost_or_stolen_phone,12,0,0.0,0.0,0
+B-G,44,order physical card,43,order_physical_card,12,0,0.0,0.0,1
+B-G,45,passcode forgotten,44,passcode_forgotten,10,0,0.0,0.0,0
+B-G,46,pending card payment,45,pending_card_payment,16,0,0.0,0.0,0
+B-G,47,pending cash withdrawal,46,pending_cash_withdrawal,14,0,0.0,0.0,0
+B-G,48,pending top up,47,pending_top_up,15,0,0.0,0.0,0
+B-G,49,pending transfer,48,pending_transfer,15,0,0.0,0.0,0
+B-G,50,pin blocked,49,pin_blocked,11,0,0.0,0.0,0
+B-G,51,receiving money,50,receiving_money,10,1,0.1,0.019801980198019802,0
+B-G,52,Refund not showing up,51,Refund_not_showing_up,16,8,0.5,0.2222222222222222,0
+B-G,53,request refund,52,request_refund,17,9,0.5294117647058824,0.24,0
+B-G,54,reverted card payment?,53,reverted_card_payment?,16,2,0.125,0.10810810810810811,0
+B-G,55,supported cards and currencies,54,supported_cards_and_currencies,13,7,0.5384615384615384,0.09333333333333334,0
+B-G,56,terminate account,55,terminate_account,11,1,0.09090909090909091,0.07142857142857142,0
+B-G,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,2,0.18181818181818182,0.043010752688172046,0
+B-G,58,top up by card charge,57,top_up_by_card_charge,11,6,0.5454545454545454,0.5714285714285714,0
+B-G,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,3,0.2727272727272727,0.25,0
+B-G,60,top up failed,59,top_up_failed,14,2,0.14285714285714285,0.25,0
+B-G,61,top up limits,60,top_up_limits,10,0,0.0,0.0,0
+B-G,62,top up reverted,61,top_up_reverted,15,0,0.0,0.0,0
+B-G,63,topping up by card,62,topping_up_by_card,10,0,0.0,0.0,0
+B-G,64,transaction charged twice,63,transaction_charged_twice,17,8,0.47058823529411764,0.64,0
+B-G,65,transfer fee charged,64,transfer_fee_charged,17,0,0.0,0.0,0
+B-G,66,transfer into account,65,transfer_into_account,11,0,0.0,0.0,0
+B-G,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,0,0.0,0.0,0
+B-G,68,transfer timing,67,transfer_timing,13,0,0.0,0.0,0
+B-G,69,unable to verify identity,68,unable_to_verify_identity,10,0,0.0,0.0,0
+B-G,70,verify my identity,69,verify_my_identity,10,2,0.2,0.2857142857142857,0
+B-G,71,verify source of funds,70,verify_source_of_funds,11,0,0.0,0.0,0
+B-G,72,verify top up,71,verify_top_up,13,0,0.0,0.0,0
+B-G,73,virtual card not working,72,virtual_card_not_working,4,0,0.0,0.0,0
+B-G,74,visa or mastercard,73,visa_or_mastercard,13,1,0.07692307692307693,0.13333333333333333,0
+B-G,75,why verify identity,74,why_verify_identity,12,0,0.0,0.0,0
+B-G,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,0,0.0,0.0,0
+B-G,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,4,0.25,0.4,0
+B-P,01,activate my card,0,activate_my_card,16,16,1.0,0.21476510067114093,0
+B-P,02,age limit,1,age_limit,11,1,0.09090909090909091,0.10526315789473684,0
+B-P,03,apple pay or google pay,2,apple_pay_or_google_pay,13,5,0.38461538461538464,0.45454545454545453,0
+B-P,04,atm support,3,atm_support,9,0,0.0,0.0,0
+B-P,05,automatic top up,4,automatic_top_up,13,2,0.15384615384615385,0.06451612903225806,0
+B-P,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,2,0.11764705882352941,0.07272727272727272,0
+B-P,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,5,0.2777777777777778,0.25,0
+B-P,08,beneficiary not allowed,7,beneficiary_not_allowed,16,0,0.0,0.0,0
+B-P,09,cancel transfer,8,cancel_transfer,16,9,0.5625,0.5625,0
+B-P,10,card about to expire,9,card_about_to_expire,13,7,0.5384615384615384,0.45161290322580644,0
+B-P,11,card acceptance,10,card_acceptance,6,0,0.0,0.0,0
+B-P,12,card arrival,11,card_arrival,15,4,0.26666666666666666,0.24242424242424243,0
+B-P,13,card delivery estimate,12,card_delivery_estimate,11,4,0.36363636363636365,0.25806451612903225,0
+B-P,14,card linking,13,card_linking,14,0,0.0,0.0,0
+B-P,15,card not working,14,card_not_working,11,2,0.18181818181818182,0.3076923076923077,0
+B-P,16,card payment fee charged,15,card_payment_fee_charged,19,0,0.0,0.0,0
+B-P,17,card payment not recognised,16,card_payment_not_recognised,17,2,0.11764705882352941,0.2,0
+B-P,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,0,0.0,0.0,0
+B-P,19,card swallowed,18,card_swallowed,6,1,0.16666666666666666,0.2857142857142857,0
+B-P,20,cash withdrawal charge,19,cash_withdrawal_charge,18,0,0.0,0.0,0
+B-P,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,2,0.125,0.2222222222222222,0
+B-P,22,change pin,21,change_pin,12,8,0.6666666666666666,0.3902439024390244,0
+B-P,23,compromised card,22,compromised_card,9,1,0.1111111111111111,0.2,0
+B-P,24,contactless not working,23,contactless_not_working,4,0,0.0,0.0,0
+B-P,25,country support,24,country_support,13,0,0.0,0.0,0
+B-P,26,declined card payment,25,declined_card_payment,15,0,0.0,0.0,0
+B-P,27,declined cash withdrawal,26,declined_cash_withdrawal,17,0,0.0,0.0,0
+B-P,28,declined transfer,27,declined_transfer,13,0,0.0,0.0,0
+B-P,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,0,0.0,0.0,0
+B-P,30,disposable card limits,29,disposable_card_limits,12,3,0.25,0.4,0
+B-P,31,edit personal details,30,edit_personal_details,12,3,0.25,0.3333333333333333,0
+B-P,32,exchange charge,31,exchange_charge,12,0,0.0,0.0,0
+B-P,33,exchange rate,32,exchange_rate,11,0,0.0,0.0,0
+B-P,34,exchange via app,33,exchange_via_app,12,0,0.0,0.0,0
+B-P,35,extra charge on statement,34,extra_charge_on_statement,17,0,0.0,0.0,0
+B-P,36,failed transfer,35,failed_transfer,14,0,0.0,0.0,0
+B-P,37,fiat currency support,36,fiat_currency_support,13,0,0.0,0.0,0
+B-P,38,get disposable virtual card,37,get_disposable_virtual_card,10,0,0.0,0.0,0
+B-P,39,get physical card,38,get_physical_card,11,0,0.0,0.0,0
+B-P,40,getting spare card,39,getting_spare_card,13,0,0.0,0.0,0
+B-P,41,getting virtual card,40,getting_virtual_card,10,5,0.5,0.5,0
+B-P,42,lost or stolen card,41,lost_or_stolen_card,8,1,0.125,0.11764705882352941,0
+B-P,43,lost or stolen phone,42,lost_or_stolen_phone,12,0,0.0,0.0,0
+B-P,44,order physical card,43,order_physical_card,12,0,0.0,0.0,0
+B-P,45,passcode forgotten,44,passcode_forgotten,10,0,0.0,0.0,0
+B-P,46,pending card payment,45,pending_card_payment,16,0,0.0,0.0,0
+B-P,47,pending cash withdrawal,46,pending_cash_withdrawal,14,0,0.0,0.0,0
+B-P,48,pending top up,47,pending_top_up,15,0,0.0,0.0,0
+B-P,49,pending transfer,48,pending_transfer,15,0,0.0,0.0,0
+B-P,50,pin blocked,49,pin_blocked,11,0,0.0,0.0,0
+B-P,51,receiving money,50,receiving_money,10,2,0.2,0.030303030303030304,0
+B-P,52,Refund not showing up,51,Refund_not_showing_up,16,8,0.5,0.2191780821917808,0
+B-P,53,request refund,52,request_refund,17,9,0.5294117647058824,0.23684210526315788,0
+B-P,54,reverted card payment?,53,reverted_card_payment?,16,2,0.125,0.11428571428571428,0
+B-P,55,supported cards and currencies,54,supported_cards_and_currencies,13,7,0.5384615384615384,0.09929078014184398,0
+B-P,56,terminate account,55,terminate_account,11,1,0.09090909090909091,0.06896551724137931,0
+B-P,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,1,0.09090909090909091,0.021739130434782608,0
+B-P,58,top up by card charge,57,top_up_by_card_charge,11,6,0.5454545454545454,0.5454545454545454,0
+B-P,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,3,0.2727272727272727,0.25,0
+B-P,60,top up failed,59,top_up_failed,14,2,0.14285714285714285,0.25,0
+B-P,61,top up limits,60,top_up_limits,10,0,0.0,0.0,0
+B-P,62,top up reverted,61,top_up_reverted,15,0,0.0,0.0,0
+B-P,63,topping up by card,62,topping_up_by_card,10,0,0.0,0.0,0
+B-P,64,transaction charged twice,63,transaction_charged_twice,17,8,0.47058823529411764,0.64,0
+B-P,65,transfer fee charged,64,transfer_fee_charged,17,0,0.0,0.0,0
+B-P,66,transfer into account,65,transfer_into_account,11,0,0.0,0.0,0
+B-P,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,1,0.058823529411764705,0.07692307692307693,0
+B-P,68,transfer timing,67,transfer_timing,13,0,0.0,0.0,0
+B-P,69,unable to verify identity,68,unable_to_verify_identity,10,0,0.0,0.0,0
+B-P,70,verify my identity,69,verify_my_identity,10,1,0.1,0.15384615384615385,0
+B-P,71,verify source of funds,70,verify_source_of_funds,11,0,0.0,0.0,0
+B-P,72,verify top up,71,verify_top_up,13,0,0.0,0.0,0
+B-P,73,virtual card not working,72,virtual_card_not_working,4,0,0.0,0.0,0
+B-P,74,visa or mastercard,73,visa_or_mastercard,13,1,0.07692307692307693,0.13333333333333333,0
+B-P,75,why verify identity,74,why_verify_identity,12,1,0.08333333333333333,0.15384615384615385,0
+B-P,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,0,0.0,0.0,0
+B-P,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,4,0.25,0.4,0
+S-G,01,activate my card,0,activate_my_card,16,14,0.875,0.9032258064516129,0
+S-G,02,age limit,1,age_limit,11,10,0.9090909090909091,0.9523809523809523,0
+S-G,03,apple pay or google pay,2,apple_pay_or_google_pay,13,11,0.8461538461538461,0.88,0
+S-G,04,atm support,3,atm_support,9,2,0.2222222222222222,0.36363636363636365,0
+S-G,05,automatic top up,4,automatic_top_up,13,11,0.8461538461538461,0.8461538461538461,0
+S-G,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,8,0.47058823529411764,0.4444444444444444,0
+S-G,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,15,0.8333333333333334,0.7894736842105263,0
+S-G,08,beneficiary not allowed,7,beneficiary_not_allowed,16,12,0.75,0.7741935483870968,0
+S-G,09,cancel transfer,8,cancel_transfer,16,12,0.75,0.8,0
+S-G,10,card about to expire,9,card_about_to_expire,13,10,0.7692307692307693,0.8333333333333334,0
+S-G,11,card acceptance,10,card_acceptance,6,6,1.0,0.75,0
+S-G,12,card arrival,11,card_arrival,15,11,0.7333333333333333,0.6111111111111112,0
+S-G,13,card delivery estimate,12,card_delivery_estimate,11,7,0.6363636363636364,0.6666666666666666,0
+S-G,14,card linking,13,card_linking,14,10,0.7142857142857143,0.7692307692307693,0
+S-G,15,card not working,14,card_not_working,11,6,0.5454545454545454,0.7058823529411765,0
+S-G,16,card payment fee charged,15,card_payment_fee_charged,19,18,0.9473684210526315,0.75,0
+S-G,17,card payment not recognised,16,card_payment_not_recognised,17,15,0.8823529411764706,0.7894736842105263,0
+S-G,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,17,1.0,0.918918918918919,0
+S-G,19,card swallowed,18,card_swallowed,6,5,0.8333333333333334,0.8333333333333334,0
+S-G,20,cash withdrawal charge,19,cash_withdrawal_charge,18,17,0.9444444444444444,0.9714285714285714,0
+S-G,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,9,0.5625,0.6206896551724138,0
+S-G,22,change pin,21,change_pin,12,11,0.9166666666666666,0.9565217391304348,0
+S-G,23,compromised card,22,compromised_card,9,7,0.7777777777777778,0.7368421052631579,0
+S-G,24,contactless not working,23,contactless_not_working,4,4,1.0,1.0,0
+S-G,25,country support,24,country_support,13,10,0.7692307692307693,0.8695652173913043,0
+S-G,26,declined card payment,25,declined_card_payment,15,14,0.9333333333333333,0.7777777777777778,0
+S-G,27,declined cash withdrawal,26,declined_cash_withdrawal,17,16,0.9411764705882353,0.8205128205128205,0
+S-G,28,declined transfer,27,declined_transfer,13,11,0.8461538461538461,0.8461538461538461,0
+S-G,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,10,0.5555555555555556,0.6451612903225806,0
+S-G,30,disposable card limits,29,disposable_card_limits,12,10,0.8333333333333334,0.8695652173913043,0
+S-G,31,edit personal details,30,edit_personal_details,12,10,0.8333333333333334,0.8695652173913043,0
+S-G,32,exchange charge,31,exchange_charge,12,11,0.9166666666666666,0.9565217391304348,0
+S-G,33,exchange rate,32,exchange_rate,11,8,0.7272727272727273,0.7619047619047619,0
+S-G,34,exchange via app,33,exchange_via_app,12,9,0.75,0.72,0
+S-G,35,extra charge on statement,34,extra_charge_on_statement,17,14,0.8235294117647058,0.8235294117647058,0
+S-G,36,failed transfer,35,failed_transfer,14,7,0.5,0.6086956521739131,0
+S-G,37,fiat currency support,36,fiat_currency_support,13,12,0.9230769230769231,0.8275862068965517,0
+S-G,38,get disposable virtual card,37,get_disposable_virtual_card,10,9,0.9,0.8181818181818182,0
+S-G,39,get physical card,38,get_physical_card,11,6,0.5454545454545454,0.6,0
+S-G,40,getting spare card,39,getting_spare_card,13,11,0.8461538461538461,0.88,0
+S-G,41,getting virtual card,40,getting_virtual_card,10,9,0.9,0.8571428571428571,0
+S-G,42,lost or stolen card,41,lost_or_stolen_card,8,7,0.875,0.7,0
+S-G,43,lost or stolen phone,42,lost_or_stolen_phone,12,10,0.8333333333333334,0.8333333333333334,0
+S-G,44,order physical card,43,order_physical_card,12,6,0.5,0.6,0
+S-G,45,passcode forgotten,44,passcode_forgotten,10,10,1.0,0.8695652173913043,0
+S-G,46,pending card payment,45,pending_card_payment,16,13,0.8125,0.7878787878787878,0
+S-G,47,pending cash withdrawal,46,pending_cash_withdrawal,14,13,0.9285714285714286,0.8125,0
+S-G,48,pending top up,47,pending_top_up,15,10,0.6666666666666666,0.7692307692307693,0
+S-G,49,pending transfer,48,pending_transfer,15,7,0.4666666666666667,0.6086956521739131,0
+S-G,50,pin blocked,49,pin_blocked,11,9,0.8181818181818182,0.8181818181818182,0
+S-G,51,receiving money,50,receiving_money,10,8,0.8,0.7619047619047619,0
+S-G,52,Refund not showing up,51,Refund_not_showing_up,16,14,0.875,0.8484848484848485,0
+S-G,53,request refund,52,request_refund,17,14,0.8235294117647058,0.7,0
+S-G,54,reverted card payment?,53,reverted_card_payment?,16,9,0.5625,0.6,0
+S-G,55,supported cards and currencies,54,supported_cards_and_currencies,13,9,0.6923076923076923,0.75,0
+S-G,56,terminate account,55,terminate_account,11,11,1.0,1.0,0
+S-G,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,1,0.09090909090909091,0.15384615384615385,0
+S-G,58,top up by card charge,57,top_up_by_card_charge,11,10,0.9090909090909091,0.7142857142857143,0
+S-G,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,8,0.7272727272727273,0.8,0
+S-G,60,top up failed,59,top_up_failed,14,11,0.7857142857142857,0.7857142857142857,0
+S-G,61,top up limits,60,top_up_limits,10,10,1.0,1.0,0
+S-G,62,top up reverted,61,top_up_reverted,15,10,0.6666666666666666,0.6666666666666666,0
+S-G,63,topping up by card,62,topping_up_by_card,10,2,0.2,0.21052631578947367,0
+S-G,64,transaction charged twice,63,transaction_charged_twice,17,13,0.7647058823529411,0.8387096774193549,0
+S-G,65,transfer fee charged,64,transfer_fee_charged,17,9,0.5294117647058824,0.6206896551724138,0
+S-G,66,transfer into account,65,transfer_into_account,11,6,0.5454545454545454,0.6,0
+S-G,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,12,0.7058823529411765,0.5,0
+S-G,68,transfer timing,67,transfer_timing,13,10,0.7692307692307693,0.6451612903225806,0
+S-G,69,unable to verify identity,68,unable_to_verify_identity,10,6,0.6,0.7058823529411765,0
+S-G,70,verify my identity,69,verify_my_identity,10,9,0.9,0.8181818181818182,0
+S-G,71,verify source of funds,70,verify_source_of_funds,11,9,0.8181818181818182,0.9,0
+S-G,72,verify top up,71,verify_top_up,13,12,0.9230769230769231,0.96,0
+S-G,73,virtual card not working,72,virtual_card_not_working,4,3,0.75,0.8571428571428571,0
+S-G,74,visa or mastercard,73,visa_or_mastercard,13,11,0.8461538461538461,0.8148148148148148,0
+S-G,75,why verify identity,74,why_verify_identity,12,10,0.8333333333333334,0.8,0
+S-G,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,13,0.7222222222222222,0.7027027027027027,0
+S-G,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,10,0.625,0.7142857142857143,0
+S-P,01,activate my card,0,activate_my_card,16,14,0.875,0.9032258064516129,0
+S-P,02,age limit,1,age_limit,11,10,0.9090909090909091,0.9523809523809523,0
+S-P,03,apple pay or google pay,2,apple_pay_or_google_pay,13,11,0.8461538461538461,0.88,0
+S-P,04,atm support,3,atm_support,9,2,0.2222222222222222,0.36363636363636365,0
+S-P,05,automatic top up,4,automatic_top_up,13,12,0.9230769230769231,0.8275862068965517,0
+S-P,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,8,0.47058823529411764,0.47058823529411764,0
+S-P,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,15,0.8333333333333334,0.7894736842105263,0
+S-P,08,beneficiary not allowed,7,beneficiary_not_allowed,16,12,0.75,0.8,0
+S-P,09,cancel transfer,8,cancel_transfer,16,12,0.75,0.8275862068965517,0
+S-P,10,card about to expire,9,card_about_to_expire,13,10,0.7692307692307693,0.8333333333333334,0
+S-P,11,card acceptance,10,card_acceptance,6,6,1.0,0.75,0
+S-P,12,card arrival,11,card_arrival,15,11,0.7333333333333333,0.6111111111111112,0
+S-P,13,card delivery estimate,12,card_delivery_estimate,11,7,0.6363636363636364,0.6666666666666666,0
+S-P,14,card linking,13,card_linking,14,10,0.7142857142857143,0.8333333333333334,0
+S-P,15,card not working,14,card_not_working,11,6,0.5454545454545454,0.7058823529411765,0
+S-P,16,card payment fee charged,15,card_payment_fee_charged,19,18,0.9473684210526315,0.7659574468085106,0
+S-P,17,card payment not recognised,16,card_payment_not_recognised,17,16,0.9411764705882353,0.8,0
+S-P,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,17,1.0,0.918918918918919,0
+S-P,19,card swallowed,18,card_swallowed,6,5,0.8333333333333334,0.8333333333333334,0
+S-P,20,cash withdrawal charge,19,cash_withdrawal_charge,18,17,0.9444444444444444,0.9714285714285714,0
+S-P,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,8,0.5,0.5925925925925926,0
+S-P,22,change pin,21,change_pin,12,11,0.9166666666666666,0.9565217391304348,0
+S-P,23,compromised card,22,compromised_card,9,7,0.7777777777777778,0.7368421052631579,0
+S-P,24,contactless not working,23,contactless_not_working,4,4,1.0,1.0,0
+S-P,25,country support,24,country_support,13,10,0.7692307692307693,0.8695652173913043,0
+S-P,26,declined card payment,25,declined_card_payment,15,14,0.9333333333333333,0.8235294117647058,0
+S-P,27,declined cash withdrawal,26,declined_cash_withdrawal,17,16,0.9411764705882353,0.8648648648648649,0
+S-P,28,declined transfer,27,declined_transfer,13,11,0.8461538461538461,0.88,0
+S-P,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,10,0.5555555555555556,0.6896551724137931,0
+S-P,30,disposable card limits,29,disposable_card_limits,12,10,0.8333333333333334,0.8695652173913043,0
+S-P,31,edit personal details,30,edit_personal_details,12,10,0.8333333333333334,0.8695652173913043,0
+S-P,32,exchange charge,31,exchange_charge,12,11,0.9166666666666666,0.9565217391304348,0
+S-P,33,exchange rate,32,exchange_rate,11,8,0.7272727272727273,0.7619047619047619,0
+S-P,34,exchange via app,33,exchange_via_app,12,9,0.75,0.72,0
+S-P,35,extra charge on statement,34,extra_charge_on_statement,17,14,0.8235294117647058,0.8235294117647058,0
+S-P,36,failed transfer,35,failed_transfer,14,10,0.7142857142857143,0.7142857142857143,0
+S-P,37,fiat currency support,36,fiat_currency_support,13,12,0.9230769230769231,0.8,0
+S-P,38,get disposable virtual card,37,get_disposable_virtual_card,10,9,0.9,0.8181818181818182,0
+S-P,39,get physical card,38,get_physical_card,11,6,0.5454545454545454,0.6,0
+S-P,40,getting spare card,39,getting_spare_card,13,11,0.8461538461538461,0.88,0
+S-P,41,getting virtual card,40,getting_virtual_card,10,9,0.9,0.8571428571428571,0
+S-P,42,lost or stolen card,41,lost_or_stolen_card,8,7,0.875,0.7,0
+S-P,43,lost or stolen phone,42,lost_or_stolen_phone,12,10,0.8333333333333334,0.8333333333333334,0
+S-P,44,order physical card,43,order_physical_card,12,7,0.5833333333333334,0.6363636363636364,0
+S-P,45,passcode forgotten,44,passcode_forgotten,10,10,1.0,0.8695652173913043,0
+S-P,46,pending card payment,45,pending_card_payment,16,14,0.875,0.8235294117647058,0
+S-P,47,pending cash withdrawal,46,pending_cash_withdrawal,14,13,0.9285714285714286,0.7647058823529411,0
+S-P,48,pending top up,47,pending_top_up,15,10,0.6666666666666666,0.7407407407407407,0
+S-P,49,pending transfer,48,pending_transfer,15,7,0.4666666666666667,0.6086956521739131,0
+S-P,50,pin blocked,49,pin_blocked,11,9,0.8181818181818182,0.8181818181818182,0
+S-P,51,receiving money,50,receiving_money,10,8,0.8,0.7619047619047619,0
+S-P,52,Refund not showing up,51,Refund_not_showing_up,16,14,0.875,0.8484848484848485,0
+S-P,53,request refund,52,request_refund,17,14,0.8235294117647058,0.7368421052631579,0
+S-P,54,reverted card payment?,53,reverted_card_payment?,16,9,0.5625,0.6,0
+S-P,55,supported cards and currencies,54,supported_cards_and_currencies,13,9,0.6923076923076923,0.782608695652174,0
+S-P,56,terminate account,55,terminate_account,11,11,1.0,1.0,0
+S-P,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,1,0.09090909090909091,0.15384615384615385,0
+S-P,58,top up by card charge,57,top_up_by_card_charge,11,10,0.9090909090909091,0.7692307692307693,0
+S-P,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,8,0.7272727272727273,0.8,0
+S-P,60,top up failed,59,top_up_failed,14,10,0.7142857142857143,0.7692307692307693,0
+S-P,61,top up limits,60,top_up_limits,10,10,1.0,1.0,0
+S-P,62,top up reverted,61,top_up_reverted,15,10,0.6666666666666666,0.6666666666666666,0
+S-P,63,topping up by card,62,topping_up_by_card,10,2,0.2,0.2,0
+S-P,64,transaction charged twice,63,transaction_charged_twice,17,13,0.7647058823529411,0.8387096774193549,0
+S-P,65,transfer fee charged,64,transfer_fee_charged,17,9,0.5294117647058824,0.6206896551724138,0
+S-P,66,transfer into account,65,transfer_into_account,11,6,0.5454545454545454,0.6,0
+S-P,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,12,0.7058823529411765,0.5333333333333333,0
+S-P,68,transfer timing,67,transfer_timing,13,10,0.7692307692307693,0.6451612903225806,0
+S-P,69,unable to verify identity,68,unable_to_verify_identity,10,7,0.7,0.7777777777777778,0
+S-P,70,verify my identity,69,verify_my_identity,10,9,0.9,0.8181818181818182,0
+S-P,71,verify source of funds,70,verify_source_of_funds,11,11,1.0,1.0,0
+S-P,72,verify top up,71,verify_top_up,13,12,0.9230769230769231,0.96,0
+S-P,73,virtual card not working,72,virtual_card_not_working,4,3,0.75,0.8571428571428571,0
+S-P,74,visa or mastercard,73,visa_or_mastercard,13,11,0.8461538461538461,0.8148148148148148,0
+S-P,75,why verify identity,74,why_verify_identity,12,10,0.8333333333333334,0.8333333333333334,0
+S-P,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,14,0.7777777777777778,0.6666666666666666,0
+S-P,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,10,0.625,0.6896551724137931,0
+T-G,01,activate my card,0,activate_my_card,16,14,0.875,0.9032258064516129,0
+T-G,02,age limit,1,age_limit,11,11,1.0,1.0,0
+T-G,03,apple pay or google pay,2,apple_pay_or_google_pay,13,11,0.8461538461538461,0.88,0
+T-G,04,atm support,3,atm_support,9,2,0.2222222222222222,0.36363636363636365,0
+T-G,05,automatic top up,4,automatic_top_up,13,11,0.8461538461538461,0.8461538461538461,0
+T-G,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,7,0.4117647058823529,0.4,0
+T-G,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,15,0.8333333333333334,0.7692307692307693,0
+T-G,08,beneficiary not allowed,7,beneficiary_not_allowed,16,13,0.8125,0.8666666666666667,0
+T-G,09,cancel transfer,8,cancel_transfer,16,11,0.6875,0.7586206896551724,0
+T-G,10,card about to expire,9,card_about_to_expire,13,10,0.7692307692307693,0.8,0
+T-G,11,card acceptance,10,card_acceptance,6,6,1.0,0.8,0
+T-G,12,card arrival,11,card_arrival,15,12,0.8,0.6486486486486487,0
+T-G,13,card delivery estimate,12,card_delivery_estimate,11,6,0.5454545454545454,0.5714285714285714,0
+T-G,14,card linking,13,card_linking,14,10,0.7142857142857143,0.7407407407407407,0
+T-G,15,card not working,14,card_not_working,11,6,0.5454545454545454,0.7058823529411765,0
+T-G,16,card payment fee charged,15,card_payment_fee_charged,19,18,0.9473684210526315,0.75,0
+T-G,17,card payment not recognised,16,card_payment_not_recognised,17,16,0.9411764705882353,0.8205128205128205,0
+T-G,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,17,1.0,0.8947368421052632,0
+T-G,19,card swallowed,18,card_swallowed,6,5,0.8333333333333334,0.8333333333333334,0
+T-G,20,cash withdrawal charge,19,cash_withdrawal_charge,18,17,0.9444444444444444,0.918918918918919,0
+T-G,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,10,0.625,0.7142857142857143,0
+T-G,22,change pin,21,change_pin,12,11,0.9166666666666666,0.8461538461538461,0
+T-G,23,compromised card,22,compromised_card,9,7,0.7777777777777778,0.7368421052631579,0
+T-G,24,contactless not working,23,contactless_not_working,4,4,1.0,1.0,0
+T-G,25,country support,24,country_support,13,12,0.9230769230769231,0.96,0
+T-G,26,declined card payment,25,declined_card_payment,15,14,0.9333333333333333,0.8,0
+T-G,27,declined cash withdrawal,26,declined_cash_withdrawal,17,16,0.9411764705882353,0.8205128205128205,0
+T-G,28,declined transfer,27,declined_transfer,13,11,0.8461538461538461,0.8148148148148148,0
+T-G,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,11,0.6111111111111112,0.6470588235294118,0
+T-G,30,disposable card limits,29,disposable_card_limits,12,10,0.8333333333333334,0.9090909090909091,0
+T-G,31,edit personal details,30,edit_personal_details,12,10,0.8333333333333334,0.9090909090909091,0
+T-G,32,exchange charge,31,exchange_charge,12,12,1.0,1.0,0
+T-G,33,exchange rate,32,exchange_rate,11,9,0.8181818181818182,0.8181818181818182,0
+T-G,34,exchange via app,33,exchange_via_app,12,9,0.75,0.782608695652174,0
+T-G,35,extra charge on statement,34,extra_charge_on_statement,17,14,0.8235294117647058,0.8,0
+T-G,36,failed transfer,35,failed_transfer,14,6,0.42857142857142855,0.6,0
+T-G,37,fiat currency support,36,fiat_currency_support,13,12,0.9230769230769231,0.8888888888888888,0
+T-G,38,get disposable virtual card,37,get_disposable_virtual_card,10,9,0.9,0.8181818181818182,0
+T-G,39,get physical card,38,get_physical_card,11,8,0.7272727272727273,0.8,0
+T-G,40,getting spare card,39,getting_spare_card,13,12,0.9230769230769231,0.9230769230769231,0
+T-G,41,getting virtual card,40,getting_virtual_card,10,8,0.8,0.8,0
+T-G,42,lost or stolen card,41,lost_or_stolen_card,8,7,0.875,0.7368421052631579,0
+T-G,43,lost or stolen phone,42,lost_or_stolen_phone,12,10,0.8333333333333334,0.8333333333333334,0
+T-G,44,order physical card,43,order_physical_card,12,6,0.5,0.6666666666666666,0
+T-G,45,passcode forgotten,44,passcode_forgotten,10,10,1.0,0.8695652173913043,0
+T-G,46,pending card payment,45,pending_card_payment,16,14,0.875,0.8,0
+T-G,47,pending cash withdrawal,46,pending_cash_withdrawal,14,13,0.9285714285714286,0.896551724137931,0
+T-G,48,pending top up,47,pending_top_up,15,10,0.6666666666666666,0.7407407407407407,0
+T-G,49,pending transfer,48,pending_transfer,15,8,0.5333333333333333,0.6666666666666666,0
+T-G,50,pin blocked,49,pin_blocked,11,7,0.6363636363636364,0.7368421052631579,0
+T-G,51,receiving money,50,receiving_money,10,7,0.7,0.6666666666666666,0
+T-G,52,Refund not showing up,51,Refund_not_showing_up,16,13,0.8125,0.8125,0
+T-G,53,request refund,52,request_refund,17,14,0.8235294117647058,0.7368421052631579,0
+T-G,54,reverted card payment?,53,reverted_card_payment?,16,10,0.625,0.625,0
+T-G,55,supported cards and currencies,54,supported_cards_and_currencies,13,9,0.6923076923076923,0.75,0
+T-G,56,terminate account,55,terminate_account,11,11,1.0,1.0,0
+T-G,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,4,0.36363636363636365,0.5,0
+T-G,58,top up by card charge,57,top_up_by_card_charge,11,11,1.0,0.9166666666666666,0
+T-G,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,9,0.8181818181818182,0.8571428571428571,0
+T-G,60,top up failed,59,top_up_failed,14,9,0.6428571428571429,0.6428571428571429,0
+T-G,61,top up limits,60,top_up_limits,10,10,1.0,1.0,0
+T-G,62,top up reverted,61,top_up_reverted,15,10,0.6666666666666666,0.6666666666666666,0
+T-G,63,topping up by card,62,topping_up_by_card,10,2,0.2,0.19047619047619047,0
+T-G,64,transaction charged twice,63,transaction_charged_twice,17,13,0.7647058823529411,0.8666666666666667,0
+T-G,65,transfer fee charged,64,transfer_fee_charged,17,9,0.5294117647058824,0.6206896551724138,0
+T-G,66,transfer into account,65,transfer_into_account,11,6,0.5454545454545454,0.6,0
+T-G,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,12,0.7058823529411765,0.5217391304347826,0
+T-G,68,transfer timing,67,transfer_timing,13,10,0.7692307692307693,0.6451612903225806,0
+T-G,69,unable to verify identity,68,unable_to_verify_identity,10,6,0.6,0.75,0
+T-G,70,verify my identity,69,verify_my_identity,10,9,0.9,0.72,0
+T-G,71,verify source of funds,70,verify_source_of_funds,11,9,0.8181818181818182,0.9,0
+T-G,72,verify top up,71,verify_top_up,13,12,0.9230769230769231,0.96,0
+T-G,73,virtual card not working,72,virtual_card_not_working,4,3,0.75,0.8571428571428571,0
+T-G,74,visa or mastercard,73,visa_or_mastercard,13,11,0.8461538461538461,0.8148148148148148,0
+T-G,75,why verify identity,74,why_verify_identity,12,10,0.8333333333333334,0.8695652173913043,0
+T-G,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,14,0.7777777777777778,0.717948717948718,0
+T-G,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,10,0.625,0.7407407407407407,0
+T-P,01,activate my card,0,activate_my_card,16,14,0.875,0.9032258064516129,0
+T-P,02,age limit,1,age_limit,11,10,0.9090909090909091,0.9523809523809523,0
+T-P,03,apple pay or google pay,2,apple_pay_or_google_pay,13,11,0.8461538461538461,0.88,0
+T-P,04,atm support,3,atm_support,9,2,0.2222222222222222,0.36363636363636365,0
+T-P,05,automatic top up,4,automatic_top_up,13,12,0.9230769230769231,0.8888888888888888,0
+T-P,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,7,0.4117647058823529,0.3888888888888889,0
+T-P,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,15,0.8333333333333334,0.7692307692307693,0
+T-P,08,beneficiary not allowed,7,beneficiary_not_allowed,16,13,0.8125,0.8666666666666667,0
+T-P,09,cancel transfer,8,cancel_transfer,16,11,0.6875,0.7586206896551724,0
+T-P,10,card about to expire,9,card_about_to_expire,13,10,0.7692307692307693,0.8,0
+T-P,11,card acceptance,10,card_acceptance,6,6,1.0,0.8,0
+T-P,12,card arrival,11,card_arrival,15,12,0.8,0.6486486486486487,0
+T-P,13,card delivery estimate,12,card_delivery_estimate,11,6,0.5454545454545454,0.631578947368421,0
+T-P,14,card linking,13,card_linking,14,10,0.7142857142857143,0.7692307692307693,0
+T-P,15,card not working,14,card_not_working,11,6,0.5454545454545454,0.7058823529411765,0
+T-P,16,card payment fee charged,15,card_payment_fee_charged,19,18,0.9473684210526315,0.782608695652174,0
+T-P,17,card payment not recognised,16,card_payment_not_recognised,17,15,0.8823529411764706,0.7692307692307693,0
+T-P,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,17,1.0,0.8947368421052632,0
+T-P,19,card swallowed,18,card_swallowed,6,6,1.0,0.9230769230769231,0
+T-P,20,cash withdrawal charge,19,cash_withdrawal_charge,18,17,0.9444444444444444,0.9444444444444444,0
+T-P,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,9,0.5625,0.6666666666666666,0
+T-P,22,change pin,21,change_pin,12,11,0.9166666666666666,0.8461538461538461,0
+T-P,23,compromised card,22,compromised_card,9,7,0.7777777777777778,0.7368421052631579,0
+T-P,24,contactless not working,23,contactless_not_working,4,4,1.0,1.0,0
+T-P,25,country support,24,country_support,13,11,0.8461538461538461,0.9166666666666666,0
+T-P,26,declined card payment,25,declined_card_payment,15,14,0.9333333333333333,0.8,0
+T-P,27,declined cash withdrawal,26,declined_cash_withdrawal,17,16,0.9411764705882353,0.8421052631578947,0
+T-P,28,declined transfer,27,declined_transfer,13,11,0.8461538461538461,0.8148148148148148,0
+T-P,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,11,0.6111111111111112,0.6875,0
+T-P,30,disposable card limits,29,disposable_card_limits,12,10,0.8333333333333334,0.9090909090909091,0
+T-P,31,edit personal details,30,edit_personal_details,12,10,0.8333333333333334,0.9090909090909091,0
+T-P,32,exchange charge,31,exchange_charge,12,12,1.0,1.0,0
+T-P,33,exchange rate,32,exchange_rate,11,9,0.8181818181818182,0.8571428571428571,0
+T-P,34,exchange via app,33,exchange_via_app,12,9,0.75,0.75,0
+T-P,35,extra charge on statement,34,extra_charge_on_statement,17,14,0.8235294117647058,0.7777777777777778,0
+T-P,36,failed transfer,35,failed_transfer,14,8,0.5714285714285714,0.7272727272727273,0
+T-P,37,fiat currency support,36,fiat_currency_support,13,12,0.9230769230769231,0.8275862068965517,0
+T-P,38,get disposable virtual card,37,get_disposable_virtual_card,10,9,0.9,0.782608695652174,0
+T-P,39,get physical card,38,get_physical_card,11,8,0.7272727272727273,0.8,0
+T-P,40,getting spare card,39,getting_spare_card,13,12,0.9230769230769231,0.8571428571428571,0
+T-P,41,getting virtual card,40,getting_virtual_card,10,8,0.8,0.8,0
+T-P,42,lost or stolen card,41,lost_or_stolen_card,8,7,0.875,0.7368421052631579,0
+T-P,43,lost or stolen phone,42,lost_or_stolen_phone,12,10,0.8333333333333334,0.8333333333333334,0
+T-P,44,order physical card,43,order_physical_card,12,6,0.5,0.631578947368421,0
+T-P,45,passcode forgotten,44,passcode_forgotten,10,10,1.0,0.8695652173913043,0
+T-P,46,pending card payment,45,pending_card_payment,16,14,0.875,0.8,0
+T-P,47,pending cash withdrawal,46,pending_cash_withdrawal,14,13,0.9285714285714286,0.8666666666666667,0
+T-P,48,pending top up,47,pending_top_up,15,10,0.6666666666666666,0.7407407407407407,0
+T-P,49,pending transfer,48,pending_transfer,15,7,0.4666666666666667,0.6086956521739131,0
+T-P,50,pin blocked,49,pin_blocked,11,8,0.7272727272727273,0.8,0
+T-P,51,receiving money,50,receiving_money,10,7,0.7,0.6363636363636364,0
+T-P,52,Refund not showing up,51,Refund_not_showing_up,16,13,0.8125,0.8387096774193549,0
+T-P,53,request refund,52,request_refund,17,14,0.8235294117647058,0.7368421052631579,0
+T-P,54,reverted card payment?,53,reverted_card_payment?,16,10,0.625,0.625,0
+T-P,55,supported cards and currencies,54,supported_cards_and_currencies,13,8,0.6153846153846154,0.6956521739130435,0
+T-P,56,terminate account,55,terminate_account,11,11,1.0,1.0,0
+T-P,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,4,0.36363636363636365,0.5,0
+T-P,58,top up by card charge,57,top_up_by_card_charge,11,10,0.9090909090909091,0.8695652173913043,0
+T-P,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,9,0.8181818181818182,0.8181818181818182,0
+T-P,60,top up failed,59,top_up_failed,14,9,0.6428571428571429,0.6923076923076923,0
+T-P,61,top up limits,60,top_up_limits,10,10,1.0,1.0,0
+T-P,62,top up reverted,61,top_up_reverted,15,10,0.6666666666666666,0.6666666666666666,0
+T-P,63,topping up by card,62,topping_up_by_card,10,2,0.2,0.18181818181818182,0
+T-P,64,transaction charged twice,63,transaction_charged_twice,17,13,0.7647058823529411,0.8666666666666667,0
+T-P,65,transfer fee charged,64,transfer_fee_charged,17,9,0.5294117647058824,0.6206896551724138,0
+T-P,66,transfer into account,65,transfer_into_account,11,6,0.5454545454545454,0.6,0
+T-P,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,12,0.7058823529411765,0.5581395348837209,0
+T-P,68,transfer timing,67,transfer_timing,13,10,0.7692307692307693,0.6666666666666666,0
+T-P,69,unable to verify identity,68,unable_to_verify_identity,10,6,0.6,0.7058823529411765,0
+T-P,70,verify my identity,69,verify_my_identity,10,9,0.9,0.75,0
+T-P,71,verify source of funds,70,verify_source_of_funds,11,10,0.9090909090909091,0.9523809523809523,0
+T-P,72,verify top up,71,verify_top_up,13,12,0.9230769230769231,0.96,0
+T-P,73,virtual card not working,72,virtual_card_not_working,4,3,0.75,0.8571428571428571,0
+T-P,74,visa or mastercard,73,visa_or_mastercard,13,11,0.8461538461538461,0.8148148148148148,0
+T-P,75,why verify identity,74,why_verify_identity,12,10,0.8333333333333334,0.8695652173913043,0
+T-P,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,14,0.7777777777777778,0.6829268292682927,0
+T-P,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,11,0.6875,0.7586206896551724,0
+H-G,01,activate my card,0,activate_my_card,16,14,0.875,0.9032258064516129,0
+H-G,02,age limit,1,age_limit,11,11,1.0,0.9565217391304348,0
+H-G,03,apple pay or google pay,2,apple_pay_or_google_pay,13,11,0.8461538461538461,0.9166666666666666,0
+H-G,04,atm support,3,atm_support,9,2,0.2222222222222222,0.36363636363636365,0
+H-G,05,automatic top up,4,automatic_top_up,13,11,0.8461538461538461,0.9166666666666666,0
+H-G,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,6,0.35294117647058826,0.42857142857142855,0
+H-G,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,15,0.8333333333333334,0.7692307692307693,0
+H-G,08,beneficiary not allowed,7,beneficiary_not_allowed,16,12,0.75,0.8275862068965517,0
+H-G,09,cancel transfer,8,cancel_transfer,16,10,0.625,0.7142857142857143,0
+H-G,10,card about to expire,9,card_about_to_expire,13,10,0.7692307692307693,0.8,0
+H-G,11,card acceptance,10,card_acceptance,6,6,1.0,0.8,0
+H-G,12,card arrival,11,card_arrival,15,11,0.7333333333333333,0.6111111111111112,0
+H-G,13,card delivery estimate,12,card_delivery_estimate,11,6,0.5454545454545454,0.6,0
+H-G,14,card linking,13,card_linking,14,9,0.6428571428571429,0.6428571428571429,0
+H-G,15,card not working,14,card_not_working,11,6,0.5454545454545454,0.7058823529411765,0
+H-G,16,card payment fee charged,15,card_payment_fee_charged,19,18,0.9473684210526315,0.75,0
+H-G,17,card payment not recognised,16,card_payment_not_recognised,17,16,0.9411764705882353,0.7804878048780488,0
+H-G,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,17,1.0,0.8947368421052632,0
+H-G,19,card swallowed,18,card_swallowed,6,4,0.6666666666666666,0.7272727272727273,0
+H-G,20,cash withdrawal charge,19,cash_withdrawal_charge,18,17,0.9444444444444444,0.9444444444444444,0
+H-G,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,11,0.6875,0.7096774193548387,0
+H-G,22,change pin,21,change_pin,12,11,0.9166666666666666,0.9166666666666666,0
+H-G,23,compromised card,22,compromised_card,9,7,0.7777777777777778,0.7368421052631579,0
+H-G,24,contactless not working,23,contactless_not_working,4,4,1.0,1.0,0
+H-G,25,country support,24,country_support,13,11,0.8461538461538461,0.9166666666666666,0
+H-G,26,declined card payment,25,declined_card_payment,15,14,0.9333333333333333,0.8,0
+H-G,27,declined cash withdrawal,26,declined_cash_withdrawal,17,16,0.9411764705882353,0.8205128205128205,0
+H-G,28,declined transfer,27,declined_transfer,13,11,0.8461538461538461,0.8461538461538461,0
+H-G,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,10,0.5555555555555556,0.625,0
+H-G,30,disposable card limits,29,disposable_card_limits,12,11,0.9166666666666666,0.9166666666666666,0
+H-G,31,edit personal details,30,edit_personal_details,12,10,0.8333333333333334,0.9090909090909091,0
+H-G,32,exchange charge,31,exchange_charge,12,12,1.0,1.0,0
+H-G,33,exchange rate,32,exchange_rate,11,9,0.8181818181818182,0.8181818181818182,0
+H-G,34,exchange via app,33,exchange_via_app,12,9,0.75,0.8181818181818182,0
+H-G,35,extra charge on statement,34,extra_charge_on_statement,17,14,0.8235294117647058,0.8235294117647058,0
+H-G,36,failed transfer,35,failed_transfer,14,8,0.5714285714285714,0.6956521739130435,0
+H-G,37,fiat currency support,36,fiat_currency_support,13,10,0.7692307692307693,0.7692307692307693,0
+H-G,38,get disposable virtual card,37,get_disposable_virtual_card,10,9,0.9,0.8571428571428571,0
+H-G,39,get physical card,38,get_physical_card,11,8,0.7272727272727273,0.7619047619047619,0
+H-G,40,getting spare card,39,getting_spare_card,13,11,0.8461538461538461,0.88,0
+H-G,41,getting virtual card,40,getting_virtual_card,10,8,0.8,0.8,0
+H-G,42,lost or stolen card,41,lost_or_stolen_card,8,7,0.875,0.7,0
+H-G,43,lost or stolen phone,42,lost_or_stolen_phone,12,10,0.8333333333333334,0.8,0
+H-G,44,order physical card,43,order_physical_card,12,6,0.5,0.631578947368421,0
+H-G,45,passcode forgotten,44,passcode_forgotten,10,10,1.0,0.9090909090909091,0
+H-G,46,pending card payment,45,pending_card_payment,16,14,0.875,0.8235294117647058,0
+H-G,47,pending cash withdrawal,46,pending_cash_withdrawal,14,13,0.9285714285714286,0.8125,0
+H-G,48,pending top up,47,pending_top_up,15,10,0.6666666666666666,0.8,0
+H-G,49,pending transfer,48,pending_transfer,15,7,0.4666666666666667,0.6086956521739131,0
+H-G,50,pin blocked,49,pin_blocked,11,8,0.7272727272727273,0.8,0
+H-G,51,receiving money,50,receiving_money,10,8,0.8,0.6956521739130435,0
+H-G,52,Refund not showing up,51,Refund_not_showing_up,16,13,0.8125,0.7878787878787878,0
+H-G,53,request refund,52,request_refund,17,14,0.8235294117647058,0.6829268292682927,0
+H-G,54,reverted card payment?,53,reverted_card_payment?,16,8,0.5,0.5161290322580645,0
+H-G,55,supported cards and currencies,54,supported_cards_and_currencies,13,9,0.6923076923076923,0.6666666666666666,0
+H-G,56,terminate account,55,terminate_account,11,11,1.0,0.9565217391304348,0
+H-G,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,1,0.09090909090909091,0.15384615384615385,0
+H-G,58,top up by card charge,57,top_up_by_card_charge,11,10,0.9090909090909091,0.7142857142857143,0
+H-G,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,9,0.8181818181818182,0.9,0
+H-G,60,top up failed,59,top_up_failed,14,11,0.7857142857142857,0.7096774193548387,0
+H-G,61,top up limits,60,top_up_limits,10,10,1.0,1.0,0
+H-G,62,top up reverted,61,top_up_reverted,15,9,0.6,0.6,0
+H-G,63,topping up by card,62,topping_up_by_card,10,2,0.2,0.23529411764705882,0
+H-G,64,transaction charged twice,63,transaction_charged_twice,17,13,0.7647058823529411,0.8666666666666667,0
+H-G,65,transfer fee charged,64,transfer_fee_charged,17,9,0.5294117647058824,0.6,0
+H-G,66,transfer into account,65,transfer_into_account,11,8,0.7272727272727273,0.7272727272727273,0
+H-G,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,11,0.6470588235294118,0.43137254901960786,0
+H-G,68,transfer timing,67,transfer_timing,13,8,0.6153846153846154,0.5517241379310345,0
+H-G,69,unable to verify identity,68,unable_to_verify_identity,10,6,0.6,0.7058823529411765,0
+H-G,70,verify my identity,69,verify_my_identity,10,9,0.9,0.75,0
+H-G,71,verify source of funds,70,verify_source_of_funds,11,10,0.9090909090909091,0.9523809523809523,0
+H-G,72,verify top up,71,verify_top_up,13,12,0.9230769230769231,0.96,0
+H-G,73,virtual card not working,72,virtual_card_not_working,4,3,0.75,0.8571428571428571,0
+H-G,74,visa or mastercard,73,visa_or_mastercard,13,11,0.8461538461538461,0.8148148148148148,0
+H-G,75,why verify identity,74,why_verify_identity,12,10,0.8333333333333334,0.8695652173913043,0
+H-G,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,14,0.7777777777777778,0.7777777777777778,0
+H-G,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,10,0.625,0.7407407407407407,0
+H-P,01,activate my card,0,activate_my_card,16,14,0.875,0.9032258064516129,0
+H-P,02,age limit,1,age_limit,11,11,1.0,0.9565217391304348,0
+H-P,03,apple pay or google pay,2,apple_pay_or_google_pay,13,11,0.8461538461538461,0.9166666666666666,0
+H-P,04,atm support,3,atm_support,9,2,0.2222222222222222,0.36363636363636365,0
+H-P,05,automatic top up,4,automatic_top_up,13,12,0.9230769230769231,0.96,0
+H-P,06,balance not updated after bank transfer,5,balance_not_updated_after_bank_transfer,17,5,0.29411764705882354,0.3448275862068966,0
+H-P,07,balance not updated after cheque or cash deposit,6,balance_not_updated_after_cheque_or_cash_deposit,18,15,0.8333333333333334,0.7692307692307693,0
+H-P,08,beneficiary not allowed,7,beneficiary_not_allowed,16,12,0.75,0.8275862068965517,0
+H-P,09,cancel transfer,8,cancel_transfer,16,10,0.625,0.7142857142857143,0
+H-P,10,card about to expire,9,card_about_to_expire,13,10,0.7692307692307693,0.8,0
+H-P,11,card acceptance,10,card_acceptance,6,6,1.0,0.8,0
+H-P,12,card arrival,11,card_arrival,15,11,0.7333333333333333,0.6111111111111112,0
+H-P,13,card delivery estimate,12,card_delivery_estimate,11,6,0.5454545454545454,0.6,0
+H-P,14,card linking,13,card_linking,14,9,0.6428571428571429,0.6428571428571429,0
+H-P,15,card not working,14,card_not_working,11,6,0.5454545454545454,0.7058823529411765,0
+H-P,16,card payment fee charged,15,card_payment_fee_charged,19,18,0.9473684210526315,0.7659574468085106,0
+H-P,17,card payment not recognised,16,card_payment_not_recognised,17,15,0.8823529411764706,0.75,0
+H-P,18,card payment wrong exchange rate,17,card_payment_wrong_exchange_rate,17,17,1.0,0.8947368421052632,0
+H-P,19,card swallowed,18,card_swallowed,6,4,0.6666666666666666,0.7272727272727273,0
+H-P,20,cash withdrawal charge,19,cash_withdrawal_charge,18,17,0.9444444444444444,0.9444444444444444,0
+H-P,21,cash withdrawal not recognised,20,cash_withdrawal_not_recognised,16,11,0.6875,0.7333333333333333,0
+H-P,22,change pin,21,change_pin,12,11,0.9166666666666666,0.9166666666666666,0
+H-P,23,compromised card,22,compromised_card,9,7,0.7777777777777778,0.7368421052631579,0
+H-P,24,contactless not working,23,contactless_not_working,4,4,1.0,1.0,0
+H-P,25,country support,24,country_support,13,11,0.8461538461538461,0.9166666666666666,0
+H-P,26,declined card payment,25,declined_card_payment,15,14,0.9333333333333333,0.8,0
+H-P,27,declined cash withdrawal,26,declined_cash_withdrawal,17,16,0.9411764705882353,0.8205128205128205,0
+H-P,28,declined transfer,27,declined_transfer,13,11,0.8461538461538461,0.8461538461538461,0
+H-P,29,direct debit payment not recognised,28,direct_debit_payment_not_recognised,18,10,0.5555555555555556,0.6451612903225806,0
+H-P,30,disposable card limits,29,disposable_card_limits,12,11,0.9166666666666666,0.9166666666666666,0
+H-P,31,edit personal details,30,edit_personal_details,12,10,0.8333333333333334,0.9090909090909091,0
+H-P,32,exchange charge,31,exchange_charge,12,12,1.0,1.0,0
+H-P,33,exchange rate,32,exchange_rate,11,9,0.8181818181818182,0.8181818181818182,0
+H-P,34,exchange via app,33,exchange_via_app,12,9,0.75,0.75,0
+H-P,35,extra charge on statement,34,extra_charge_on_statement,17,14,0.8235294117647058,0.7777777777777778,0
+H-P,36,failed transfer,35,failed_transfer,14,9,0.6428571428571429,0.75,0
+H-P,37,fiat currency support,36,fiat_currency_support,13,10,0.7692307692307693,0.7692307692307693,0
+H-P,38,get disposable virtual card,37,get_disposable_virtual_card,10,9,0.9,0.8571428571428571,0
+H-P,39,get physical card,38,get_physical_card,11,8,0.7272727272727273,0.7619047619047619,0
+H-P,40,getting spare card,39,getting_spare_card,13,11,0.8461538461538461,0.88,0
+H-P,41,getting virtual card,40,getting_virtual_card,10,8,0.8,0.8,0
+H-P,42,lost or stolen card,41,lost_or_stolen_card,8,7,0.875,0.7,0
+H-P,43,lost or stolen phone,42,lost_or_stolen_phone,12,10,0.8333333333333334,0.8,0
+H-P,44,order physical card,43,order_physical_card,12,6,0.5,0.631578947368421,0
+H-P,45,passcode forgotten,44,passcode_forgotten,10,10,1.0,0.9090909090909091,0
+H-P,46,pending card payment,45,pending_card_payment,16,14,0.875,0.8235294117647058,0
+H-P,47,pending cash withdrawal,46,pending_cash_withdrawal,14,13,0.9285714285714286,0.7878787878787878,0
+H-P,48,pending top up,47,pending_top_up,15,10,0.6666666666666666,0.8,0
+H-P,49,pending transfer,48,pending_transfer,15,7,0.4666666666666667,0.6086956521739131,0
+H-P,50,pin blocked,49,pin_blocked,11,8,0.7272727272727273,0.8,0
+H-P,51,receiving money,50,receiving_money,10,8,0.8,0.6956521739130435,0
+H-P,52,Refund not showing up,51,Refund_not_showing_up,16,13,0.8125,0.8125,0
+H-P,53,request refund,52,request_refund,17,14,0.8235294117647058,0.7,0
+H-P,54,reverted card payment?,53,reverted_card_payment?,16,9,0.5625,0.5625,0
+H-P,55,supported cards and currencies,54,supported_cards_and_currencies,13,9,0.6923076923076923,0.6666666666666666,0
+H-P,56,terminate account,55,terminate_account,11,11,1.0,0.9565217391304348,0
+H-P,57,top up by bank transfer charge,56,top_up_by_bank_transfer_charge,11,2,0.18181818181818182,0.2857142857142857,0
+H-P,58,top up by card charge,57,top_up_by_card_charge,11,10,0.9090909090909091,0.8333333333333334,0
+H-P,59,top up by cash or cheque,58,top_up_by_cash_or_cheque,11,9,0.8181818181818182,0.9,0
+H-P,60,top up failed,59,top_up_failed,14,11,0.7857142857142857,0.7333333333333333,0
+H-P,61,top up limits,60,top_up_limits,10,10,1.0,1.0,0
+H-P,62,top up reverted,61,top_up_reverted,15,9,0.6,0.6,0
+H-P,63,topping up by card,62,topping_up_by_card,10,3,0.3,0.3157894736842105,0
+H-P,64,transaction charged twice,63,transaction_charged_twice,17,13,0.7647058823529411,0.8666666666666667,0
+H-P,65,transfer fee charged,64,transfer_fee_charged,17,9,0.5294117647058824,0.6,0
+H-P,66,transfer into account,65,transfer_into_account,11,8,0.7272727272727273,0.7272727272727273,0
+H-P,67,transfer not received by recipient,66,transfer_not_received_by_recipient,17,11,0.6470588235294118,0.4583333333333333,0
+H-P,68,transfer timing,67,transfer_timing,13,8,0.6153846153846154,0.5517241379310345,0
+H-P,69,unable to verify identity,68,unable_to_verify_identity,10,6,0.6,0.7058823529411765,0
+H-P,70,verify my identity,69,verify_my_identity,10,9,0.9,0.75,0
+H-P,71,verify source of funds,70,verify_source_of_funds,11,10,0.9090909090909091,0.9523809523809523,0
+H-P,72,verify top up,71,verify_top_up,13,12,0.9230769230769231,0.96,0
+H-P,73,virtual card not working,72,virtual_card_not_working,4,2,0.5,0.6666666666666666,0
+H-P,74,visa or mastercard,73,visa_or_mastercard,13,11,0.8461538461538461,0.8148148148148148,0
+H-P,75,why verify identity,74,why_verify_identity,12,10,0.8333333333333334,0.8695652173913043,0
+H-P,76,wrong amount of cash received,75,wrong_amount_of_cash_received,18,14,0.7777777777777778,0.7368421052631579,0
+H-P,77,wrong exchange rate for cash withdrawal,76,wrong_exchange_rate_for_cash_withdrawal,16,10,0.625,0.7142857142857143,0

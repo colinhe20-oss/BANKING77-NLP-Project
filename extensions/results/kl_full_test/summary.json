@@ -1,0 +1,245 @@
+{
+  "HN_C": {
+    "adapter_sha256": "ddd207c59f38bc07d0758d0566302af2aa9f8926dfe78ec009512967e962eaa8",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.566454674105438,
+      2.4317028914772796,
+      0.000275980806240425
+    ],
+    "mean_total_kl": 4.9984335463889575,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.615547040938395,
+    "p95_total_kl": 11.711033880268989,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/HN_C.jsonl",
+    "records_sha256": "6d365d0f6ec962f58ca734165203168147e30d56647a58a3d76ba9be6176c0e5",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "HN_F": {
+    "adapter_sha256": "ee6505c24c3fa7269a7998ff7716ebe5fdf23f5fc41cd123667a884e21bb6bcc",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.4413162601797413,
+      2.376502566210467,
+      0.0008149877763447545
+    ],
+    "mean_total_kl": 4.818633814166553,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.380971693801257,
+    "p95_total_kl": 11.395045264916734,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/HN_F.jsonl",
+    "records_sha256": "c1d470d8df15b371127fcee6be0fc36941b90493d1418d4d707a8216edb9ab89",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "HN_M": {
+    "adapter_sha256": "546bd58bda512845a75061ceb1d72606ff829b09c8d0d053cbaffdae44679ce4",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.5319030871275987,
+      2.36831619078261,
+      0.0005409025049647862
+    ],
+    "mean_total_kl": 4.9007601804151735,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.522041837015422,
+    "p95_total_kl": 11.729592187354863,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/HN_M.jsonl",
+    "records_sha256": "9263d843bd6c548265cc6c9dd1a37a371025ff59466f7a624e711682c6969b4c",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "H_s42": {
+    "adapter_sha256": "d26d9c162ce128407e9446ec5dfc54d7be977cbe50baf66a34f305ddbd613233",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.603822053210969,
+      2.4096596415242155,
+      0.00035398487805594697
+    ],
+    "mean_total_kl": 5.01383567961324,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.641588327340287,
+    "p95_total_kl": 11.87799895030039,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/H_s42.jsonl",
+    "records_sha256": "d28f7ddeea1b2809f09a48f6cf278c7fc5c67a6d12f1dd5013a959ad4e7d4518",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "KL005": {
+    "adapter_sha256": "87cc7c47f8bdfda6f097307129e30bd6e629db7d26a2fe3c280cc1b5aee9b02d",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.4903909699687623,
+      2.36909620222088,
+      0.0003586506100289584
+    ],
+    "mean_total_kl": 4.859845822799672,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.5310311918656225,
+    "p95_total_kl": 11.537022861452245,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/KL005.jsonl",
+    "records_sha256": "ee7c286e15ffee099374038ef71dcb75db19aaa277b9b8fd57f70029afd8bbcb",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "KL020": {
+    "adapter_sha256": "8f7f144d8719ee6fd6a0efdda5f154325ff1d8b4c68983aae64b07ed76bbc0dd",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.03388341740525,
+      2.0916251381211044,
+      0.00023427427166728359
+    ],
+    "mean_total_kl": 4.125742829798021,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 3.7080578248787788,
+    "p95_total_kl": 9.731279013089802,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/KL020.jsonl",
+    "records_sha256": "b81dfdc15ba4b5dd539e158f2283652b06fa2f1bca4a9669e30e1de0ef049a7d",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "KL050": {
+    "adapter_sha256": "66b9925f80ab5ed5e1b55c90982c9268fe79a007dd1e8b8555577dc041be9ad0",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      1.0224427064967734,
+      1.1851580839330795,
+      5.484496933900192e-05
+    ],
+    "mean_total_kl": 2.207655635399192,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 1.8933977242509172,
+    "p95_total_kl": 5.437870142971218,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/KL050.jsonl",
+    "records_sha256": "06808c804f715d37f281c0d4b380a9893671ea30da6939a743331df09782db02",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "S_s42": {
+    "adapter_sha256": "8937f6906519e321e677c7abcad28e366af173080ecb9cbc9d0ad58ece9947fe",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.6003659554605787,
+      2.404197470603254,
+      0.00019509684618398084
+    ],
+    "mean_total_kl": 5.004758522910017,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.648398794504828,
+    "p95_total_kl": 11.856614453119477,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/S_s42.jsonl",
+    "records_sha256": "fc90587a58b61d5cba10b33e7c2334aa1822ee58463f48c6326d6dd0090eae63",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  },
+  "T_s42": {
+    "adapter_sha256": "3ae3c7d53bc74895f901efc511d013efc99cfe19d2041aca56623dca4ae5c808",
+    "conditioning": "gold_suffix_prefix",
+    "kl_type": "reverse",
+    "mean_pos_kl": [
+      2.574650300802821,
+      2.43185800556884,
+      0.000571697801638481
+    ],
+    "mean_total_kl": 5.007080004173299,
+    "n": 3080,
+    "n_classes": 77,
+    "p50_total_kl": 4.6451240209062234,
+    "p95_total_kl": 11.876402165547733,
+    "positions": [
+      "first_digit",
+      "second_digit",
+      "bracket"
+    ],
+    "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+    "records": "extensions/results/kl_full_test/T_s42.jsonl",
+    "records_sha256": "63b55c45f667f14b9e5156724823c46a640bae5f8a75a91b3ac342f5589c2e35",
+    "scope": "full_split",
+    "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+    "unit": "nats",
+    "vocabulary": "full"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "command": "python -B -u -m extensions.full_kl --batch-size 4",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.4",
+    "driver": "560.35.03",
+    "host": "qj3Qjg",
+    "name": "NVIDIA GeForce RTX 4090",
+    "torch": "2.6.0+cu124",
+    "total_MiB": 24111.0625,
+    "uuid": "8faff8d2-03ab-361f-4f54-413379ee79c5",
+    "visible": "default"
+  },
+  "packages": {
+    "accelerate": "1.16.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.3.2",
+    "peft": "0.17.1",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.0",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.56.1"
+  },
+  "platform": "Linux-5.15.0-141-generic-x86_64-with-glibc2.35",
+  "python": "3.11.13",
+  "token_sha256": "e098875ed37e4eb5972fb2119ed6c5b688a679c913ad79b707dcf6b3e8e56845",
+  "tokenized_samples": 3080
+}

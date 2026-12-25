@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-20T15:48:47.9933408+08:00",
+  "pid": 31044,
+  "command": "python -B -u -m src.pilot all",
+  "host": "COLINHE06"
+}

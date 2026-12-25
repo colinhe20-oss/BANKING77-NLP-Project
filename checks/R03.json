@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "scoring": {
+    "bootstrap": {
+      "delta": 0.2,
+      "hi": 0.8,
+      "lo": -0.6,
+      "losses": 1,
+      "n": 5,
+      "replicates": 100,
+      "seed": 2026,
+      "ties": 2,
+      "wins": 2
+    },
+    "ece_fixture": 0.35,
+    "metrics_G": {
+      "accuracy": 0.4,
+      "ece": 0.2,
+      "macro_f1": 0.01515151515151515,
+      "n": 5,
+      "valid_rate": 0.8
+    },
+    "paired": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "common": {
+        "G_ece_on_P": 0.3986842105263158,
+        "P_ece_on_P": 0.30000000000000004,
+        "n": 4
+      },
+      "delta": 0.2,
+      "g_correct": 2,
+      "g_p_disagreement": 0.6,
+      "g_r_violations": [],
+      "mean_gold_m": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n": 5,
+      "net": 1,
+      "p_correct": 3,
+      "p_minus_r": 0,
+      "p_q_disagreement": 0.0,
+      "q_correct": 3,
+      "r_correct": 3,
+      "r_minus_g": 1
+    }
+  },
+  "source": "synthetic"
+}

@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "HN_C": {
+      "loss": 6.016668319702148,
+      "mean_step_s": 1.5443081627599895,
+      "peak_MiB": 1631.6357421875,
+      "steps": 2
+    },
+    "Pair": {
+      "loss": 4.290085792541504,
+      "mean_step_s": 2.9190473770722747,
+      "peak_MiB": 1816.9853515625,
+      "steps": 2
+    },
+    "PairRemap": {
+      "loss": 4.464984893798828,
+      "mean_step_s": 3.0210275455377995,
+      "peak_MiB": 1822.29150390625,
+      "steps": 13
+    },
+    "Random": {
+      "loss": 4.5510101318359375,
+      "mean_step_s": 2.9539042115211487,
+      "peak_MiB": 1816.9853515625,
+      "steps": 2
+    },
+    "Remap": {
+      "loss": 4.350597381591797,
+      "mean_step_s": 1.53222770197317,
+      "peak_MiB": 1631.6357421875,
+      "steps": 2
+    },
+    "T": {
+      "loss": 4.1595778465271,
+      "mean_step_s": 1.452265195082873,
+      "peak_MiB": 1631.6357421875,
+      "steps": 2
+    }
+  },
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.4",
+    "driver": "580.126.20",
+    "host": "w2o38Y",
+    "name": "NVIDIA GeForce RTX 4090",
+    "torch": "2.6.0+cu124",
+    "total_MiB": 24077.875,
+    "uuid": "48947895-ee47-79b7-57e1-2536a3075724",
+    "visible": "GPU-48947895-ee47-79b7-57e1-2536a3075724"
+  },
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "resume_verified": true,
+  "utc": "2026-12-24T14:13:49+00:00"
+}

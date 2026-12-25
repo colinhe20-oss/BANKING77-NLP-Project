@@ -1,0 +1,71 @@
+2026-12-20T15:31:57+08:00
+node04
+/hdd3/wzy_hkl/nlp_banking77
+wzy_hkl
+5.15.0-178-generic
+ 15:31:57 up 7 days, 21 min,  4 users,  load average: 28.43, 27.35, 22.19
+===storage===
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/sdc         11T  8.4T  2.0T   81% /hdd3
+/dev/sdd2       879G  829G  5.7G  100% /
+文件系统          Inodes   已用I     可用I 已用I% 挂载点
+/dev/sdc       366198784 7848909 358349875     3% /hdd3
+               total        used        free      shared  buff/cache   available
+内存：      251Gi        52Gi       8.3Gi       1.1Gi       191Gi       196Gi
+交换：         0B          0B          0B
+64
+/usr/bin/nvidia-smi
+/usr/bin/screen
+/usr/bin/tmux
+/usr/bin/python3
+===gpu===
+CUDA_VISIBLE_DEVICES= SLURM_JOB_ID=
+index, uuid, name, memory.total [MiB], memory.free [MiB], utilization.gpu [%], power.limit [W], driver_version
+0, GPU-23b66200-9afe-4227-97b3-5925a57cb6ad, NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 30694 MiB, 2 %, 320.00 W, 595.58.03
+1, GPU-26a7c8cb-68fb-5fc8-3701-164bf6ef017b, NVIDIA A40, 49140 MiB, 1595 MiB, 100 %, 300.00 W, 595.58.03
+2, GPU-4e951910-27a6-5fde-6da8-84ab0cc22e3d, NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 26247 MiB, 82 %, 320.00 W, 595.58.03
+3, GPU-86bf14e0-f79f-4391-fd5e-7933586f62e9, NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 29461 MiB, 4 %, 320.00 W, 595.58.03
+4, GPU-81b32a46-0908-f0d2-a4ee-04422db852a8, NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 31057 MiB, 8 %, 320.00 W, 595.58.03
+5, GPU-ca8ac8a8-2e24-c15f-524c-a06809741764, NVIDIA A40, 49140 MiB, 1718 MiB, 97 %, 300.00 W, 595.58.03
+6, GPU-86c88712-e65a-e1bd-a60c-f6925c14e686, NVIDIA A40, 49140 MiB, 10340 MiB, 0 %, 300.00 W, 595.58.03
+7, GPU-88b2c0eb-56fd-cac5-e598-f021b909715b, NVIDIA GeForce RTX 3090, 24576 MiB, 3402 MiB, 51 %, 350.00 W, 595.58.03
+8, GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5, NVIDIA GeForce RTX 3090, 24576 MiB, 12185 MiB, 42 %, 350.00 W, 595.58.03
+gpu_uuid, pid, used_gpu_memory [MiB]
+GPU-23b66200-9afe-4227-97b3-5925a57cb6ad, 1096245, 472 MiB
+GPU-23b66200-9afe-4227-97b3-5925a57cb6ad, 1124429, 1000 MiB
+GPU-26a7c8cb-68fb-5fc8-3701-164bf6ef017b, 2726556, 37954 MiB
+GPU-26a7c8cb-68fb-5fc8-3701-164bf6ef017b, 514768, 8802 MiB
+GPU-26a7c8cb-68fb-5fc8-3701-164bf6ef017b, 1096245, 150 MiB
+GPU-4e951910-27a6-5fde-6da8-84ab0cc22e3d, 1069019, 3450 MiB
+GPU-4e951910-27a6-5fde-6da8-84ab0cc22e3d, 1096245, 142 MiB
+GPU-4e951910-27a6-5fde-6da8-84ab0cc22e3d, 1113959, 1348 MiB
+GPU-4e951910-27a6-5fde-6da8-84ab0cc22e3d, 1124430, 1000 MiB
+GPU-86bf14e0-f79f-4391-fd5e-7933586f62e9, 1096245, 142 MiB
+GPU-86bf14e0-f79f-4391-fd5e-7933586f62e9, 1118460, 786 MiB
+GPU-86bf14e0-f79f-4391-fd5e-7933586f62e9, 1121929, 798 MiB
+GPU-86bf14e0-f79f-4391-fd5e-7933586f62e9, 1124431, 1000 MiB
+GPU-81b32a46-0908-f0d2-a4ee-04422db852a8, 1096245, 142 MiB
+GPU-81b32a46-0908-f0d2-a4ee-04422db852a8, 1124432, 1000 MiB
+GPU-ca8ac8a8-2e24-c15f-524c-a06809741764, 2719978, 37954 MiB
+GPU-ca8ac8a8-2e24-c15f-524c-a06809741764, 467689, 8680 MiB
+GPU-ca8ac8a8-2e24-c15f-524c-a06809741764, 1096245, 150 MiB
+GPU-86c88712-e65a-e1bd-a60c-f6925c14e686, 2842391, 38014 MiB
+GPU-86c88712-e65a-e1bd-a60c-f6925c14e686, 1096245, 150 MiB
+GPU-88b2c0eb-56fd-cac5-e598-f021b909715b, 2831497, 20544 MiB
+GPU-88b2c0eb-56fd-cac5-e598-f021b909715b, 1096245, 146 MiB
+GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5, 967176, 11764 MiB
+GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5, 1096245, 146 MiB
+===relevant_paths===
+/hdd3/wzy_hkl/nlp_banking77
+/hdd3/wzy_hkl/miniconda3/envs/eval_video_o3
+/hdd3/wzy_hkl/miniconda3/envs/eval_video_o3/bin/python 3.11.18 {'numpy': '2.4.6', 'torch': '2.9.1+cu126'}
+/usr/bin/python3 3.10.12 {}
+/hdd3/wzy_hkl/miniconda3/bin/python 3.14.10 {}
+==target python==
+/hdd3/wzy_hkl/nlp_banking77/.venv /hdd3/wzy_hkl/miniconda3/envs/eval_video_o3
+{'numpy': '2.4.6', 'torch': '2.9.1+cu126', 'packaging': '26.4', 'pip': '26.2.2'}
+===user GPU job identifiers===
+1069019 python                17:35
+1113959 python                03:30
+1118460 python                02:07
+1121929 python                01:06

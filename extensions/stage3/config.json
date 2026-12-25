@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "T",
+    "HN_C",
+    "Random",
+    "Pair",
+    "Remap",
+    "PairRemap"
+  ],
+  "min_count": 2,
+  "alpha": 0.5,
+  "margin": 1,
+  "remap_n": 4502,
+  "permutations": 3,
+  "micro": 4,
+  "save_steps": 50,
+  "eval_flush": 100,
+  "bootstrap": 10000,
+  "bootstrap_seed": 2026
+}

@@ -1,0 +1,10 @@
+{
+  "measured_predictions": 32640,
+  "test_records": 24640,
+  "validation_records": 8000,
+  "official_test_questions": 3080,
+  "completed_at": "2026-12-24T05:42:41.992151+00:00",
+  "passed": true,
+  "included": "Source, environment records, input files, logs, seals, adapter and optimizer checkpoints, predictions, result tables and figures",
+  "excluded": "Virtual environment, runtime and interpreter caches, git metadata, reviewer traces, this inventory file"
+}

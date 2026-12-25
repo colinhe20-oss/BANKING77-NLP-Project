@@ -1,0 +1,34 @@
+{
+  "G": {
+    "acc": 0.621,
+    "correct": 621,
+    "ece": 0.21552874590452864,
+    "valid_rate": 1.0
+  },
+  "P": {
+    "acc": 0.621,
+    "correct": 621,
+    "ece": 0.2169421864019369,
+    "valid_rate": 1.0
+  },
+  "arm": "KL020",
+  "completed": "2026-12-23T17:43:31+00:00",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "driver": "595.58.03",
+    "host": "node04",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.9.1+cu126",
+    "total_MiB": 24126.1875,
+    "uuid": "72489934-8f82-ad8e-f0c2-6c2e8aa3bde5",
+    "visible": "GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5"
+  },
+  "mean_ms": 215.909647488,
+  "n": 1000,
+  "skipped_long": 0
+}

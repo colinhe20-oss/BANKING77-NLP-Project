@@ -1,0 +1,33 @@
+{
+  "arm": "KL050",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "driver": "595.58.03",
+    "host": "node04",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.9.1+cu126",
+    "total_MiB": 24126.1875,
+    "uuid": "72489934-8f82-ad8e-f0c2-6c2e8aa3bde5",
+    "visible": "GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5"
+  },
+  "effective_batch": 16,
+  "ext_config_sha256": "baa97b9a2321cd6288e22a85907659975804b20838be8d1ed5662256a506551d",
+  "init_sha256": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+  "micro_batch": 4,
+  "order_sha256": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+  "run_name": "KL050",
+  "seed": 42,
+  "spec": {
+    "beta": 0.0,
+    "family": "kl",
+    "kl_lambda": 0.5,
+    "kl_type": "reverse",
+    "seed": 42
+  },
+  "total_updates": 563
+}

@@ -1,0 +1,34 @@
+{
+  "G": {
+    "acc": 0.621,
+    "correct": 621,
+    "ece": 0.21401988745294953,
+    "valid_rate": 1.0
+  },
+  "P": {
+    "acc": 0.621,
+    "correct": 621,
+    "ece": 0.21830800030048758,
+    "valid_rate": 1.0
+  },
+  "arm": "S_s42",
+  "completed": "2026-12-23T14:27:04+00:00",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.8",
+    "driver": "621.47",
+    "host": "Colinhe06",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "total_MiB": 8187.5,
+    "uuid": "c063690e-f7af-6300-9502-585f799b7eac",
+    "visible": "default"
+  },
+  "mean_ms": 172.0312037,
+  "n": 1000,
+  "skipped_long": 0
+}

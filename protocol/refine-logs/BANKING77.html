@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>BANKING77 · 结构化决策实验手册</title>
+<style>
+:root{--fg:#172f39;--hint:#506571;--ink:#0b323c;--paper:#fff;--teal:#00685d;--mint:#e0f4ec;--amber:#945009;--line:#dbe4e5;--sky:#ebf2f6}
+*{box-sizing:border-box}
+html{scroll-padding-top:92px}body{margin:0;background:#f3f6f6;color:var(--fg);font:15px/1.78 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--teal);text-underline-offset:4px}main,.bar{width:min(1120px,93%);margin:auto}
+header{background:var(--ink);color:white;padding:28px 0 24px}h1,h2,h3,p{margin:0 0 12px}header h1{font-size:clamp(23px,3vw,33px);margin:4px 0;letter-spacing:-.6px}header p{margin:0;color:#c8e0e4}.kicker{color:#8ce0ca;letter-spacing:1.5px;font-size:12px;font-weight:bold}
+nav{position:sticky;top:0;background:white;z-index:10;border-bottom:1px solid var(--line)}
+nav .bar,.buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:#fff;padding:6px 12px;border:1px solid var(--line);border-radius:8px;font-weight:600;font-size:14px}
+nav button{padding:14px 15px;border:0;border-radius:0;border-bottom:3px solid transparent;color:#455b66}
+button:hover{color:#004c47;background:#eef8f6}button[aria-pressed=true]{color:var(--teal);border-bottom:3px solid var(--teal)}
+.spacer{flex:1}.weak{font-size:13px;color:var(--hint);font-weight:400}
+section{margin:24px 0}article,.paper{padding:24px;background:white;border:1px solid var(--line);border-radius:13px;min-width:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.cards b{font-size:20px;display:block;color:var(--teal)}.cards p{margin:5px 0;font-size:14px}.cards article{border-top:3px solid #008679;border-radius:6px 6px 14px 14px}
+.cards article:nth-child(2){border-top-color:#446f9e}.cards article:nth-child(3){border-top-color:#b7772a}
+h2{font-size:21px;line-height:1.4}h3{font-size:17px}
+strong{color:#075d56}p:last-child{margin-bottom:0}.lead{font-size:16px}
+.focus{background:#e3f4ed;border-radius:9px;padding:16px 18px;margin:0 0 18px}.note{padding:12px 16px;background:#fff4df;color:#744014;border-radius:8px;font-size:14px;margin-bottom:14px}
+.split{display:grid;grid-template-columns: 1fr 1fr;gap:18px}.split article{margin:0}
+.sheet{overflow-x:auto;border:1px solid var(--line);border-radius:9px;margin:14px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.56;text-align:left}
+th,td{padding:11px 13px;vertical-align:top;border-bottom:1px solid var(--line);min-width:84px}th{background:#edf3f5;color:#39515d;font-weight:600}tr:last-child td{border-bottom:none}tr:hover{background:#f8fbfa}
+#home td:nth-child(1){font-weight:600;color:var(--teal)}
+footer{text-align:center;padding:0 2px 25px;color:var(--hint);font-size:13px}
+code,pre{font-family:Consolas,monospace}pre{padding:15px;background:#f0f5f7;border-radius:8px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}code{font-size:.94em} :not(pre)>code{padding:1px 4px;background:#eff4f5;border-radius:3px;overflow-wrap:anywhere}
+nav .state{padding-left:10px}.paper{padding:clamp(16px,3vw,40px);overflow-wrap:anywhere}.paper h1{font-size:24px}.paper h2{margin:1.7em 0 .7em;border-top:1px solid var(--line);padding-top:20px}.paper h3{margin:1.4em 0 .5em;color:#145b67}.paper li{margin-bottom:10px}.paper ul,.paper ol{padding-left:24px}
+.paper table td:first-child{min-width:113px}.paper table td:not(:first-child){min-width:125px}#tasks td:first-child{min-width:84px}#tasks td:not(:first-child){min-width:86px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+label{display:block;color:#3c5864;font-size:14px;font-weight:600}
+input[type=number]{width:100%;margin-top:5px;border:1px solid #b6c9ce;padding:8px 11px;border-radius:7px;font-size:19px;background:#f8fafb}
+.big{font-weight:700;font-size:26px;color:var(--teal);margin:8px 0;line-height:1.35}
+.active{background:#e4f6ef;font-weight:600}#stats td,#stats th{min-width:65px;padding:10px 7px}
+.strip{display:flex;height:18px;border-radius:6px;overflow:hidden;background:#d1dee4;margin:10px 0}
+.strip i{background:#068474}.strip i+i{background:#406c98}.legend{color:var(--hint);font-size:13px}
+.legend span:before{display:inline-block;content:"";width:10px;height:10px;margin:0 6px 0 2px;border-radius:2px;background:#068474}
+.legend span+span:before{background:#406c98}.legend span+span+span:before{background:#ccdbe3}
+#jump{max-width:100%;border:1px solid #9ebac1;border-radius:8px;padding:9px 14px;background:#fff;margin-bottom:15px}
+button.primary{background:var(--teal);color:white;border-color:var(--teal)}
+@media(max-width:860px){.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr;gap:10px}.cards article{padding:14px 18px}.cards b{font-size:18px}nav .state,.spacer{display:none}nav .bar{gap:0;justify-content:space-between}nav button{padding:12px 7px;font-size:14px}article{padding:16px}.fields{gap:10px}header{padding:20px 0}header p{font-size:14px}}
+@media(max-width:450px){body{font-size:14px}nav button{font-size:13px;padding:11px 4px}.cards p{font-size:13px}.big{font-size:21px}.fields label{font-size:12px}#stats table{font-size:12px}#stats td,#stats th{min-width:49px;padding:9px 5px}}
+@media print{body{background:white;font-size:11pt}header,nav,footer,#home,#budget,#jump,.buttons,.printskip{display:none!important}#plan,#assign{display:block!important}#assign{break-before:page}.paper{padding:0;border:0}main{width:auto}.sheet{overflow:visible}table{font-size:9pt}.paper table td,#tasks td{min-width:0!important;padding:5px}tr{break-inside:avoid}h2,h3{break-after:avoid}}
+.transfer{margin-bottom:16px;padding:17px 22px}.row0{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:16px;margin-bottom:5px}.transfer p{margin:5px 0}.transfer summary{cursor:pointer;color:var(--teal);font-weight:600}.transfer textarea{width:100%;padding:10px;margin:10px 0 4px;resize:vertical;border:1px solid var(--line);border-radius:6px;line-height:1.6;font:14px/1.6 Consolas,"Microsoft YaHei",monospace;color:var(--fg);background:#f7fafb;overflow-wrap:anywhere}.transfer code{color:var(--teal);font-size:14px}</style></head><body>
+<header><div class="bar"><div class="kicker">NLP　/　2026 FALL　/　选题三</div><h1>BANKING77 结构化决策实验手册</h1><p>5 人协作　·　3～5 天　·　Qwen3-0.6B　·　学校服务器与本机 8 GB</p></div></header>
+<nav aria-label="手册页面"><div class="bar">
+<button data-tab="home" aria-pressed="true">开工安排</button>
+<button data-tab="budget" aria-pressed="false">GPU 预算</button>
+<button data-tab="plan" aria-pressed="false">实验方案</button>
+<button data-tab="assign" aria-pressed="false">任务与表格</button>
+<span class="spacer"></span><span class="weak state">设计稿　·　未运行实验</span></div></nav>
+<main>
+<section id="home">
+<article class="transfer"><div class="row0"><b>R00　新会话从这里开始</b> <code>ssh zju-gpu-hkl</code></div><p>仅确认了本机 SSH 别名。先检查学校服务器的登录、调度、配额与可用显卡。资源合适时在学校单卡训练和统一评测，本机负责开发和备用。</p><details><summary>展开新会话提示词</summary><textarea id="handoffText" rows="6" aria-label="新会话提示词" readonly>请开始 NLP 选题三 BANKING77 实验。工作目录是 C:\ZJU\Junior\NLP。
+先读 C:\Users\10679\.codex\visualizations\2026\12\15\01a27893-dda4-7a13-bbba-3bbf16bd5390\banking77-plan\START_HERE.md 及其中的实验方案和任务表。
+学校服务器可通过 ssh zju-gpu-hkl 使用。先做 R00 只读预检，合适就用学校 GPU，必要时用本机 8 GB 备用。
+按 R01～R06 实现和验证，检查通过后直接推进 R07～R13 的训练、全量评测与结果复核。保留原始课件，记录实测、未完成项和产物路径。不要代交作业。</textarea><button id="selectAll">选中全部提示词</button> <span class="weak">选中后按 Ctrl+C 复制</span></details></article>
+<div class="focus lead"><strong>先用同一道题区分两种错误。</strong> 客户说新卡还没到。模型可能回答了一整句解释，导致编号解析失败，也可能给出合法编号却选了配送费。我们分别统计这两类错误，再看训练目标如何影响它们。</div>
+<div class="cards">
+<article><b>第 1 天　确认设备并验证</b><p>先完成 R00。随后核对标签、损失、77 项完整打分和计分逻辑。若服务器暂时不可用，继续本地开发与单元测试。</p><div class="weak">通过 8 题记忆与显存检查，按测速锁定规模。</div></article>
+<article><b>第 2 天　训三次</b><p>从同一底座分别训练 SFT、树分解 Listwise 和混合目标。四套权重都在验证集上跑两种决策。</p><div class="weak">单卡串行，三组使用同一批样本和更新预算。</div></article>
+<article><b>第 3 天　测八组</b><p>锁定配置后统一评测 3,080 题。按样本 ID 配对，核查纠错与改错，输出八行主表。</p><div class="weak">第 4～5 天优先补标签扰动、重复种子或报告。</div></article>
+</div>
+<article><h2>同一套权重，换两种决策方式</h2><p>G 让模型直接写出编号。P 给 77 个完整编号分别打分，再选概率最高的一项。表内是实验编号，未填任何成绩。</p>
+<div class="sheet"><table><thead><tr><th>模型</th><th>权重 β</th><th>文本生成 G</th><th>结构化 P</th><th>回答的问题</th></tr></thead><tbody>
+<tr><td>B　原始模型</td><td>无训练</td><td>B-G</td><td>B-P</td><td>换推理方式能带来什么变化？</td></tr>
+<tr><td>S　普通 SFT</td><td>1</td><td>S-G</td><td>S-P</td><td>完整生成监督能做到什么程度？</td></tr>
+<tr><td>T　树分解 Listwise</td><td>0</td><td>T-G</td><td>T-P</td><td>只比较合法分支，能否选得更准？</td></tr>
+<tr><td>H　混合目标</td><td>0.25</td><td>H-G</td><td>H-P</td><td>恢复部分合法输出监督有帮助吗？</td></tr>
+</tbody></table></div>
+<div class="focus"><b>一项额外诊断</b>　把 G 改为每一步只选合法 token 的贪心决策 R，再看 R 与 P 的差异。直接使用 P 打分时的中间量，无须追加模型调用。这样能分别测量限制格式和比较完整路径带来的变化。</div><div class="buttons"><button class="primary" data-open="budget">按测速估算用时</button><button data-open="plan">看算法与验收条件</button><button data-open="assign">查看分工表</button><span class="spacer"></span><span class="weak">4 套权重 × 2 种方式 × 3,080 题</span></div></article>
+</section>
+<section id="budget" hidden>
+<div class="split"><article>
+<h2>填写目标设备的实测速度</h2><div class="note" id="mode">当前为假设示例，尚未在服务器或本机测速。请在同一目标设备上测量，不混用不同显卡的数据。</div>
+<div class="fields">
+<label>净可用 GPU 小时<input id="hours" type="number" min="0" step="any" value="8" required></label>
+<label>一次有效更新（秒）<input id="stepTime" type="number" min="0" step="any" value="8" required></label>
+<label>G 单题耗时（毫秒）<input id="genTime" type="number" min="0" step="any" value="80" required></label>
+<label>P 单题耗时（毫秒）<input id="pTime" type="number" min="0" step="any" value="300" required></label>
+<label>验证集条数<input id="devN" type="number" value="1000" min="77" max="8467" required></label>
+<label>有效批量<input id="batch" type="number" value="16" min="1" max="1536" required></label></div>
+<div class="buttons"><button id="clear">恢复演算示例</button><button data-open="plan" id="formulaGo">核对计算公式</button></div>
+<p class="weak" style="margin-top:16px">净可用时间应扣除排队和前期准备。每次有效更新须计入梯度累积的全部小批次。在训练池中预热后，取三种训练方法中较慢的平均值。若更改有效批量，请同步填写新的实测步时。</p>
+</article>
+<article><h2>单卡一轮预算</h2>
+<div id="stats" aria-live="polite"></div>
+<p class="weak">预算含三次独立训练与四套权重的 G、P 推理，验证和测试各预热 20 条，已加 25% 余量。所有档均保留测试 3,080 题。未计环境准备、试训、附加实验与写作时间。</p>
+</article></div>
+<article style="margin-top:18px"><h3>如果最小训练档仍超时</h3>
+<p>先看评测的固定用时。逐项重复计算整段提示会显著拖慢 P，先核对公共前缀缓存与分块。若是显存不足，先缩小并行分支数，减少训练集总条数通常无助于降低单步峰值。换设备后在同一设备重测所有延迟。</p></article>
+</section>
+<section id="plan" hidden><select id="jump" aria-label="定位方案章节"><option value="">定位方案章节</option></select><article class="paper" id="guide"><h1>BANKING77 实验执行方案</h1>
+<p><strong>选题三 · 大语言模型的结构化决策与后训练优化</strong><br>五人组，3～5 天。学校服务器通过 <code>ssh zju-gpu-hkl</code> 访问，资源合适时优先用于训练与统一评测，本机 RTX 4070 Laptop 8 GB 作为开发与备用设备。当前仅完成设计，尚未登录服务器、下载本项目数据、试训或测速。日程从全组开始执行的当天算起。</p>
+<h2>1. 我们要回答的问题</h2>
+<p><strong>同一个小模型在 77 个意图里选得更准，有多少来自正确识别意图，有多少来自按规定写出答案？</strong></p>
+<p>把模型换成 Qwen3-0.6B 后先做一道题。客户问 “My new card still hasn’t arrived.”。如果本次编号表把 <code>card_arrival</code> 放在 <code>[12]</code>，那么模型既要判断这是卡片未送达，又要写出 <code>12]</code>。它可能知道该选哪一项，却先输出一句解释。也可能输出了合法编号，却把配送费和卡片未送达混淆。下文的 12 仅为示意，正式编号由数据集标签表生成。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>研究问题</th>
+<th>控制的变量</th>
+<th>要拿出的证据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>同一个检查点，换决策方式有何影响？</td>
+<td>固定权重、问题、77 项候选和回答前缀</td>
+<td>G 与 P 逐条配对，统计格式失败被纠正、合法错答被纠正、原本正确却改错</td>
+</tr>
+<tr>
+<td>是否要给合法编号额外的训练信号？</td>
+<td>同底座、同样本顺序、同 LoRA、同步数，只改变损失权重</td>
+<td>在 P 下比较 S、T、H 的 Accuracy，再看 G 的合法率和真实路径上的合法概率</td>
+</tr>
+</tbody></table></div>
+<p><strong>主结论限于这个训练预算和数据集。</strong> 预先指定 H-P 与 T-P 的准确率差为改进方法的主比较，S-P 是必须同时展示的强基线。若 H-P 只接近 S-P，就说明标准 SFT 在此设置下已很有竞争力。无需假设 Listwise 一定赢。</p>
+<h2>2. 三次训练，八组正式结果</h2>
+<p>先冻结四份权重，每份权重分别使用两种决策方式。B 直接读取官方模型。S、T、H 都从同一个 B 和相同的初始适配器独立出发，禁止顺序接着训练。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>权重</th>
+<th>训练目标</th>
+<th>生成 G</th>
+<th>结构化 P</th>
+<th>主要作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>B</td>
+<td>原始 Qwen3-0.6B</td>
+<td>B-G</td>
+<td>B-P</td>
+<td>测量无微调的能力</td>
+</tr>
+<tr>
+<td>S</td>
+<td>普通 SFT，β = 1</td>
+<td>S-G</td>
+<td>S-P</td>
+<td>保留完整生成监督</td>
+</tr>
+<tr>
+<td>T</td>
+<td>树分解 Listwise，β = 0</td>
+<td>T-G</td>
+<td>T-P</td>
+<td>只训练合法选项间的相对判断</td>
+</tr>
+<tr>
+<td>H</td>
+<td>树分解 Listwise 加权惩罚，β = 0.25</td>
+<td>H-G</td>
+<td>H-P</td>
+<td>试验少量格式监督是否有帮助</td>
+</tr>
+</tbody></table></div>
+<p><strong>基线和消融如何对应。</strong> S-P 与 T-P 比较训练目标。H 去掉附加项得到 T，恢复全权重得到 S。三组共同构成同一变量的消融。G 与 P 的差异属于推理策略的整体差异，包含格式限制、搜索与打分规则，不能全部归给格式。</p>
+<p><strong>范围。</strong> 主线保留 BANKING77、两种决策、两种必做训练、消融和四项指定指标。仅在第 4～5 天有余量时补做验证集扰动或重复种子。默认不切换 1.7B，不训练第二套 Agent，不做 KL 参考模型和跨数据集 BONUS。</p>
+<h2>3. 数据与输入先统一</h2>
+<ol>
+<li>使用 <a href="https://huggingface.co/datasets/PolyAI/banking77">PolyAI/banking77</a> 的官方训练池 10,003 条与测试集 3,080 条。保存数据版本、原始行号、标签名和文本指纹。先核对 77 个标签与取值范围。测试集只在所有设计和配置冻结后用于最终评估。</li>
+<li>用固定种子 2026 从训练池按类别分层留 1,000 条验证，余 9,003 条用于训练。先在训练池内按小写、合并空白后的文本检查重复和标签冲突。同文成组不跨训练与验证，优先保组并尽量满足目标数量。若实际分母变化，重算步数并如实记录。训练输入保留原文。最终评估时审计训练与测试重合，保留官方全量口径，重合项另报。</li>
+<li>根据首日测速选择训练规模。首选 9,003 条完整训练池，时间不足时固定分层子集 3,072 或 1,536 条，确保覆盖全部 77 类。所有方法使用同一份样本清单、标签表与顺序。先定规模再开正式训练，禁止 S 用大集、T 用小集。</li>
+<li>标签编号按数据集 ClassLabel 顺序加一得到 <code>01…77</code>，保存 <code>code → label_id → label_name</code>。展示名仅统一将下划线替换为空格，检查重名。主实验固定编号和行顺序，便于三天内训练与排障。固定映射的高分不能证明模型能迁移到任意动态标签。</li>
+</ol>
+<p>使用相同的英文提示和 Qwen 聊天模板。用户消息示意如下，正式输入必须展开全部 77 行。</p>
+<pre><code class="language-text">Select the single banking intent that best matches the customer message.
+Reply only with the two-digit identifier in square brackets.
+
+Options
+[01] &lt;intent name&gt;
+[02] &lt;intent name&gt;
+...
+[77] &lt;intent name&gt;
+
+Customer message
+&lt;original text&gt;
+</code></pre>
+<p>在助手回复开始位置统一预填 <code>Best answer: [</code>，开启聊天模板的生成前缀并设置 <code>enable_thinking=False</code>。对 <code>[12]</code>，目标后缀是 <code>12]</code>。预填部分不计损失，也不要求模型再写一次左括号。记录实际字节串与 token IDs，避免聊天模板重复插入助手标记。</p>
+<p><strong>为什么补零。</strong> <code>01]</code> 和 <code>77]</code> 在逐位分词时同为三个 token，排除单位数和双位数长度不同带来的干扰。这是对原论文编号方式的受控调整。用“完整前缀加后缀”一起分词，核验前缀不变、后缀互异、无前缀包含关系。若真实 tokenizer 的切分不符，按实际 token 建树并重验，禁止用首位数字代表整类。</p>
+<h2>4. 模型具体怎么算</h2>
+<h3>G · 文本生成式决策</h3>
+<p>给定完全相同的前缀，在全词表上贪心解码，关闭采样和重复惩罚等额外 logit 处理，不屏蔽非法 token，不做二次提示。遇到右括号或 EOS 停止，最多取最长合法后缀的 token 数，预期 3。只接受精确属于 77 个合法后缀的结果。空答、提前结束、<code>00]</code>、<code>78]</code>、额外文字均记无效且计错。保存未经清洗的输出，不能用“提取第一个数字”把无效答案改成正确。</p>
+<h3>P · 所有候选完整打分</h3>
+<p>对每个后缀依次累加每个目标 token 在<strong>全词表</strong>下的条件对数概率，包含右括号。记得分为 <code>s(k)</code>，在 77 个得分上取 softmax 得 <code>P(k)</code>。选概率最大的类别。实现时使用 log_softmax、gather、logsumexp，归一化用 FP32。候选编号按概率并列时取较小编号。</p>
+<p>例如 <code>12]</code> 的得分等于 <code>log p(1 | x) + log p(2 | x,1) + log p(] | x,12)</code>，其中 x 已含助手前缀。</p>
+<ul>
+<li>慢速参考版仅对训练池里固定的 3 条样本逐个拼接 77 个后缀，做 teacher forcing，用于校验。预测 token 的位置要向左移一位。</li>
+<li>正式版每道题只做一次公共前缀 prefill，缓存 KV。若数字逐位分词，树有 8 个首位和 77 个末级前缀。分块计算二位数字与右括号的条件概率，优先每块 4～8 个分支，不能一次复制 77 份长提示。缓存分支必须独立，禁止把上一候选追加进下一候选。</li>
+<li>评测同时从这些分数得到树上局部归一化的分布 Q，记录 <code>argmax P ≠ argmax Q</code> 的比例，作为训练与推理差异的诊断。P 才是八行主表的结构化方法。只比第一个 token 或把每一层的局部概率当成 P 都会改变问题。</li>
+</ul>
+<h3>可直接从 P 的中间量得到的诊断</h3>
+<p>增加一次<strong>合法贪心 R</strong> 的离线判读。在 P 计算每个前缀的下一步 logits 时，顺手记下此处得分最高的合法 token。沿这些选择走到叶子即可得到 R。记录对应的编号即可，不额外调用模型，单靠最终 77 个归一化概率无法反推出 R。它只作诊断，不计入八行主表或测时排名。</p>
+<ul>
+<li><strong>G → R</strong> 只改变每一步能否输出非法 token，仍然贪心。相同前缀、相同原始分数和并列规则下，凡是 G 合法的样本，R 必须和 G 相同。若不相同，先排查生成配置的额外 logit 处理、缓存与数值误差。</li>
+<li><strong>R → P</strong> 都能输出合法编号，区别是逐步作局部选择还是比较 77 条完整路径。比如贪心先选 0，完整打分却可能发现 10 的总概率更高。</li>
+<li><strong>P 与 Q</strong> 仍是另一个对照。Q 先在每个节点归一化，再比较完整路径。R 每步只留一个分支，不能直接拿 Q 的最大值充当 R。</li>
+</ul>
+<p>对同一个检查点，使用相同样本计算 <code>Acc(P) − Acc(G) = [Acc(R) − Acc(G)] + [Acc(P) − Acc(R)]</code>。第一项量化单独施加格式限制的净变化，第二项量化改用完整打分的额外净变化。两项依赖切换顺序，不能据此推断模型内部的认知过程。</p>
+<h3>训练 · 用一个权重连接 SFT 与树分解 Listwise</h3>
+<p>记正确编号路径在位置 t 的下一个 token 为 yₜ，当前前缀允许的下一步集合为 Aₜ，全词表概率为 pₜ。令 mₜ 为 Aₜ 内概率之和。在 <code>[12]</code> 这个例子中，第一步允许 0～7，读到 1 后允许 0～9，读到 12 后只允许右括号。不同首位的合法集合要从真实前缀树读取，00 与 78、79 无效。</p>
+<pre><code class="language-text">L_tree = Σₜ −log[pₜ(yₜ) / mₜ]
+L_legal = Σₜ −log mₜ
+L(β) = L_tree + β × L_legal
+</code></pre>
+<ul>
+<li><strong>T，β = 0</strong>。只在合法分支内竞争。正确路径各节点已包含竞争分支的分数，训练无需保存 77 条完整答案的梯度图。只有一个合法 token 的节点对 L_tree 贡献为零。评测时仍输出全部 77 类的分布。</li>
+<li><strong>S，β = 1</strong>。两项相加正好等于标准 SFT 的目标后缀负对数似然。单独实现一份全词表交叉熵作对照，确保数值与梯度都一致。三组一律只监督相同答案后缀，不监督提示或 EOS，按样本内求和再对批次平均。</li>
+<li><strong>H，β = 0.25</strong>。保留部分合法输出监督，预先定为探测点。它等价于 <code>0.75 × L_tree + 0.25 × L_SFT</code>。本组研究的是这项权重的作用，不宣称 0.25 最优或算法首创。</li>
+</ul>
+<p>实现可以直接用节点上的 logits。对合法子集做一次 logsumexp 得 a，对全词表做一次得 b，正确 token 的 logit 为 z。该步树损失为 <code>a − z</code>，合法项为 <code>b − a</code>。用同一轮前向即可得到三组损失的组成部分，无须额外参考模型。</p>
+<p><strong>边界。</strong> 这里的 mₜ 是沿正确路径逐步计算的合法概率，不能换成全体完整答案的总概率。附加项会鼓励模型给合法 token 更多概率，和论文用冻结底座作参照的 KL 锚定不同。本实验复用论文的树损失与整串读分，没有复现全部 KL 正则项，也无法据此声称保留了通用语言能力。</p>
+<h2>5. 首日设备检查与统一训练参数</h2>
+<h3>R00 · 只读预检</h3>
+<p>新会话启动后，从本机的 <code>C:\ZJU\Junior\NLP</code> 检查现有目录、项目规则与可复用代码。用 <code>ssh zju-gpu-hkl</code> 访问学校服务器，本机已能解析此别名。下列命令供登录后的 Linux 终端按需使用，本次没有在服务器上执行。</p>
+<pre><code class="language-bash">hostname
+pwd
+df -h &quot;$HOME&quot;
+command -v quota &gt;/dev/null &amp;&amp; quota -s
+command -v squeue &gt;/dev/null &amp;&amp; squeue -u &quot;$USER&quot;
+command -v nvidia-smi &gt;/dev/null &amp;&amp; nvidia-smi --query-gpu=index,name,memory.total,memory.free,utilization.gpu --format=csv
+command -v python
+command -v conda
+</code></pre>
+<p>如果在登录节点，先遵守调度要求，获取计算资源后再核实 GPU。卡空闲与被分配到该卡是两回事。确认可用存储、环境、模型和数据缓存后，记录运行节点、设备、显存、配额、可用时段、工作目录与环境。远端目录优先复用本项目已有位置，若没有，可在允许的个人存储下新建专用目录。不要套用其他课程的项目目录。</p>
+<p><strong>建议分工。</strong> 本机维护代码和配置，运行不依赖 GPU 的单元测试，学校服务器承担首轮测速、三次训练与八组评测。服务器不便使用时可切换到本机，先做同样的资源检查再定规模。只在需要的机器上准备依赖与数据，优先复用已校验缓存。服务器资源充足时优先保全训练池与测试集，不自动升级模型或扩大任务。</p>
+<h3>训练配置</h3>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>设置</th>
+<th>首版固定值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>底座</td>
+<td><a href="https://huggingface.co/Qwen/Qwen3-0.6B">Qwen/Qwen3-0.6B</a> 指令模型，锁定同一 revision 与 tokenizer</td>
+</tr>
+<tr>
+<td>工具</td>
+<td>独立 Python 环境，PyTorch、Transformers、PEFT、datasets、scikit-learn。记录依赖版本、CUDA、显卡与功耗模式</td>
+</tr>
+<tr>
+<td>LoRA</td>
+<td>q_proj、v_proj，r = 8，alpha = 16，dropout = 0.05。冻结其余参数。三组共享初始化副本</td>
+</tr>
+<tr>
+<td>优化</td>
+<td>AdamW，学习率 1e-4，weight decay 0，warmup 5%，线性衰减，梯度裁剪 1.0，训练种子 42</td>
+</tr>
+<tr>
+<td>预算</td>
+<td>1 epoch，有效批量 16。本机先用 micro-batch 1、累积 16，学校单卡可从 2×8 或 4×4 起测。正式三组统一设置，末批按实际样本数归一。完整 9,003 条为每组 563 次更新，3,072 条为 192 次，1,536 条为 96 次</td>
+</tr>
+<tr>
+<td>显存</td>
+<td>支持则 BF16，否则 FP16 配 GradScaler。训练关闭 KV cache，优先梯度检查点，评测开启 KV cache。优先使用原生 SDPA</td>
+</tr>
+<tr>
+<td>序列</td>
+<td>先在训练与验证集统计长度分位数，1,024 只是起测值。不得截断候选、问题或答案。超长按实际需要提高上限并复测显存</td>
+</tr>
+<tr>
+<td>选择</td>
+<td>单轮末尾固定检查点，重载适配器后再评估。严禁在测试集上选 checkpoint、提示模板、β 或校准温度</td>
+</tr>
+</tbody></table></div>
+<p>学校服务器的 GPU 型号、显存和可用时段待核实。本机 8 GB 也需要重新检查空闲量。能否稳定运行取决于提示长度、显存占用和算子。在目标设备首日实测，给运行时预留显存并记录峰值和持续吞吐。建议仅对会预测答案的隐藏位置计算词表 logits，避免长提示每个位置均产生词表大张量。若输入是完整后缀，须保留从前缀最后一步起的预测位置，特别检查因果移位。</p>
+<p><strong>首日排障。</strong> 如果 B-G 几乎都不合法，先在训练池样例上核对聊天模板、重复左括号、意外思考文本、EOS 与分词，不因模型正确率低就换提示。若确实是实现错误，修正后统一重做受影响对照。</p>
+<p><strong>资源不够时的处理顺序。</strong> 优先减小候选分块和评测 batch，检查多余 logits 与重复缓存，启用梯度检查点。训练样本总数只影响总时间，通常不能解决单步显存不足。仍超显存先尝试获取更合适的学校 GPU。如果确需改用 4-bit 底座配 LoRA，全组必须统一并重跑受影响的对照。禁止只给某一方法量化。所有延迟在同一设备、精度和适配器状态下重测。</p>
+<h2>6. 正式训练前应通过的检查</h2>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>检查</th>
+<th>测什么</th>
+<th>没通过怎么办</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>标签</td>
+<td>编号、类别名和 ID 可逆，77 个后缀唯一，覆盖 01、09、10、12、70、77，拒绝 00 和 78</td>
+<td>检查零基编号、上下文分词、右括号与补零</td>
+</tr>
+<tr>
+<td>计算</td>
+<td>下方三类算例逐项相符，P、Q 各自和为 1。随机 FP32 例上 β=1 与标准 SFT 的损失及 logit 梯度最大差小于 1e-5</td>
+<td>排查全词表与合法子集混用、标签错位、目标范围和 reduction</td>
+</tr>
+<tr>
+<td>加速</td>
+<td>3 条训练样本上快速 P 与朴素 77 分支的预测和概率逐项核对。先比 FP32 小例，再比实际精度</td>
+<td>混合精度目标最大概率差不超过 0.005，若首选不一致，查并列边界、KV 共享、位置与 mask，未解释前不跑大批量</td>
+</tr>
+<tr>
+<td>学习</td>
+<td>8 条来自不同类的训练样本，取 S 和 T 从初始权重各试最多 40 个更新。检查有梯度、损失下降和相应目标的训练命中率</td>
+<td>S 看目标串，T 看 Q。争取达到 7/8，若不降或几乎没记住，排查监督位置、冻结参数、LoRA 梯度和学习率。试训权重不得转正式</td>
+</tr>
+<tr>
+<td>统计</td>
+<td>用手造小例验证格式无效、预测错误、空桶、未预测类别和逐题胜负加减。保存和重载同一适配器的结果一致</td>
+<td>修复评测后再使用验证集。所有示例测试与模型结果分开</td>
+</tr>
+<tr>
+<td>预算</td>
+<td>训练池中固定 128 条样本测 G 与 P，每种先预热 20 条。再用各训练方法数次预热后至少 10 个有效更新测秒数</td>
+<td>若限时，按第 8 节缩小所有方法的训练集。时间和内存都要过关</td>
+</tr>
+</tbody></table></div>
+<p><strong>可手算的验收样例。</strong> 只给 <code>[01]</code>、<code>[02]</code>、<code>[10]</code> 三项，真值为 <code>[02]</code>。根上 0 和 1 的概率为 0.8 与 0.2。在 0 后给 1、2、其他的概率依次为 0.05、0.20、0.75。在 1 后设 0 的概率为 1，最后必出右括号。下表只用于单元测试。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>应得结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原始三串概率</td>
+<td>0.04、0.16、0.20</td>
+</tr>
+<tr>
+<td>整串全局 P</td>
+<td>0.10、0.40、0.50，选 10</td>
+</tr>
+<tr>
+<td>树局部 Q</td>
+<td>0.16、0.64、0.20，选 02</td>
+</tr>
+<tr>
+<td>正确路径的损失</td>
+<td>T 约 0.4463，H 约 0.7929，S 约 1.8326。使用自然对数</td>
+</tr>
+</tbody></table></div>
+<p>这组数据故意让 P 和 Q 产生不同答案。本例中 R 先选 0，再选 2，得到 02，与 P 的 10 不同。另造一个合法输出样本检查 G 和 R 必须一致。程序若永远算出相同分布，应先检查是否错误复用了分母。</p>
+<h2>7. 评价口径和统计分析</h2>
+<p><strong>正式测试每行都是相同的 3,080 个问题。</strong> 四套权重乘两种推理共 24,640 条主表预测。每条测试问题在一个方法中只占一个统计单位。不能声称有 24,640 条独立问题。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>执行规则</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Accuracy ↑</td>
+<td>正确数除以全部 3,080。G 无效记错，不删除</td>
+</tr>
+<tr>
+<td>Macro-F1 ↑</td>
+<td>显式指定官方 77 个真实类，逐类 F1 后等权平均。无效预测用独立哨兵值，给真实类别计漏判，不把无效当第 78 个真实类别。零分母取 0</td>
+</tr>
+<tr>
+<td>ECE ↓</td>
+<td>15 个等宽置信度桶，最后一桶含 1，空桶跳过。各桶的正确率与平均置信度之差取绝对值，按桶样本占比求和。主表报告原始未校准值</td>
+</tr>
+<tr>
+<td>平均延迟 ↓</td>
+<td>同一 GPU、精度、batch=1、eval 模式、无梯度。每行先用 20 条训练样本预热，再对测试集逐题同步计时，同时报告 P50 和 P95</td>
+</tr>
+<tr>
+<td>辅助</td>
+<td>G 合法率、合法样本上的准确率、G 和 P 预测分歧率、P 和 Q 分歧率、正确路径每一步的平均 mₜ</td>
+</tr>
+</tbody></table></div>
+<p><strong>置信度要和最终答案对应。</strong> P 取所选类的 77 类归一化概率。G 的原生分数用模型实际生成的完整后缀概率，按未加掩码的逐 token 概率相乘，遇到提前 EOS 计入它，非法输出按错误计入，并单列无效率。这是字符串置信度，和 P 的条件概率不同。主比较只在相同读分方式内比较 ECE。跨方式时另在同一检查点的 G 有效样本上，用 P 分布分别取 G 选中项与 P 选中项的概率重算 ECE，明确标注这个共同子集的分母。不得把 P 的最大值直接填给选了另一类的 G。</p>
+<p><strong>延迟的边界。</strong> 模型和标签表预加载，计时从已准备好的消息开始，含模板、分词、传输、prefill、全部候选或生成步骤、解析及结果回传。前后做 CUDA 同步。各题独立，禁止跨题或 G 与 P 之间共享 KV。诊断性重算和写盘放在计时外。比较原始模型与适配器时说明是否合并，训练组保持一致。记录生成步数和分块大小。最多生成三个 token，P 可能更慢，不能预设加速结论。</p>
+<p><strong>把提升拆给组员看。</strong> 对每个检查点，按样本 ID 配对。记 A 为 G 无效而 P 正确，B 为 G 合法但错而 P 正确，C 为 G 正确但 P 错。应满足</p>
+<pre><code class="language-text">Acc(P) − Acc(G) = (A + B − C) / 3080
+</code></pre>
+<p>分别挑选 1～2 条纠错、改错和高置信误判案例。定量分析先于案例选择。不要将 A 直接解释为“模型早已理解”，它只能说明两种输出方式的结果差异。</p>
+<p><strong>如何判读消融。</strong> 对 H-P 减 T-P 的准确率差，在相同测试 ID 上做 10,000 次配对 bootstrap（每次有放回抽 3,080 个 ID，两组共用这个索引），固定种子 2026，报告 95% 百分位区间。若下界大于 0，可以说本次测试样本支持提升。区间跨零就报告不确定。H 与 S 的差以及 Macro-F1、ECE 同步报告，单次训练的区间不能涵盖训练种子波动。若 H 只提升 G 合法率而 P 分类不升，结论限制为输出合规性改善。若三组合法质量本来就接近 1，说明可改进空间有限，按原计划完成消融即可。</p>
+<h2>8. 三天排期与计算预算</h2>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作和负责人</th>
+<th>交付与通过条件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第 1 天开工</td>
+<td>④负责 R00 服务器预检，①检查本机现有项目和目录</td>
+<td>确认运行设备、环境、存储与调度方式，记录 GPU 时段。如暂时无法登录则并行推进本地代码与单元测试</td>
+</tr>
+<tr>
+<td>第 1 天上午</td>
+<td>①统一接口与损失，②数据与分词，③生成和 P 参考版，④训练框架，⑤评测与单元测试</td>
+<td>交接一个样本的 77 个候选、目标 token、输入长度及假预测，核对标签可逆和损失</td>
+</tr>
+<tr>
+<td>第 1 天下午至晚上</td>
+<td>③④依次占用显卡，完成第 6 节检查和测速。①冻结样本规模、模板、参数和评测协议</td>
+<td>测速能覆盖训练与全部八行测试。B 在验证集两种方式的预测可核验</td>
+</tr>
+<tr>
+<td>第 2 天</td>
+<td>④按 S → T → H 单卡串行训练，每个完成后重载，③在同一验证集跑 G、P，⑤检查分母、无效率及逐题差异</td>
+<td>留三份适配器和四套验证结果。若算法实现出错，修复并重跑受影响的各组。若只是结果不理想，保留结果</td>
+</tr>
+<tr>
+<td>第 3 天</td>
+<td>①⑤检查配置锁定，③对四套权重执行八行全测试，②核对 ID 和错例，④复核耗时。排队期间并行写作</td>
+<td>24,640 条主表预测齐全、分解恒等式通过、表格可从逐题记录再算。在截止前预留报告、图与视频时间</td>
+</tr>
+<tr>
+<td>多出的第 4～5 天</td>
+<td>若在封存测试前已有额外时间，先做验证集扰动或补匹配种子。若已开测试，只执行预先登记的附加项和复核</td>
+<td>不根据测试集结果改 β、提示或早停。预留至少半天录屏和完整性复查</td>
+</tr>
+</tbody></table></div>
+<p><strong>先预算后开跑。</strong> 首日测速后记 a 为三种方法中最慢的平均每次有效更新秒数，g 和 p 为单题 G、P 平均毫秒数。H₀ 为目标设备可分配的净 GPU 小时数，需要扣除排队、搭环境、实现、试训、写报告及录屏等时间。以下只算一轮、一个训练种子、一次验证与一次正式测试，按四个检查点分别估算。验证和测试各预热 20 条。</p>
+<pre><code class="language-text">训练小时 = 3 × ceil(N / 16) × a / 3600
+评测小时 = 4 × (1000 + 3080 + 40) × (g + p) / 3600000
+总预算小时 = 1.25 × (训练小时 + 评测小时)
+</code></pre>
+<p>按总预算不超过 H₀ 选最大可行档，依次为 9,003、3,072、1,536 条。比如假设 a = 8 秒、g = 80 毫秒、p = 300 毫秒，三档约为 6.87、3.77、2.97 GPU 小时。<strong>仅为代数演算，不是显卡测速。</strong> 实际分母或可用时间不同，用配套预算页重新计算。</p>
+<p>若最小档也超时，先检查 P 是否把长提示重复计算 77 次。压缩训练池不能减少每行正式测试开销。保留三组训练和全量测试，优先移除附加实验并核对是否有更合适的 GPU 时段。若仍超时，如实标注尚未完成的行。主线按同一设备单卡串行预算，其他人先用手造数据开发。</p>
+<h3>可选实验的先后顺序</h3>
+<ol>
+<li><strong>标签与展示位置。</strong> 验证集预先每类固定 2 条共 154 条，若类别不足则说明实际数量。对四个检查点的 P 比较原始输入、只重排行且编号与含义一起移动、只换编号且保持语义行位置。后两者使用相同固定无不动点置换，按真实类别映射回来再算翻转率、准确率下降和 ECE。原始预测已存在，新增最多 1,232 条。保留编号改变也会改变分词路径的局限。不能仅凭翻转认定模型没有理解语义。</li>
+<li><strong>复核稳定性。</strong> 还剩足够时间才加训练种子 43、44，保持划分种子 2026 不动，S、T、H 每组都补齐。主表另报均值与标准差，B 不复制成三个独立样本。三天版默认只报 42，若不够补齐，明确每组实跑次数。</li>
+</ol>
+<h3>长任务、换机与恢复</h3>
+<p>使用学校允许的作业调度方式，保留运行命令、作业号、日志、配置、样本清单和各组独立的检查点。中断后先看任务是否仍在运行，不重复启动。断点续训需核实底座版本、LoRA、优化器、步数、随机状态和数据顺序。不能精确续训时，从统一初始权重重做受影响的一组并保留旧日志。</p>
+<p>换机先复核同一批样本的预测、精度和显存。八行效率指标必须来自同一设备和计时协议。校内运行结束后将配置、日志、逐题记录、汇总表及必要适配器回收到本地项目，核对文件大小、哈希与行数。只同步本项目需要的文件，不搬运整个缓存目录或凭据。</p>
+<h2>9. 留什么证据，怎么交作业</h2>
+<p><strong>五人写代码前先约定四个接口。</strong> 这些是建议的接口约定，当前未创建仓库、脚本或实验结果。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>接口</th>
+<th>上游交给下游的内容</th>
+<th>如何在显卡空闲前并行工作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>② 编码</td>
+<td><code>encode(example, mapping)</code> 给出样本 ID、前缀 IDs、真实 label_id、正确后缀、候选前缀树</td>
+<td>在三类假数据上保证映射可逆，和③核对字段</td>
+</tr>
+<tr>
+<td>①④ 训练</td>
+<td><code>loss(logits, targets, legal_ids, beta)</code> 返回总损失、树损失、合法项和各位置 mₜ</td>
+<td>用浮点张量和手工标签检查，训练入口只切换 β</td>
+</tr>
+<tr>
+<td>③ 预测</td>
+<td><code>predict(example, mode)</code> 返回类别、原始输出或 77 类分数、合法性、置信度和延迟。P 另保留 R 与 Q 诊断</td>
+<td>先把假记录交⑤，不让统计依赖模型权重</td>
+</tr>
+<tr>
+<td>⑤ 汇总</td>
+<td><code>evaluate(records)</code> 检查一条题在每个 run 中恰好出现一次，输出主表和配对表</td>
+<td>手工覆盖正确、错误、无效、缺失、重复五种情况</td>
+</tr>
+</tbody></table></div>
+<p>每个 run 建议保留下列信息。</p>
+<ul>
+<li>配置及追溯。模型和数据 revision、代码版本、依赖、显卡和精度、样本 ID 哈希、提示模板、映射、训练种子、LoRA、β、训练规模及更新数。</li>
+<li>训练记录。每组的损失分量、合法概率、峰值显存、耗时与适配器位置。不同定义的总损失数值不能直接排名。</li>
+<li>逐题记录。每条保存 run_id、样本 ID、标签、预测、原始输出、合法性、置信度定义与值、延迟和按统一 label_id 顺序排列的 77 类 P。同时保存 R 的编号、Q 首选与正确路径分步合法质量。P 和 G 记录可按 ID 连接，避免重复模型调用。</li>
+<li>汇总与复核。主表八行、消融图、纠错与改错堆叠图、置信度可靠性图和混淆案例。另一个成员从逐题记录独立重算主指标，检查无重复、无漏题、没有用测试集调参。</li>
+</ul>
+<p><strong>10 分钟录屏建议。</strong> 1 分钟用一个客服问题区分判断与输出，2 分钟介绍生成和完整候选打分，2 分钟讲损失拆解及手算例，2 分钟讲主表与消融，2 分钟讲纠错、置信度、延迟与局限，最后 30 秒总结。优先把证据讲清，录制目标控制在 9 分半左右，给切换留余量。</p>
+<p><strong>课程交付核对。</strong> 五人一组。准备 Word 报告、纯文字报告、项目代码、PPT 展示录屏，报告标注实际贡献百分比并核到合计 100%。按总 PPT 第 3 页准备 <code>成员信息.txt</code>，列组长与全员姓名学号，组长按规定命名统一提交。评分标准写报告 20 分、录屏 16 分。实验分析分项 Word 写 8 分，总 PPT 第 5 页写 7 分，按完整分析准备，不自行推算额外分值。</p>
+<h3>依据与方法边界</h3>
+<ul>
+<li>课程材料为《选题三 基于大语言模型的结构化决策与后训练优化》第 1、3、5 节，《课程大作业及评分标准》和《NLP课程实验2026》第 3、5 页。3～5 天是小组实验目标，并非课程官方截止日。</li>
+<li><a href="https://arxiv.org/html/2610.02076v3#S3">LLM-as-Jev，§3.2～3.4 与附录 C</a> 给出数字后缀、全局打分、树分解与 KL 锚定。补零、单一权重消融、三档预算和错误分解属于本课程实验设计。</li>
+<li><a href="https://huggingface.co/Qwen/Qwen3-0.6B">Qwen3-0.6B 模型卡</a> 说明非思考模式，<a href="https://huggingface.co/docs/transformers/en/model_doc/qwen3#transformers.Qwen3ForCausalLM">Qwen3 Transformers 接口</a> 提供按位置计算 logits 的选项。实际接口以锁定版本为准。</li>
+<li>数据来自 <a href="https://huggingface.co/datasets/PolyAI/banking77">BANKING77</a>。ECE 的分桶定义参考 <a href="https://proceedings.mlr.press/v70/guo17a.html">Guo 等，2017</a>。</li>
+</ul>
+</article></section>
+<section id="assign" hidden><div class="buttons" style="margin-bottom:15px"><button id="download" class="primary">保存可填写的 Markdown 表格</button><button id="print">打印方案和记录表</button><span class="weak">记录表为空白模板，下载后由团队填写。</span></div><article class="paper" id="tasks"><h1>五人分工与实验记录表</h1>
+<p><strong>状态为待执行。</strong> 从 R00 开始。先用 <code>ssh zju-gpu-hkl</code> 确认学校服务器资源，本机 8 GB 是备用方案。可将角色名改成组员名，分工仅为建议。时间从开工算起，所有正式测试须在统一锁定配置之后进行。</p>
+<h2>1. 五个人各自交什么</h2>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>第一天先做</th>
+<th>主责交付</th>
+<th>谁复核</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>① 组长与方法（建议你）</td>
+<td>和④手算三类例子，定义损失接口</td>
+<td>树损失、附加项、参数冻结表、消融解释与统稿</td>
+<td>④复算梯度</td>
+</tr>
+<tr>
+<td>② 数据与标签</td>
+<td>定义 ID、分层清单、编号表、模板</td>
+<td>分词审计、数据指纹、扰动清单和错例</td>
+<td>③核查 ID 回映</td>
+</tr>
+<tr>
+<td>③ 推理与速度</td>
+<td>实现 G 和 77 项朴素 P</td>
+<td>缓存分块 P、Q 诊断、批量预测与同步延迟</td>
+<td>②对照原始输入</td>
+</tr>
+<tr>
+<td>④ 训练与设备</td>
+<td>先核实服务器和设备，再冻结环境与初始 LoRA</td>
+<td>单卡顺序训练、权重重载、学习曲线与 GPU 预算</td>
+<td>①复核公平性</td>
+</tr>
+<tr>
+<td>⑤ 评测与展示</td>
+<td>用手造预测验证统计</td>
+<td>八行主表、分桶图、配对区间、视频和交付清单</td>
+<td>①独立重算</td>
+</tr>
+</tbody></table></div>
+<h2>2. 任务顺序</h2>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>日期</th>
+<th>负责</th>
+<th>任务</th>
+<th>验收证据</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R00</td>
+<td>D1 开工</td>
+<td>①④</td>
+<td>检查本机项目与学校服务器，确认资源、缓存和目录</td>
+<td>记下实际节点、调度、显卡、配额、可用时段、运行位置或本机备用原因</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R01</td>
+<td>D1 上午</td>
+<td>①②</td>
+<td>定义 77 类编号与输入字段，固定训练池和验证集</td>
+<td>完整提示样例、清单哈希、编码可逆</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R02</td>
+<td>D1 上午</td>
+<td>①④</td>
+<td>验证三类手算与 β 两端</td>
+<td>P 和 Q 首选不同，SFT 损失与梯度一致</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R03</td>
+<td>D1 上午</td>
+<td>③⑤</td>
+<td>生成解析、置信度与计分用例</td>
+<td>无效记错，G 合法时与 R 相同，统计可重现</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R04</td>
+<td>D1 下午</td>
+<td>③</td>
+<td>校验长提示缓存分块</td>
+<td>3 条 × 77 项，保存最大差和首选</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R05</td>
+<td>D1 下午</td>
+<td>④</td>
+<td>S 和 T 各做 8 题记忆检查</td>
+<td>梯度、下降曲线、命中数、重载结果</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R06</td>
+<td>D1 晚</td>
+<td>①③④</td>
+<td>测每步与每题耗时，选 N 并冻结设置</td>
+<td>峰值显存、训练与评测预算、锁定表</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R07</td>
+<td>D1 晚</td>
+<td>③</td>
+<td>原始模型 B 的验证</td>
+<td>G 与 P 各一份全验证集记录</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R08</td>
+<td>D2</td>
+<td>④③</td>
+<td>单独从 B 初始化 S，训练并验证</td>
+<td>β=1，适配器、日志、两份验证预测</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R09</td>
+<td>D2</td>
+<td>④③</td>
+<td>单独从 B 初始化 T，训练并验证</td>
+<td>β=0，同上</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R10</td>
+<td>D2</td>
+<td>④③</td>
+<td>单独从 B 初始化 H，训练并验证</td>
+<td>β=0.25，同上</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R11</td>
+<td>D2 晚</td>
+<td>①⑤</td>
+<td>检查四份权重及全套验证，锁定测试协议</td>
+<td>版本、样本、参数、置信度、计时、附加项签核</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R12</td>
+<td>D3</td>
+<td>③④</td>
+<td>运行八行正式测试</td>
+<td>每行 3,080 个唯一 ID，同设备、无重试挑优</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R13</td>
+<td>D3</td>
+<td>②⑤</td>
+<td>配对归因、误差区间、可靠性图、失败案例</td>
+<td>八行表与四个分解恒等式均可复算</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>R14</td>
+<td>交付前</td>
+<td>全员</td>
+<td>报告、伪代码、展示视频与提交物审核</td>
+<td>指标可追溯、总贡献 100%、录屏 ≤10 分钟</td>
+<td>待做</td>
+</tr>
+<tr>
+<td>X01</td>
+<td>有余量</td>
+<td>②③</td>
+<td>原验证集固定 154 条，换行和换号</td>
+<td>两种扰动各报语义翻转率与准确率</td>
+<td>可选</td>
+</tr>
+<tr>
+<td>X02</td>
+<td>有余量</td>
+<td>④⑤</td>
+<td>匹配增加种子 43、44</td>
+<td>训练集不变，三种方法均补，另报均值和标准差</td>
+<td>可选</td>
+</tr>
+</tbody></table></div>
+<h2>3. 首日锁定表</h2>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>字段</th>
+<th>预设</th>
+<th>实际值与证据位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>组员与最后交付时间</td>
+<td>五人，3～5 天</td>
+<td>—</td>
+</tr>
+<tr>
+<td>代码、数据与模型版本</td>
+<td>Qwen3-0.6B、BANKING77</td>
+<td>—</td>
+</tr>
+<tr>
+<td>服务器预检</td>
+<td><code>ssh zju-gpu-hkl</code>，登录、调度、配额、可用卡与缓存</td>
+<td>—</td>
+</tr>
+<tr>
+<td>设备与环境</td>
+<td>学校单卡优先，本机 8 GB 备用。记录设备、精度、micro-batch 乘梯度累积及分块数</td>
+<td>—</td>
+</tr>
+<tr>
+<td>运行与恢复</td>
+<td>本地目录、远端目录、运行命令、作业号及日志、最近检查点、回传核验</td>
+<td>—</td>
+</tr>
+<tr>
+<td>训练 / 验证 / 测试</td>
+<td>N / 1,000 / 3,080</td>
+<td>—</td>
+</tr>
+<tr>
+<td>算力预算</td>
+<td>可用 GPU 小时、每更新秒数、G 与 P 毫秒数、峰值显存</td>
+<td>—</td>
+</tr>
+<tr>
+<td>配置与哈希</td>
+<td>模板、样本清单、映射、初始化、有效批量、学习率、β、种子</td>
+<td>—</td>
+</tr>
+<tr>
+<td>测试前锁定</td>
+<td>验证通过，测试 ID 唯一，附加实验提前登记</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<h2>4. 测试主表</h2>
+<p>各行独立报告原生置信度口径。以 P 的 Accuracy 作为训练方法的主要比较。原始预测目录、复核人和版本填到证据栏。破折号表示尚无结果。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>组别</th>
+<th>样本数</th>
+<th>Accuracy % ↑</th>
+<th>Macro-F1 % ↑</th>
+<th>ECE % ↓</th>
+<th>平均 ms ↓</th>
+<th>P95 ms</th>
+<th>合法率 %</th>
+<th>证据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>B-G</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>B-P</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>S-G</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>S-P</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>T-G</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>T-P</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>H-G</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>H-P</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<h2>5. 配对归因</h2>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>权重</th>
+<th>A 生成无效后选对</th>
+<th>B 生成合法但错后选对</th>
+<th>C 由对变错</th>
+<th>净增正确数 A+B−C</th>
+<th>核验</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>B</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>S</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>T</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>H</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p>另用 P 的中间量恢复合法贪心 R，无需再训练或调用模型。G 合法时，R 应与它一致。若不一致，先解释差异再归因。</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>权重</th>
+<th>G 合法但与 R 不同的题数</th>
+<th>R 正确数 − G 正确数</th>
+<th>P 正确数 − R 正确数</th>
+<th>净变化与上表一致</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>B</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>S</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>T</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>H</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p>每行净增数要等于 P 正确数减 G 正确数。主比较 H-P 减 T-P 的 Accuracy 变化为 ____ 个百分点，95% 配对区间为 ____。H-P 相对 S-P 为 ____ 个百分点。另写明种子数、是否只改善合法率、在哪些场景错误增加。</p>
+<h2>6. 提交前逐项核对</h2>
+<ul>
+<li><input disabled="" type="checkbox"> 八行原始记录可重算四项必做指标，百分数与百分点未混用。</li>
+<li><input disabled="" type="checkbox"> 同一 GPU 的延迟、精度、批量、预热和分块大小均记录清楚。若使用学校服务器，结果已回传并核对。</li>
+<li><input disabled="" type="checkbox"> 说明方法局限、无效输出与测试集使用规则。若课堂另发了格式或 AI 使用披露要求，按最新通知核验。</li>
+<li><input disabled="" type="checkbox"> Word 与纯文字报告一致，项目代码有运行说明和版本信息，材料不含凭据或个人路径依赖。</li>
+<li><input disabled="" type="checkbox"> 五人贡献按实际完成情况合计 100%，成员信息齐全，展示视频不超过 10 分钟。</li>
+</ul>
+</article></section>
+</main><footer>课程项目规划　·　离线可用　·　只计算预算，不载入模型或数据</footer>
+<script>
+const $=id=>document.getElementById(id)
+function show(id){
+ document.querySelectorAll('main section').forEach(el=>el.hidden=el.id!==id)
+ document.querySelectorAll('[data-tab]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.tab===id))
+ window.scrollTo(0,0)
+}
+document.querySelectorAll('[data-tab],[data-open]').forEach(el=>el.onclick=()=>show(el.dataset.tab||el.dataset.open))
+document.querySelectorAll('#guide h2').forEach((el,i)=>{el.id='s'+i;$('jump').add(new Option(el.innerText,el.id))})
+$('jump').onchange=()=>{let dest=$('jump').value;if(dest){$(dest).scrollIntoView();$('jump').value=''}}
+$('formulaGo').onclick=()=>{show('plan');$('s7').scrollIntoView()}
+$('selectAll').onclick=()=>{$('handoffText').focus();$('handoffText').select()}
+const fields=[...document.querySelectorAll('#budget input')]
+function calculate(){
+ const stats=$('stats')
+ if(fields.some(x=>!x.checkValidity()||x.valueAsNumber<=0||!Number.isFinite(x.valueAsNumber)||x.valueAsNumber>10000000)){stats.innerHTML='<p class="note">请填写有效的正数。验证集为 77～8,467 条，批量为 1～1,536 的整数。</p>';return}
+ const [h,a,g,p,d,b]=fields.map(x=>x.valueAsNumber),e=4*(d+3080+40)*(g+p)/3600000
+ const options=[10003-d,3072,1536].filter((x,i,A)=>x<=10003-d && A.indexOf(x)===i).map(n=>{
+   const steps=Math.ceil(n/b),t=3*steps*a/3600
+   return {n,steps,t,time:(t+e)*1.25}
+ })
+ const pick=options.find(o=>o.time<=h),r=pick||options[options.length-1]
+ const f=x=>x.toFixed(2)
+ const hours=pick?'所选档预计占用 '+f(r.time)+' 小时，剩余约 '+f(h-r.time)+' 小时。':'最小档还差约 '+f(r.time-h)+' 小时。'
+ stats.innerHTML='<div class="big">'+(pick?'建议每组训练 '+pick.n.toLocaleString("en-US")+' 条':'当前预算不足')+'</div><p>'+hours+'</p><div class="sheet"><table><thead><tr><th>训练条数</th><th>每组更新</th><th>三组训练 h</th><th>含评测与余量 h</th></tr></thead><tbody>'+options.map(o=>'<tr class="'+(o===pick?'active':'')+'"><td>'+o.n+'</td><td>'+o.steps+'</td><td>'+f(o.t)+'</td><td>'+f(o.time)+'</td></tr>').join('')+'</tbody></table></div>'+
+ '<b>'+(pick?'所选档':'最小档')+'的用时分配</b><div class="strip"><i style="width:'+r.t/r.time*100+'%"></i><i style="width:'+e/r.time*100+'%"></i></div><div class="legend"><span>训练 '+f(r.t)+' h</span><span>评测 '+f(e)+' h</span><span>余量 '+f((r.t+e)*.25)+' h</span></div><p class="weak">另跑两种验证集扰动，1,232 次 P 约需 '+f(1232*p/60000)+' 分钟，未计入主线。</p>'
+}
+fields.forEach(el=>el.oninput=()=>{$('mode').textContent='按本页输入估算。未修改的默认数值仍为示例，排期前请逐项核对。';calculate()})
+const original=$('mode').textContent
+$('clear').onclick=()=>{fields.forEach(x=>x.value=x.defaultValue);$('mode').textContent=original;calculate()}
+$('print').onclick=()=>window.print()
+$('download').onclick=()=>{
+const url=URL.createObjectURL(new Blob(["# 五人分工与实验记录表\n\n**状态为待执行。** 从 R00 开始。先用 `ssh zju-gpu-hkl` 确认学校服务器资源，本机 8 GB 是备用方案。可将角色名改成组员名，分工仅为建议。时间从开工算起，所有正式测试须在统一锁定配置之后进行。\n\n## 1. 五个人各自交什么\n\n| 角色 | 第一天先做 | 主责交付 | 谁复核 |\n|---|---|---|---|\n| ① 组长与方法（建议你） | 和④手算三类例子，定义损失接口 | 树损失、附加项、参数冻结表、消融解释与统稿 | ④复算梯度 |\n| ② 数据与标签 | 定义 ID、分层清单、编号表、模板 | 分词审计、数据指纹、扰动清单和错例 | ③核查 ID 回映 |\n| ③ 推理与速度 | 实现 G 和 77 项朴素 P | 缓存分块 P、Q 诊断、批量预测与同步延迟 | ②对照原始输入 |\n| ④ 训练与设备 | 先核实服务器和设备，再冻结环境与初始 LoRA | 单卡顺序训练、权重重载、学习曲线与 GPU 预算 | ①复核公平性 |\n| ⑤ 评测与展示 | 用手造预测验证统计 | 八行主表、分桶图、配对区间、视频和交付清单 | ①独立重算 |\n\n## 2. 任务顺序\n\n| 编号 | 日期 | 负责 | 任务 | 验收证据 | 状态 |\n|---|---|---|---|---|---|\n| R00 | D1 开工 | ①④ | 检查本机项目与学校服务器，确认资源、缓存和目录 | 记下实际节点、调度、显卡、配额、可用时段、运行位置或本机备用原因 | 待做 |\n| R01 | D1 上午 | ①② | 定义 77 类编号与输入字段，固定训练池和验证集 | 完整提示样例、清单哈希、编码可逆 | 待做 |\n| R02 | D1 上午 | ①④ | 验证三类手算与 β 两端 | P 和 Q 首选不同，SFT 损失与梯度一致 | 待做 |\n| R03 | D1 上午 | ③⑤ | 生成解析、置信度与计分用例 | 无效记错，G 合法时与 R 相同，统计可重现 | 待做 |\n| R04 | D1 下午 | ③ | 校验长提示缓存分块 | 3 条 × 77 项，保存最大差和首选 | 待做 |\n| R05 | D1 下午 | ④ | S 和 T 各做 8 题记忆检查 | 梯度、下降曲线、命中数、重载结果 | 待做 |\n| R06 | D1 晚 | ①③④ | 测每步与每题耗时，选 N 并冻结设置 | 峰值显存、训练与评测预算、锁定表 | 待做 |\n| R07 | D1 晚 | ③ | 原始模型 B 的验证 | G 与 P 各一份全验证集记录 | 待做 |\n| R08 | D2 | ④③ | 单独从 B 初始化 S，训练并验证 | β=1，适配器、日志、两份验证预测 | 待做 |\n| R09 | D2 | ④③ | 单独从 B 初始化 T，训练并验证 | β=0，同上 | 待做 |\n| R10 | D2 | ④③ | 单独从 B 初始化 H，训练并验证 | β=0.25，同上 | 待做 |\n| R11 | D2 晚 | ①⑤ | 检查四份权重及全套验证，锁定测试协议 | 版本、样本、参数、置信度、计时、附加项签核 | 待做 |\n| R12 | D3 | ③④ | 运行八行正式测试 | 每行 3,080 个唯一 ID，同设备、无重试挑优 | 待做 |\n| R13 | D3 | ②⑤ | 配对归因、误差区间、可靠性图、失败案例 | 八行表与四个分解恒等式均可复算 | 待做 |\n| R14 | 交付前 | 全员 | 报告、伪代码、展示视频与提交物审核 | 指标可追溯、总贡献 100%、录屏 ≤10 分钟 | 待做 |\n| X01 | 有余量 | ②③ | 原验证集固定 154 条，换行和换号 | 两种扰动各报语义翻转率与准确率 | 可选 |\n| X02 | 有余量 | ④⑤ | 匹配增加种子 43、44 | 训练集不变，三种方法均补，另报均值和标准差 | 可选 |\n\n## 3. 首日锁定表\n\n| 字段 | 预设 | 实际值与证据位置 |\n|---|---|---|\n| 组员与最后交付时间 | 五人，3～5 天 | — |\n| 代码、数据与模型版本 | Qwen3-0.6B、BANKING77 | — |\n| 服务器预检 | `ssh zju-gpu-hkl`，登录、调度、配额、可用卡与缓存 | — |\n| 设备与环境 | 学校单卡优先，本机 8 GB 备用。记录设备、精度、micro-batch 乘梯度累积及分块数 | — |\n| 运行与恢复 | 本地目录、远端目录、运行命令、作业号及日志、最近检查点、回传核验 | — |\n| 训练 / 验证 / 测试 | N / 1,000 / 3,080 | — |\n| 算力预算 | 可用 GPU 小时、每更新秒数、G 与 P 毫秒数、峰值显存 | — |\n| 配置与哈希 | 模板、样本清单、映射、初始化、有效批量、学习率、β、种子 | — |\n| 测试前锁定 | 验证通过，测试 ID 唯一，附加实验提前登记 | — |\n\n## 4. 测试主表\n\n各行独立报告原生置信度口径。以 P 的 Accuracy 作为训练方法的主要比较。原始预测目录、复核人和版本填到证据栏。破折号表示尚无结果。\n\n| 组别 | 样本数 | Accuracy % ↑ | Macro-F1 % ↑ | ECE % ↓ | 平均 ms ↓ | P95 ms | 合法率 % | 证据 |\n|---|---|---|---|---|---|---|---|---|\n| B-G | — | — | — | — | — | — | — | — |\n| B-P | — | — | — | — | — | — | — | — |\n| S-G | — | — | — | — | — | — | — | — |\n| S-P | — | — | — | — | — | — | — | — |\n| T-G | — | — | — | — | — | — | — | — |\n| T-P | — | — | — | — | — | — | — | — |\n| H-G | — | — | — | — | — | — | — | — |\n| H-P | — | — | — | — | — | — | — | — |\n\n## 5. 配对归因\n\n| 权重 | A 生成无效后选对 | B 生成合法但错后选对 | C 由对变错 | 净增正确数 A+B−C | 核验 |\n|---|---|---|---|---|---|\n| B | — | — | — | — | — |\n| S | — | — | — | — | — |\n| T | — | — | — | — | — |\n| H | — | — | — | — | — |\n\n另用 P 的中间量恢复合法贪心 R，无需再训练或调用模型。G 合法时，R 应与它一致。若不一致，先解释差异再归因。\n\n| 权重 | G 合法但与 R 不同的题数 | R 正确数 − G 正确数 | P 正确数 − R 正确数 | 净变化与上表一致 |\n|---|---|---|---|---|\n| B | — | — | — | — |\n| S | — | — | — | — |\n| T | — | — | — | — |\n| H | — | — | — | — |\n\n每行净增数要等于 P 正确数减 G 正确数。主比较 H-P 减 T-P 的 Accuracy 变化为 ____ 个百分点，95% 配对区间为 ____。H-P 相对 S-P 为 ____ 个百分点。另写明种子数、是否只改善合法率、在哪些场景错误增加。\n\n## 6. 提交前逐项核对\n\n- [ ] 八行原始记录可重算四项必做指标，百分数与百分点未混用。\n- [ ] 同一 GPU 的延迟、精度、批量、预热和分块大小均记录清楚。若使用学校服务器，结果已回传并核对。\n- [ ] 说明方法局限、无效输出与测试集使用规则。若课堂另发了格式或 AI 使用披露要求，按最新通知核验。\n- [ ] Word 与纯文字报告一致，项目代码有运行说明和版本信息，材料不含凭据或个人路径依赖。\n- [ ] 五人贡献按实际完成情况合计 100%，成员信息齐全，展示视频不超过 10 分钟。\n"],{type:'text/markdown;charset=utf-8'}))
+const el=document.createElement('a');el.href=url;el.download='BANKING77-实验记录表.md';el.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+}
+calculate()
+</script>
+</body></html>

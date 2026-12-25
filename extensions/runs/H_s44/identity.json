@@ -1,0 +1,31 @@
+{
+  "arm": "H_s44",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "driver": "595.58.03",
+    "host": "node04",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.9.1+cu126",
+    "total_MiB": 24126.1875,
+    "uuid": "72489934-8f82-ad8e-f0c2-6c2e8aa3bde5",
+    "visible": "GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5"
+  },
+  "effective_batch": 16,
+  "ext_config_sha256": "baa97b9a2321cd6288e22a85907659975804b20838be8d1ed5662256a506551d",
+  "init_sha256": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc",
+  "micro_batch": 4,
+  "order_sha256": "b0a0249c690127ae909cd75848eabbb3a3299b2996103c1e7670d9f682580d20",
+  "run_name": "H_s44",
+  "seed": 44,
+  "spec": {
+    "beta": 0.25,
+    "family": "multiseed",
+    "seed": 44
+  },
+  "total_updates": 563
+}

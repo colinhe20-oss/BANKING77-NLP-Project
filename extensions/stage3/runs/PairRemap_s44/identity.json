@@ -1,0 +1,11 @@
+{
+  "arm": "PairRemap",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "init": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc",
+  "micro": 4,
+  "order": "b0a0249c690127ae909cd75848eabbb3a3299b2996103c1e7670d9f682580d20",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "seed": 44,
+  "steps": 563,
+  "torch": "2.6.0+cu124"
+}

@@ -1,0 +1,2 @@
+C:\ZJU\Junior\NLP\banking77\.venv\Lib\site-packages\peft\utils\save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-0.6B - will assume that the vocabulary was not modified.
+  warnings.warn(

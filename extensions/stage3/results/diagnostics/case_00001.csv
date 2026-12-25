@@ -1,0 +1,19 @@
+id,seed,arm,condition,gold_code,pred_code,intent,correct
+test:00001,42,T,code1,8,18,card delivery estimate,0
+test:00001,42,Remap,code1,8,8,card arrival,1
+test:00001,42,T,code2,30,31,card not working,0
+test:00001,42,Remap,code2,30,30,card arrival,1
+test:00001,42,T,code3,46,40,card delivery estimate,0
+test:00001,42,Remap,code3,46,46,card arrival,1
+test:00001,43,T,code1,8,18,card delivery estimate,0
+test:00001,43,Remap,code1,8,8,card arrival,1
+test:00001,43,T,code2,30,31,card not working,0
+test:00001,43,Remap,code2,30,30,card arrival,1
+test:00001,43,T,code3,46,44,order physical card,0
+test:00001,43,Remap,code3,46,46,card arrival,1
+test:00001,44,T,code1,8,18,card delivery estimate,0
+test:00001,44,Remap,code1,8,8,card arrival,1
+test:00001,44,T,code2,30,31,card not working,0
+test:00001,44,Remap,code2,30,30,card arrival,1
+test:00001,44,T,code3,46,44,order physical card,0
+test:00001,44,Remap,code3,46,46,card arrival,1

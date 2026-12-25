@@ -1,0 +1,5 @@
+{"arm":"B","done":250,"n":1000,"phase":"boolq_eval","utc":"2026-12-24T02:36:55+00:00"}
+{"arm":"B","done":500,"n":1000,"phase":"boolq_eval","utc":"2026-12-24T02:37:37+00:00"}
+{"arm":"B","done":750,"n":1000,"phase":"boolq_eval","utc":"2026-12-24T02:38:21+00:00"}
+{"arm":"B","done":1000,"n":1000,"phase":"boolq_eval","utc":"2026-12-24T02:39:06+00:00"}
+{"G_acc":62.2,"G_valid":100.0,"P_acc":62.2,"P_ece":35.73,"arm":"B","n":1000,"phase":"boolq_done","utc":"2026-12-24T02:39:07+00:00"}

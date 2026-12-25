@@ -1,0 +1,9 @@
+{
+  "adapter_sha": "2af3bbaa4b6fed8b5aa0c6d41479238d6a858706365b0e2caf152566e9528c3c",
+  "condition": "original",
+  "mapping_sha": "4d9be6fae7469ce52b48e00852c3375f36f90110cd5b3378388361d5138d27f6",
+  "mode": "G",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "run": "HN_C_s44",
+  "split": "validation"
+}

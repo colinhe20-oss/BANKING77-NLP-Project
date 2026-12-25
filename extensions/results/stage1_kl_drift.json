@@ -1,0 +1,131 @@
+{
+  "H_s42": {
+    "test": {
+      "adapter_sha256": "d26d9c162ce128407e9446ec5dfc54d7be977cbe50baf66a34f305ddbd613233",
+      "conditioning": "gold_suffix_prefix",
+      "device": "NVIDIA GeForce RTX 4090",
+      "kl_type": "reverse",
+      "mean_pos_kl": [
+        2.603822053210969,
+        2.4096596415242155,
+        0.00035398487805594697
+      ],
+      "mean_total_kl": 5.01383567961324,
+      "n": 3080,
+      "n_classes": 77,
+      "p50_total_kl": 4.641588327340287,
+      "p95_total_kl": 11.87799895030039,
+      "positions": [
+        "first_digit",
+        "second_digit",
+        "bracket"
+      ],
+      "protocol": "extensions/results/kl_full_test/protocol.json",
+      "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+      "records": "extensions/results/kl_full_test/H_s42.jsonl",
+      "records_sha256": "d28f7ddeea1b2809f09a48f6cf278c7fc5c67a6d12f1dd5013a959ad4e7d4518",
+      "scope": "full_split",
+      "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+      "unit": "nats",
+      "vocabulary": "full"
+    },
+    "validation": {
+      "kl_type": "reverse",
+      "mean_pos_kl": [
+        2.562422880382099,
+        2.414655828868162,
+        0.0003328668348517567
+      ],
+      "mean_total_kl": 4.977411576085113,
+      "n": 1000,
+      "p50_total_kl": 4.680674581119092,
+      "p95_total_kl": 11.818120047535558
+    }
+  },
+  "S_s42": {
+    "test": {
+      "adapter_sha256": "8937f6906519e321e677c7abcad28e366af173080ecb9cbc9d0ad58ece9947fe",
+      "conditioning": "gold_suffix_prefix",
+      "device": "NVIDIA GeForce RTX 4090",
+      "kl_type": "reverse",
+      "mean_pos_kl": [
+        2.6003659554605787,
+        2.404197470603254,
+        0.00019509684618398084
+      ],
+      "mean_total_kl": 5.004758522910017,
+      "n": 3080,
+      "n_classes": 77,
+      "p50_total_kl": 4.648398794504828,
+      "p95_total_kl": 11.856614453119477,
+      "positions": [
+        "first_digit",
+        "second_digit",
+        "bracket"
+      ],
+      "protocol": "extensions/results/kl_full_test/protocol.json",
+      "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+      "records": "extensions/results/kl_full_test/S_s42.jsonl",
+      "records_sha256": "fc90587a58b61d5cba10b33e7c2334aa1822ee58463f48c6326d6dd0090eae63",
+      "scope": "full_split",
+      "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+      "unit": "nats",
+      "vocabulary": "full"
+    },
+    "validation": {
+      "kl_type": "reverse",
+      "mean_pos_kl": [
+        2.556889459107562,
+        2.3860577266990637,
+        0.00017834679310703904
+      ],
+      "mean_total_kl": 4.9431255325997325,
+      "n": 1000,
+      "p50_total_kl": 4.578743603754447,
+      "p95_total_kl": 11.773623518153542
+    }
+  },
+  "T_s42": {
+    "test": {
+      "adapter_sha256": "3ae3c7d53bc74895f901efc511d013efc99cfe19d2041aca56623dca4ae5c808",
+      "conditioning": "gold_suffix_prefix",
+      "device": "NVIDIA GeForce RTX 4090",
+      "kl_type": "reverse",
+      "mean_pos_kl": [
+        2.574650300802821,
+        2.43185800556884,
+        0.000571697801638481
+      ],
+      "mean_total_kl": 5.007080004173299,
+      "n": 3080,
+      "n_classes": 77,
+      "p50_total_kl": 4.6451240209062234,
+      "p95_total_kl": 11.876402165547733,
+      "positions": [
+        "first_digit",
+        "second_digit",
+        "bracket"
+      ],
+      "protocol": "extensions/results/kl_full_test/protocol.json",
+      "protocol_sha256": "5c52f1a88fd26ae2780c0a01fec84b01f8e35afbaf7cb8ab374c6ce2c2785af2",
+      "records": "extensions/results/kl_full_test/T_s42.jsonl",
+      "records_sha256": "63b55c45f667f14b9e5156724823c46a640bae5f8a75a91b3ac342f5589c2e35",
+      "scope": "full_split",
+      "test_sha256": "c5b804e4ed8d41c2162ea72782d23551f11a297ab782a4364cbbc10c5d3787fc",
+      "unit": "nats",
+      "vocabulary": "full"
+    },
+    "validation": {
+      "kl_type": "reverse",
+      "mean_pos_kl": [
+        2.5361983325515793,
+        2.3999704439537255,
+        0.0005596404053421793
+      ],
+      "mean_total_kl": 4.936728416910647,
+      "n": 1000,
+      "p50_total_kl": 4.625636358110569,
+      "p95_total_kl": 11.725399596385248
+    }
+  }
+}

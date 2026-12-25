@@ -1,0 +1,10 @@
+verified test predictions 24640
+B-G 438/3080 Acc=14.221 F1=11.890 ECE=37.931 latency=183.976 valid=3067
+B-P 467/3080 Acc=15.162 F1=12.696 ECE=38.022 latency=180.706 valid=3080
+S-G 2430/3080 Acc=78.896 F1=78.596 ECE=2.453 latency=191.790 valid=3080
+S-P 2445/3080 Acc=79.383 F1=79.084 ECE=2.017 latency=191.774 valid=3080
+T-G 2446/3080 Acc=79.416 F1=79.243 ECE=1.775 latency=192.027 valid=3080
+T-P 2459/3080 Acc=79.838 F1=79.683 ECE=2.033 latency=195.975 valid=3080
+H-G 2440/3080 Acc=79.221 F1=79.023 ECE=1.996 latency=200.191 valid=3080
+H-P 2445/3080 Acc=79.383 F1=79.167 ECE=1.621 latency=197.271 valid=3080
+paired bootstrap {'seed': 2026, 'n': 3080, 'replicates': 10000, 'delta': -0.004545454545454545, 'lo': -0.01103896103896104, 'hi': 0.001948051948051948, 'wins': 44, 'losses': 58, 'ties': 2978}

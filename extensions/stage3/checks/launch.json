@@ -1,0 +1,92 @@
+{
+  "3090": {
+    "identity": {
+      "arm": "T",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "init": "4ea4feaaadf022d722779a6f23835a8030afa5c577cba182af3c4f0223b112af",
+      "micro": 4,
+      "order": "ad0df2ab87ed7b591a80b6a63f6fcb1936382a79df85af1c959130386c7e27cb",
+      "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+      "seed": 43,
+      "steps": 563,
+      "torch": "2.6.0+cu124"
+    },
+    "timing": {
+      "G": 0.22956751860264274,
+      "P": 0.2241674773188101,
+      "est_eval_h": 29.96926882105569
+    },
+    "update": {
+      "arm": "T",
+      "loss": 4.998315334320068,
+      "peak_MiB": 1609.89306640625,
+      "seed": 43,
+      "step": 1,
+      "utc": "2026-12-24T14:21:08+00:00"
+    },
+    "worker": {
+      "assigned": [
+        "T_s43",
+        "HN_C_s43",
+        "Random_s43",
+        "Pair_s43",
+        "Remap_s43",
+        "PairRemap_s43",
+        "HN_C_s44",
+        "Random_s44"
+      ],
+      "deterministic": true,
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+      "torch": "2.6.0+cu124",
+      "uuid": "955f452e-1198-9afb-1705-c26dd2140cf4",
+      "worker": "3090"
+    }
+  },
+  "4090": {
+    "identity": {
+      "arm": "T",
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "init": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+      "micro": 4,
+      "order": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+      "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+      "seed": 42,
+      "steps": 563,
+      "torch": "2.6.0+cu124"
+    },
+    "timing": {
+      "G": 0.26600495054283074,
+      "P": 0.2577686349550883,
+      "est_eval_h": 34.50280301400771
+    },
+    "update": {
+      "arm": "T",
+      "loss": 1.1945247650146484,
+      "peak_MiB": 1658.26171875,
+      "seed": 42,
+      "step": 200,
+      "utc": "2026-12-24T14:20:37+00:00"
+    },
+    "worker": {
+      "assigned": [
+        "T_s42",
+        "HN_C_s42",
+        "Random_s42",
+        "Pair_s42",
+        "Remap_s42",
+        "PairRemap_s42",
+        "T_s44",
+        "Pair_s44",
+        "Remap_s44",
+        "PairRemap_s44"
+      ],
+      "deterministic": true,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+      "torch": "2.6.0+cu124",
+      "uuid": "48947895-ee47-79b7-57e1-2536a3075724",
+      "worker": "4090"
+    }
+  }
+}

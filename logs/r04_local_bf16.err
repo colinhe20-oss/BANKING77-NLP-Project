@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\ZJU\Junior\NLP\banking77\tests\cache.py", line 79, in <module>
+    tiny() if args.phase=='tiny' else real(args.dtype)
+                                      ~~~~^^^^^^^^^^^^
+  File "C:\ZJU\Junior\NLP\banking77\tests\cache.py", line 70, in real
+    raise RuntimeError('R04 tolerance or argmax failed. Investigate before training.')
+RuntimeError: R04 tolerance or argmax failed. Investigate before training.

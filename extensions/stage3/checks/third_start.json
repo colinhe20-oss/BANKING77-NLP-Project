@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-24 23:15",
+  "benchmark": {
+    "device": {
+      "bf16_supported": true,
+      "capability": [
+        8,
+        6
+      ],
+      "cuda": "12.4",
+      "driver": "580.105.08",
+      "host": "ZDrxbA",
+      "name": "NVIDIA GeForce RTX 3090",
+      "torch": "2.6.0+cu124",
+      "total_MiB": 24124.1875,
+      "uuid": "bc9848d2-ea19-5060-606e-3738670f802a",
+      "visible": "GPU-bc9848d2-ea19-5060-606e-3738670f802a"
+    },
+    "metrics": {
+      "G": {
+        "batch_s": 3.1070574149489403,
+        "critical": 0,
+        "errors": [],
+        "matches": 40,
+        "max_error": 3.7512625097102514e-05,
+        "n": 40,
+        "serial_s": 9.268305510282516,
+        "speedup": 2.982984950870252
+      },
+      "P": {
+        "batch_s": 3.248106312006712,
+        "critical": 0,
+        "errors": [],
+        "matches": 40,
+        "max_error": 3.93763388386037e-05,
+        "n": 40,
+        "serial_s": 9.031791996210814,
+        "speedup": 2.780633122390284
+      }
+    },
+    "run": "T_s43",
+    "utc": "2026-12-24T15:15:10+00:00"
+  },
+  "completed": [
+    "T_s42",
+    "HN_C_s42",
+    "T_s43",
+    "HN_C_s43"
+  ],
+  "name": "NVIDIA GeForce RTX 3090",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "purpose": "perturbation evaluation only",
+  "status": "第三台 3090 已启动扰动评测，预测数量仅统计已回收并合并的记录",
+  "uuid": "bc9848d2-ea19-5060-606e-3738670f802a"
+}

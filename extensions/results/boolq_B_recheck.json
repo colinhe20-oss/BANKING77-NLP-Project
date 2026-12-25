@@ -1,0 +1,54 @@
+{
+  "G": {
+    "acc": 0.622,
+    "correct": 622,
+    "ece": 0.35726609982989505,
+    "valid_rate": 1.0
+  },
+  "P": {
+    "acc": 0.622,
+    "correct": 622,
+    "ece": 0.35728662423494945,
+    "valid_rate": 1.0
+  },
+  "before_last_id": "boolq_val:01801",
+  "before_n": 551,
+  "completed": "2026-12-24T02:39:07+00:00",
+  "definition": "1] -> No, 2] -> Yes, G=greedy, P=normalized two complete suffix scores",
+  "evaluation": "numbered BoolQ, frozen B, full rerun from scratch, not a splice",
+  "first_previously_missing_id": "boolq_val:01805",
+  "hashes": {
+    "extensions/archive/before_full_kl_20261224/runs/B/boolq/preds.jsonl": "e70335492cb97801a5dcc6344b7f11e90b4cc877f1ebba0668ad99ec824f8e74",
+    "extensions/archive/before_full_kl_20261224/runs/B/boolq/summary.json": "eeca485811800d0ef6d0b101e2b24d45cf4c3d329befa23f0b01cb8023067edb",
+    "extensions/data/boolq/validation_1000.jsonl": "6d09b62ca12b845ea5c8b2cf76ae710d8917a531128cf0260683879605a5bcb5",
+    "extensions/logs/recover_boolq_b_20261224.log": "4b6bca1aaeafc5bb6e473473edab17beeb577303bf05d3b39d46ff9e37a8c854",
+    "extensions/logs/recover_boolq_b_20261224.meta.json": "0ff9fad31a66f81911c526d7c59d7cdc0ac4dc846f0f7441d6884af225507ea7",
+    "extensions/runs/B/boolq/preds.jsonl": "c3ff77159d496db999831e1e304d46975d7cc4a2a92b2b4e4d6897e19e59a327",
+    "extensions/runs/B/boolq/summary.json": "da70bfbbe52288c18ca9aa611fd3129c48004fb8f071123b93d68de4649d3cc7"
+  },
+  "ids_and_labels_equal_source": true,
+  "last_id": "boolq_val:03269",
+  "matching_prior_fields": [
+    "g_conf",
+    "g_pred",
+    "g_raw",
+    "g_valid",
+    "id",
+    "label_id",
+    "p_conf",
+    "p_pred",
+    "p_probs",
+    "p_scores",
+    "prefix_tokens"
+  ],
+  "matching_prior_rows_except_timing": 551,
+  "missing_n": 449,
+  "missing_part_n_correct": 281,
+  "n_predicted_yes": {
+    "G": 1000,
+    "P": 1000
+  },
+  "n_unique": 1000,
+  "prior_non_timing_metrics_match": true,
+  "source_size": 1000
+}

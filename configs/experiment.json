@@ -1,0 +1,63 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "dataset": "PolyAI/banking77",
+  "split_seed": 2026,
+  "train_seed": 42,
+  "n_validation": 1000,
+  "n_test": 3080,
+  "train_options": [
+    9003,
+    3072,
+    1536
+  ],
+  "epochs": 1,
+  "beta": {
+    "S": 1.0,
+    "T": 0.0,
+    "H": 0.25
+  },
+  "lora": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "bias": "none",
+    "task_type": "CAUSAL_LM"
+  },
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0,
+  "warmup_ratio": 0.05,
+  "scheduler": "linear",
+  "max_grad_norm": 1.0,
+  "effective_batch": 16,
+  "micro_batch": 1,
+  "gradient_checkpointing": true,
+  "attention": "sdpa",
+  "precision": "bfloat16",
+  "eval_precision": "float32",
+  "eval_tf32": false,
+  "sequence_cap": 1024,
+  "eval_batch_size": 1,
+  "warmup_examples": 20,
+  "benchmark_examples": 128,
+  "train_warmup_updates": 3,
+  "train_measure_updates": 10,
+  "max_toy_steps": 40,
+  "ece_bins": 15,
+  "bootstrap_seed": 2026,
+  "bootstrap_samples": 10000,
+  "decision": {
+    "G": "unmasked greedy, stop at right bracket or EOS or longest code length",
+    "P": "FP32 global softmax over 77 complete suffix log probabilities",
+    "R": "legal greedy",
+    "Q": "product of local legal softmaxes"
+  },
+  "branch_chunk": 8,
+  "primary": "H-P minus T-P accuracy",
+  "extensions": [],
+  "adapter_eval": "unmerged"
+}

@@ -1,0 +1,9 @@
+{
+  "adapter_sha": "a2093d742e5e54f1e832ae53780c55dc97c65dbec5314dc459910876bf67358c",
+  "condition": "code1",
+  "mapping_sha": "0bfc48e77d9c1550640a28ad57083da1da3bcae662b59862031d3f291d583c30",
+  "mode": "P",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "run": "PairRemap_s42",
+  "split": "test"
+}

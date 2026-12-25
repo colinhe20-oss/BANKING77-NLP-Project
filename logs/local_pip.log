@@ -1,0 +1,6 @@
+PIP_TEMP_PREFLIGHT_OK C:\ZJU\Junior\NLP\banking77\.codex-tmp\pip\run-9181bacca9bf4109a6b18f1f7bb68d00
+Collecting peft==0.17.1
+  Downloading peft-0.17.1-py3-none-any.whl.metadata (14 kB)
+Downloading peft-0.17.1-py3-none-any.whl (504 kB)
+Installing collected packages: peft
+Successfully installed peft-0.17.1

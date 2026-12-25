@@ -1,0 +1,11 @@
+{
+  "arm": "T",
+  "steps": 563,
+  "examples": 9003,
+  "adapters": 112,
+  "optimizer_slots": 112,
+  "matched_log": true,
+  "rng_state_present": true,
+  "weights_only_cpu_read": true,
+  "equal_to_final_adapter": true
+}

@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-20T15:46:35.5553926+08:00",
+  "pid": 1744,
+  "command": "python -B -u -m tests.cache real --dtype float32",
+  "host": "COLINHE06"
+}

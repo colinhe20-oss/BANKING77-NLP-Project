@@ -1,0 +1,15 @@
+# Recorded run. Obtain the CUDA build of torch from the matching PyTorch distribution.
+# Python 3.13.7 on Windows-11-10.0.26300-SP0
+torch==2.11.0+cu128
+transformers==4.56.1
+peft==0.17.1
+numpy==2.3.2
+pyarrow==24.0.0
+accelerate==1.16.0
+huggingface_hub==0.36.2
+safetensors==0.8.0
+tokenizers==0.22.0
+scikit-learn==1.7.1
+scipy==1.16.1
+requests==2.32.4
+matplotlib==3.10.6

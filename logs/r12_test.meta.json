@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-20T17:54:31.4702009+08:00",
+  "pid": 18176,
+  "command": "python -B -u -m src.evaluation test",
+  "host": "COLINHE06"
+}

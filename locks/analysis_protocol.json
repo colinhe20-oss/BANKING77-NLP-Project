@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-20T09:53:57.996235+00:00",
+  "files": {
+    "analysis/aggregate.py": "21c83f1ddb76ff9233349161d8eabbed757c63f9b9b9c010bcdfa1053073650b",
+    "analysis/independent.py": "b9041441841326d573051a0725cc4c4aceafb43a769cc66628f1031dad27c2de",
+    "analysis/checkpoint.py": "ccc43c015d690b7d51841c62ff059ea7bf8ed8424966c9400fb3a48c545ab621",
+    "src/metrics.py": "7c90a1f9ac0b2a13b49ddd770d24e757ee89ee2ca2c78b859b0a9035e48eda24",
+    "src/evaluation.py": "59ecda0d4e4ddae629fedea94c1b303ee2cb8b7802780ed2df75b347f7408e0b",
+    "configs/experiment.json": "662d47cf8177d964744d9bbd610772f75d93acb8b891fbc695a60e64b041b502",
+    "locks/train_protocol.json": "b3c29c693d723feaa82ce88b8b037cec11ef63cab5c10b53a91b2e951e7827d6",
+    "checks/recompute_validation.json": "3d9e93412172d297a6ff531bbfaebe91f75dbbad350baa167e56746587c166ae",
+    "results/validation/summary.json": "7f09d91487c2021800d625c95c143d21ae2b33001df791a7c38635c4ca4675cf",
+    "checks/cpu_checkpoint_S_563.json": "1bc34520fa367a08a4e062ac87dae8a4b5bc37ed3a7abaeb3fa645b658789aca",
+    "checks/cpu_checkpoint_T_563.json": "9d6065741388649deca01d6f55172e6106e5d6a1d0732ff9329936e079f06cd3",
+    "checks/cpu_checkpoint_H_563.json": "91e074e55dee5444a5bf12591a9c82b883cd35dda419583b10e9645e43f514ed"
+  },
+  "source": "Original 3080 labeled examples. No filtering, overlap cases listed separately.",
+  "primary": "H-P minus T-P Accuracy. Also report S-P, macro-F1, uncalibrated 15-bin ECE and timing.",
+  "interval": "Paired sample-ID bootstrap. RNG 2026, n=3080, repeats=10000, percentile 2.5 and 97.5.",
+  "calibration": "Native confidence on all examples. Additional P confidence of each chosen class restricted to valid G, per weights.",
+  "decomposition": "A + B - C and (R - G) + (P - R), same IDs per weights. R must equal G where G is valid.",
+  "cases": "At most 2 per type and weight, highest confidence in the final chosen answer, ties by ID. Include H/T discordant examples.",
+  "additional_experiments": []
+}

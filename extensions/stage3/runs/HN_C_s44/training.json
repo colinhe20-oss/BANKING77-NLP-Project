@@ -1,0 +1,34 @@
+{
+  "adapter_config": "ee81534f17ed1a36ee79b82b2cf55a6ab35e82bfb49f7e4371d6d78f9f6632e8",
+  "adapter_sha": "2af3bbaa4b6fed8b5aa0c6d41479238d6a858706365b0e2caf152566e9528c3c",
+  "arm": "HN_C",
+  "completed": "2026-12-24T17:28:57+00:00",
+  "compute_s": 1128.4339527916163,
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.4",
+    "driver": "580.76.05",
+    "host": "wQMj4R",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.6.0+cu124",
+    "total_MiB": 24124.1875,
+    "uuid": "955f452e-1198-9afb-1705-c26dd2140cf4",
+    "visible": "GPU-955f452e-1198-9afb-1705-c26dd2140cf4"
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "history_sha": "43d1c7e2dd2f2350e2f2aa71a82d4d5b7969f76657a53d65ed0642909057e208",
+  "init": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc",
+  "micro": 4,
+  "n": 9003,
+  "n_negative": 0,
+  "order": "b0a0249c690127ae909cd75848eabbb3a3299b2996103c1e7670d9f682580d20",
+  "peak_MiB": 1658.26171875,
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "seed": 44,
+  "steps": 563,
+  "torch": "2.6.0+cu124"
+}

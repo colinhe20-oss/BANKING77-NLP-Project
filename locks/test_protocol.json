@@ -1,0 +1,372 @@
+{
+  "acceptance": "all four weight identities and eight validation rows checked before any test data retrieval",
+  "chosen_checkpoint": "single epoch final",
+  "decision": [
+    "G",
+    "P"
+  ],
+  "decision_protocol": {
+    "adapter_eval": "unmerged",
+    "attention": "sdpa",
+    "benchmark_examples": 128,
+    "beta": {
+      "H": 0.25,
+      "S": 1.0,
+      "T": 0.0
+    },
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 2026,
+    "branch_chunk": 8,
+    "dataset": "PolyAI/banking77",
+    "decision": {
+      "G": "unmasked greedy, stop at right bracket or EOS or longest code length",
+      "P": "FP32 global softmax over 77 complete suffix log probabilities",
+      "Q": "product of local legal softmaxes",
+      "R": "legal greedy"
+    },
+    "ece_bins": 15,
+    "effective_batch": 16,
+    "epochs": 1,
+    "eval_batch_size": 1,
+    "eval_precision": "float32",
+    "eval_tf32": false,
+    "extensions": [],
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0001,
+    "lora": {
+      "bias": "none",
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "r": 8,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "task_type": "CAUSAL_LM"
+    },
+    "max_grad_norm": 1.0,
+    "max_toy_steps": 40,
+    "micro_batch": 1,
+    "model": "Qwen/Qwen3-0.6B",
+    "n_test": 3080,
+    "n_validation": 1000,
+    "optimizer": "AdamW",
+    "precision": "bfloat16",
+    "primary": "H-P minus T-P accuracy",
+    "scheduler": "linear",
+    "sequence_cap": 1024,
+    "split_seed": 2026,
+    "train_measure_updates": 10,
+    "train_options": [
+      9003,
+      3072,
+      1536
+    ],
+    "train_seed": 42,
+    "train_warmup_updates": 3,
+    "warmup_examples": 20,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.0
+  },
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.8",
+    "driver": "621.47",
+    "host": "Colinhe06",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "total_MiB": 8187.5,
+    "uuid": "c063690e-f7af-6300-9502-585f799b7eac",
+    "visible": "default"
+  },
+  "diagnostics": [
+    "R",
+    "Q"
+  ],
+  "extra_runs": [],
+  "files": {
+    "locks/train_protocol.json": "b3c29c693d723feaa82ce88b8b037cec11ef63cab5c10b53a91b2e951e7827d6",
+    "runs/B/validation/G.done.json": "484843cc041b9c5cea90a7fcd04fa120a92f4197cbde907e91e24376e909a0c2",
+    "runs/B/validation/G.jsonl": "4603a4d19a5df905b67e89abb24cd00bf295fed3f6976e7689ea4f7910b7d1b2",
+    "runs/B/validation/G.protocol.json": "0407fb349e08933fd7101743d918c93525b1c4f5d31402445724802219c9f68e",
+    "runs/B/validation/G.start_0000_1797753305351451800.json": "df8b074ac0314cece656ef84f3de4af585bef5056ef061ddad7126666109538a",
+    "runs/B/validation/P.done.json": "8b56346a3f170ea29b82467b992f807f2ea82b4e3d313bc5afcd83d838473014",
+    "runs/B/validation/P.jsonl": "5e82706939d9c304cefb10ade0c71efb9770f92f6c38b24dade4440abb12b035",
+    "runs/B/validation/P.protocol.json": "166146d23eb72e970172de2a2b7ddb4430dfabbf77ef62740cd220f3ebb0b1aa",
+    "runs/B/validation/P.start_0000_1797753493324854800.json": "5b862e9314e34fc4069278e0c87b7563417cbb4b5a2b337e6dfcee91f0b4c736",
+    "runs/B/validation/summary.json": "5ebc4c26312ff982f6e73fe5d5bcce273df9f9e1bd790c78af21ff8f4dd795e4",
+    "runs/H/adapter/README.md": "c9931f86992aa7df173bfcdec1c0feb627cfd18ea38788e1c46243802900989f",
+    "runs/H/adapter/adapter_config.json": "2be0d3db20079090d4cb5365176fac8c1af1b32523229386bfc98b7f25e68529",
+    "runs/H/adapter/adapter_model.safetensors": "d26d9c162ce128407e9446ec5dfc54d7be977cbe50baf66a34f305ddbd613233",
+    "runs/H/identity.json": "1b2e3a22b234fdf6327c2cd25b9fe145a883a021b53a9423041b1667682d8855",
+    "runs/H/training.json": "fffd5f3bf92863df7dcefbc4b9de7173d212f4b8bc406ce452bbce39baced32a",
+    "runs/H/updates.jsonl": "9c3598fd8f12e335ffda1cbb391d809eda5cb3f1fae04a2fb41086112edccf2f",
+    "runs/H/validation/G.done.json": "34718652365ea2dd4d0f78bb7e670b720ee3e44b231e724d8c7b71b6c15048da",
+    "runs/H/validation/G.jsonl": "9b7f40e5f795e40d4d7c867d8b142b64c6ca0a9490b92bc8e3fadea83a236a34",
+    "runs/H/validation/G.protocol.json": "ee950e2aa2d7613a64206b4465ce6df873918fac4f389ea11d654d52850a6711",
+    "runs/H/validation/G.start_0000_1797759976783940200.json": "1da6533a873690533aa2e4e2a85628ca4b93922bd90f0206971f1a8f574d08d6",
+    "runs/H/validation/P.done.json": "d39271ee54df4748a8c1c85ab3fef926db040e742a608cdab415dc5998e854a1",
+    "runs/H/validation/P.jsonl": "a063fc7a300f5fb1ca647c29f27128bfb4142170dda1f40d3bd849a778bf0b9c",
+    "runs/H/validation/P.protocol.json": "cfdde81684686973b19753e8187f418d713d61ca58527f33d18ebb79ff1e4159",
+    "runs/H/validation/P.start_0000_1797760184936791600.json": "40d4e5d0076c8c76a960b953cc14a079b4e0294d54da97b05bf4143012ba2fce",
+    "runs/H/validation/summary.json": "83b4f7a8eae24a0fe5ab4bec8e4acce4bfeef4af122bad99e898a9f03674d150",
+    "runs/S/adapter/README.md": "c9931f86992aa7df173bfcdec1c0feb627cfd18ea38788e1c46243802900989f",
+    "runs/S/adapter/adapter_config.json": "2be0d3db20079090d4cb5365176fac8c1af1b32523229386bfc98b7f25e68529",
+    "runs/S/adapter/adapter_model.safetensors": "8937f6906519e321e677c7abcad28e366af173080ecb9cbc9d0ad58ece9947fe",
+    "runs/S/identity.json": "a78c54998931a0b5891fb66d3ac99e33bf08e6acd38a333c8f54a0f4f3ba50e0",
+    "runs/S/training.json": "ac36023ffbff2a922ddd739f3768aaa7705b3d99120e1a9d9818854f9a2d4e55",
+    "runs/S/updates.jsonl": "4003fc9983aca42d90979884843b1c5b6b8073c97dea2c2d23c304ad5529dc8a",
+    "runs/S/validation/G.done.json": "dc818d77eafb0284e36add981bddf51183db9a7d22551b7a25077204f211cac4",
+    "runs/S/validation/G.jsonl": "07ef9ee62c6df78f457d2cfd1e35c42ccfa19aef79e8699de679b824d596a20e",
+    "runs/S/validation/G.protocol.json": "9b3c189813208c34f3b8c700425b483a6c34fffa015f2762ebe17be3f5a07c3a",
+    "runs/S/validation/G.start_0000_1797755493600471200.json": "3c3459abc41a644841ad106cce43d50c53e9458cfdd72489c1957c4f5d7e6191",
+    "runs/S/validation/P.done.json": "29ab39ac0a787c622a1c433436676cefce386bb34b3c5c8840699220b8e707bd",
+    "runs/S/validation/P.jsonl": "c265db20522729741285d1f0a06119f9905934c4bdbad2e228140e6a7ecf0cf5",
+    "runs/S/validation/P.protocol.json": "9ebbc572c71382a4bd2a73a243175fea858420fdf2eee2fc43d235c919a3401d",
+    "runs/S/validation/P.start_0000_1797755698964153900.json": "582e6d260da774f614d1240a9fa0cc68089597c770e646e7b02c48b67daf807d",
+    "runs/S/validation/summary.json": "72508a07b1eecdf77b162f2f6704e9907255f070b4a8021a75ee01ae5c4ad185",
+    "runs/T/adapter/README.md": "c9931f86992aa7df173bfcdec1c0feb627cfd18ea38788e1c46243802900989f",
+    "runs/T/adapter/adapter_config.json": "2be0d3db20079090d4cb5365176fac8c1af1b32523229386bfc98b7f25e68529",
+    "runs/T/adapter/adapter_model.safetensors": "3ae3c7d53bc74895f901efc511d013efc99cfe19d2041aca56623dca4ae5c808",
+    "runs/T/identity.json": "b6761bb58b1dfbb36730ef21db0652fa2c313c0b535d92045477e4b8c0618de5",
+    "runs/T/training.json": "116c5669a7bc92ff1453fb81eee6c5f02a4b31aded263a7f8f3e1b8739894268",
+    "runs/T/updates.jsonl": "a201e424c6926250f3acc9a9c225fb174f98ab79d5161fd9dc6cb28d3302c607",
+    "runs/T/validation/G.done.json": "c835be095691c504c384cba65331fe614576a4465c1ae5d36f8a6fe85e8caef8",
+    "runs/T/validation/G.jsonl": "cbd19bc02875b03b39170f10b0490694bfba4a4d3b3658f9b7a8bdc081c5e1b0",
+    "runs/T/validation/G.protocol.json": "0cf7cad514de858699b8edc8c83f6b1689d6d63e00dabe7bb574d093fa40fb61",
+    "runs/T/validation/G.start_0000_1797757691391807900.json": "3a7cdf8e5d746798fc467e10b765b83900bfe6d053a674b76bdd937e3108086c",
+    "runs/T/validation/P.done.json": "700a666c02251be0a1a52b1f334b345b517eddf736cef3feaaa90cf5acb12403",
+    "runs/T/validation/P.jsonl": "9cf298a816ef2cebee1cc23b307b33a00ee9f5e7d06e19810664b9443099464c",
+    "runs/T/validation/P.protocol.json": "ed9536dbe0a5ed1ef59b8d4ecf95794f43db1e409eb64dc74b48ac06fb0e3414",
+    "runs/T/validation/P.start_0000_1797757895574487900.json": "dc940508c67f61835f91a4bd6eda0611d313e045231fd4204bc9468653639dc5",
+    "runs/T/validation/summary.json": "cefa026e309dab6a5d7c2764adb141594fa5fb4092ba4da03ccf7ba8bd069956",
+    "scripts/fetch.py": "06ed949acd540fa977c020ae86a5643625c81127e077e4c72daee78dc59fce2d"
+  },
+  "methods": [
+    "B",
+    "S",
+    "T",
+    "H"
+  ],
+  "n_test_questions": 3080,
+  "n_test_records": 24640,
+  "n_validation_records": 8000,
+  "test_data_downloaded": false,
+  "timestamp": "2026-12-20T09:54:02+00:00",
+  "validation_review": {
+    "B": {
+      "G": {
+        "accuracy": 0.138,
+        "correct": 138,
+        "ece": 0.3709943378509973,
+        "latency_mean_ms": 183.7895158,
+        "macro_f1": 0.116712218498883,
+        "n": 1000,
+        "p50_ms": 182.0232,
+        "p95_ms": 205.59571499999998,
+        "valid_rate": 0.996
+      },
+      "P": {
+        "accuracy": 0.14,
+        "correct": 140,
+        "ece": 0.3808495528772473,
+        "latency_mean_ms": 186.96903899999998,
+        "macro_f1": 0.1172373962355792,
+        "n": 1000,
+        "p50_ms": 184.8406,
+        "p95_ms": 204.56857,
+        "valid_rate": 1.0
+      },
+      "pair": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "common": {
+          "G_ece_on_P": 0.3732112040256999,
+          "P_ece_on_P": 0.38184619363561934,
+          "n": 996
+        },
+        "delta": 0.002,
+        "g_correct": 138,
+        "g_p_disagreement": 0.093,
+        "g_r_violations": [],
+        "mean_gold_m": [
+          0.9969500607550145,
+          0.9974693786501885,
+          0.9999399260878563
+        ],
+        "n": 1000,
+        "net": 2,
+        "p_correct": 140,
+        "p_minus_r": -1,
+        "p_q_disagreement": 0.004,
+        "q_correct": 140,
+        "r_correct": 141,
+        "r_minus_g": 3
+      }
+    },
+    "H": {
+      "G": {
+        "accuracy": 0.76,
+        "correct": 760,
+        "ece": 0.028693368414125116,
+        "latency_mean_ms": 203.9260639,
+        "macro_f1": 0.7608298551502355,
+        "n": 1000,
+        "p50_ms": 198.382,
+        "p95_ms": 237.62666499999997,
+        "valid_rate": 1.0
+      },
+      "P": {
+        "accuracy": 0.762,
+        "correct": 762,
+        "ece": 0.02458620490133765,
+        "latency_mean_ms": 201.11930610000002,
+        "macro_f1": 0.7623479819735014,
+        "n": 1000,
+        "p50_ms": 198.0592,
+        "p95_ms": 225.452515,
+        "valid_rate": 1.0
+      },
+      "pair": {
+        "A": 0,
+        "B": 6,
+        "C": 4,
+        "common": {
+          "G_ece_on_P": 0.027858256101608306,
+          "P_ece_on_P": 0.02458620490133765,
+          "n": 1000
+        },
+        "delta": 0.002,
+        "g_correct": 760,
+        "g_p_disagreement": 0.023,
+        "g_r_violations": [],
+        "mean_gold_m": [
+          0.9978824160099029,
+          0.9990308018326759,
+          0.9998400121331215
+        ],
+        "n": 1000,
+        "net": 2,
+        "p_correct": 762,
+        "p_minus_r": 2,
+        "p_q_disagreement": 0.0,
+        "q_correct": 762,
+        "r_correct": 760,
+        "r_minus_g": 0
+      }
+    },
+    "S": {
+      "G": {
+        "accuracy": 0.76,
+        "correct": 760,
+        "ece": 0.026330334456739986,
+        "latency_mean_ms": 201.11790999999997,
+        "macro_f1": 0.7595738951741103,
+        "n": 1000,
+        "p50_ms": 199.1549,
+        "p95_ms": 226.95597999999998,
+        "valid_rate": 1.0
+      },
+      "P": {
+        "accuracy": 0.769,
+        "correct": 769,
+        "ece": 0.03558883737027648,
+        "latency_mean_ms": 195.65762310000002,
+        "macro_f1": 0.7678974964079978,
+        "n": 1000,
+        "p50_ms": 193.2235,
+        "p95_ms": 213.10756999999998,
+        "valid_rate": 1.0
+      },
+      "pair": {
+        "A": 0,
+        "B": 11,
+        "C": 2,
+        "common": {
+          "G_ece_on_P": 0.02653193908929828,
+          "P_ece_on_P": 0.03558883737027648,
+          "n": 1000
+        },
+        "delta": 0.009,
+        "g_correct": 760,
+        "g_p_disagreement": 0.029,
+        "g_r_violations": [],
+        "mean_gold_m": [
+          0.9989827234745026,
+          0.9996402271986008,
+          0.9999060155749321
+        ],
+        "n": 1000,
+        "net": 9,
+        "p_correct": 769,
+        "p_minus_r": 9,
+        "p_q_disagreement": 0.0,
+        "q_correct": 769,
+        "r_correct": 760,
+        "r_minus_g": 0
+      }
+    },
+    "T": {
+      "G": {
+        "accuracy": 0.771,
+        "correct": 771,
+        "ece": 0.029831728275889806,
+        "latency_mean_ms": 199.7783916,
+        "macro_f1": 0.7734677974413544,
+        "n": 1000,
+        "p50_ms": 197.4707,
+        "p95_ms": 220.89287,
+        "valid_rate": 1.0
+      },
+      "P": {
+        "accuracy": 0.771,
+        "correct": 771,
+        "ece": 0.03001963820308444,
+        "latency_mean_ms": 201.9499103,
+        "macro_f1": 0.7735255297471967,
+        "n": 1000,
+        "p50_ms": 199.9463,
+        "p95_ms": 220.04616000000001,
+        "valid_rate": 1.0
+      },
+      "pair": {
+        "A": 0,
+        "B": 9,
+        "C": 9,
+        "common": {
+          "G_ece_on_P": 0.02899953765422103,
+          "P_ece_on_P": 0.03001963820308444,
+          "n": 1000
+        },
+        "delta": 0.0,
+        "g_correct": 771,
+        "g_p_disagreement": 0.033,
+        "g_r_violations": [],
+        "mean_gold_m": [
+          0.996608313858509,
+          0.9985509949922562,
+          0.9997731105089188
+        ],
+        "n": 1000,
+        "net": 0,
+        "p_correct": 771,
+        "p_minus_r": 0,
+        "p_q_disagreement": 0.0,
+        "q_correct": 771,
+        "r_correct": 771,
+        "r_minus_g": 0
+      }
+    }
+  },
+  "weights": {
+    "B": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "H": "d26d9c162ce128407e9446ec5dfc54d7be977cbe50baf66a34f305ddbd613233",
+    "S": "8937f6906519e321e677c7abcad28e366af173080ecb9cbc9d0ad58ece9947fe",
+    "T": "3ae3c7d53bc74895f901efc511d013efc99cfe19d2041aca56623dca4ae5c808"
+  }
+}

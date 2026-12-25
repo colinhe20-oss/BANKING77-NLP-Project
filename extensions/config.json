@@ -1,0 +1,45 @@
+{
+  "description": "Stage-2 extension suite keeping Stage-1 R00-R13 artifacts untouched.",
+  "split_seed": 2026,
+  "epochs": 1,
+  "effective_batch": 16,
+  "micro_batch_default": 1,
+  "eval_precision": "float32",
+  "eval_tf32": false,
+  "train_precision": "bfloat16",
+  "branch_chunk": 8,
+  "warmup_examples": 20,
+  "ece_bins": 15,
+  "bootstrap_seed": 2026,
+  "bootstrap_samples": 10000,
+  "multiseed": {
+    "base_seed": 42,
+    "new_seeds": [43, 44],
+    "arms": {
+      "S": 1.0,
+      "T": 0.0,
+      "H": 0.25
+    }
+  },
+  "arms": {
+    "S_s43": {"family": "multiseed", "seed": 43, "beta": 1.0},
+    "T_s43": {"family": "multiseed", "seed": 43, "beta": 0.0},
+    "H_s43": {"family": "multiseed", "seed": 43, "beta": 0.25},
+    "S_s44": {"family": "multiseed", "seed": 44, "beta": 1.0},
+    "T_s44": {"family": "multiseed", "seed": 44, "beta": 0.0},
+    "H_s44": {"family": "multiseed", "seed": 44, "beta": 0.25},
+    "KL005": {"family": "kl", "seed": 42, "beta": 0.0, "kl_lambda": 0.05, "kl_type": "reverse"},
+    "KL020": {"family": "kl", "seed": 42, "beta": 0.0, "kl_lambda": 0.20, "kl_type": "reverse"},
+    "KL050": {"family": "kl", "seed": 42, "beta": 0.0, "kl_lambda": 0.50, "kl_type": "reverse"},
+    "HN_M": {"family": "hn", "seed": 42, "beta": 0.0, "hn_mode": "soft_margin", "hn_alpha": 0.5, "hn_margin": 1.0},
+    "HN_F": {"family": "hn", "seed": 42, "beta": 0.0, "hn_mode": "focal", "hn_gamma": 1.0},
+    "HN_C": {"family": "hn", "seed": 42, "beta": 0.0, "hn_mode": "confusion_weight", "hn_top_k": 15, "hn_weight": 2.0}
+  },
+  "boolq": {
+    "dataset": "google/boolq",
+    "split": "validation",
+    "n_eval": 1000,
+    "sample_seed": 2026,
+    "max_prompt_tokens": 1024
+  }
+}

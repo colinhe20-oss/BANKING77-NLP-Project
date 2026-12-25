@@ -1,0 +1,32 @@
+{
+  "adapter": "unmerged",
+  "arm": "H",
+  "batch_size": 1,
+  "branch_chunk": 8,
+  "cache": "one question only",
+  "confidence": "chosen_class_77way_global",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.8",
+    "driver": "621.47",
+    "host": "Colinhe06",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "total_MiB": 8187.5,
+    "uuid": "c063690e-f7af-6300-9502-585f799b7eac",
+    "visible": "default"
+  },
+  "mode": "P",
+  "precision": "float32",
+  "run_id": "test-H-P",
+  "seal": "d1a35d5b84ada2829258ceda003f9bacf51205bbd7d6a7288f6917e4c554fdaa",
+  "split": "test",
+  "tf32": false,
+  "timing": "render+tokenize+H2D+prefill+decode_or_score+parse+D2H with CUDA synchronization; excludes diagnosis and I/O",
+  "warmup": 20,
+  "weight": "d26d9c162ce128407e9446ec5dfc54d7be977cbe50baf66a34f305ddbd613233"
+}

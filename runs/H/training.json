@@ -1,0 +1,40 @@
+{
+  "arm": "H",
+  "beta": 0.25,
+  "completed": "2026-12-20T09:46:13+00:00",
+  "compute_s": 1857.9434665999524,
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.8",
+    "driver": "621.47",
+    "host": "Colinhe06",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "total_MiB": 8187.5,
+    "uuid": "c063690e-f7af-6300-9502-585f799b7eac",
+    "visible": "default"
+  },
+  "files": {
+    "runs/H/adapter/README.md": "c9931f86992aa7df173bfcdec1c0feb627cfd18ea38788e1c46243802900989f",
+    "runs/H/adapter/adapter_config.json": "2be0d3db20079090d4cb5365176fac8c1af1b32523229386bfc98b7f25e68529",
+    "runs/H/adapter/adapter_model.safetensors": "d26d9c162ce128407e9446ec5dfc54d7be977cbe50baf66a34f305ddbd613233",
+    "runs/H/identity.json": "1b2e3a22b234fdf6327c2cd25b9fe145a883a021b53a9423041b1667682d8855",
+    "runs/H/updates.jsonl": "9c3598fd8f12e335ffda1cbb391d809eda5cb3f1fae04a2fb41086112edccf2f"
+  },
+  "init": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+  "last_batch": 11,
+  "latest_wall_s": 1860.6698266000021,
+  "mean_first20": 5.027137613296508,
+  "mean_last20": 0.9357130870223045,
+  "n": 9003,
+  "order": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+  "peak_MiB": 1288.0537109375,
+  "protocol": "b3c29c693d723feaa82ce88b8b037cec11ef63cab5c10b53a91b2e951e7827d6",
+  "seed": 42,
+  "total": 563,
+  "updates": 563
+}

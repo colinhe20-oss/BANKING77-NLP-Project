@@ -1,0 +1,3 @@
+B verified 1000 pairs {'A': 3, 'B': 4, 'C': 5, 'net': 2, 'r_minus_g': 3, 'p_minus_r': -1}
+S verified 1000 pairs {'A': 0, 'B': 11, 'C': 2, 'net': 9, 'r_minus_g': 0, 'p_minus_r': 9}
+PASS 4000

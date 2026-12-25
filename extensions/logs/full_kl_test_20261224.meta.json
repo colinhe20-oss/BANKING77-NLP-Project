@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-24T10:39:31.6052220+08:00",
+  "pid": 34028,
+  "command": "python -B -u -m extensions.full_kl --batch-size 4",
+  "host": "COLINHE06"
+}

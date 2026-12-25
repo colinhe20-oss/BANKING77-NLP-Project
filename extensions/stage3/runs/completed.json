@@ -1,0 +1,49 @@
+{
+  "jobs": 18,
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "when": "2026-12-24T22:03:13+00:00",
+  "workers": [
+    {
+      "assigned": [
+        "T_s42",
+        "HN_C_s42",
+        "Random_s42",
+        "Pair_s42",
+        "Remap_s42",
+        "PairRemap_s42",
+        "T_s44",
+        "Pair_s44",
+        "Remap_s44",
+        "PairRemap_s44"
+      ],
+      "deterministic": true,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "jobs": 10,
+      "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+      "torch": "2.6.0+cu124",
+      "uuid": "48947895-ee47-79b7-57e1-2536a3075724",
+      "when": "2026-12-24T20:31:55+00:00",
+      "worker": "4090"
+    },
+    {
+      "assigned": [
+        "T_s43",
+        "HN_C_s43",
+        "Random_s43",
+        "Pair_s43",
+        "Remap_s43",
+        "PairRemap_s43",
+        "HN_C_s44",
+        "Random_s44"
+      ],
+      "deterministic": true,
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "jobs": 8,
+      "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+      "torch": "2.6.0+cu124",
+      "uuid": "955f452e-1198-9afb-1705-c26dd2140cf4",
+      "when": "2026-12-24T21:57:03+00:00",
+      "worker": "3090"
+    }
+  ]
+}

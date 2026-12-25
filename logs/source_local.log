@@ -1,0 +1,8 @@
+VERIFIED https://huggingface.co config.json 726 bytes 0.83 s
+VERIFIED https://huggingface.co generation_config.json 239 bytes 0.83 s
+VERIFIED https://huggingface.co LICENSE 11343 bytes 0.86 s
+VERIFIED https://huggingface.co tokenizer_config.json 9732 bytes 0.83 s
+VERIFIED https://huggingface.co merges.txt 1671853 bytes 1.34 s
+VERIFIED https://huggingface.co vocab.json 2776833 bytes 2.68 s
+VERIFIED https://huggingface.co data/train-00000-of-00001.parquet 293553 bytes 2.32 s
+VERIFIED https://huggingface.co tokenizer.json 11422654 bytes 6.16 s

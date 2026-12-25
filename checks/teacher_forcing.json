@@ -1,0 +1,8 @@
+{
+  "batch_loss": 14.542503356933594,
+  "full_loss": 14.542503356933594,
+  "max_logit_error": 2.086162567138672e-07,
+  "max_lora_grad_error": 1.341104507446289e-07,
+  "passed": true,
+  "source": "synthetic_Qwen3_FP32_with_LoRA"
+}

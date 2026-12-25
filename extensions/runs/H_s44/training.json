@@ -1,0 +1,49 @@
+{
+  "arm": "H_s44",
+  "completed": "2026-12-24T01:24:27+00:00",
+  "compute_s": 1046.8062603150029,
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "driver": "595.58.03",
+    "host": "node04",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.9.1+cu126",
+    "total_MiB": 24126.1875,
+    "uuid": "72489934-8f82-ad8e-f0c2-6c2e8aa3bde5",
+    "visible": "GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5"
+  },
+  "effective_batch": 16,
+  "ext_config_sha256": "baa97b9a2321cd6288e22a85907659975804b20838be8d1ed5662256a506551d",
+  "files": {
+    "extensions/runs/H_s44/adapter/README.md": "64a87e4967ba749d0c295552cce1843b38e3cd64a2111d137a301431f1ef44d9",
+    "extensions/runs/H_s44/adapter/adapter_config.json": "75124e08e033cb0da8dd119813f61529d1ca5fa0001fe3bab9fbed1bdfb4fa48",
+    "extensions/runs/H_s44/adapter/adapter_model.safetensors": "08aaa1d410cd4f6411f886157af95d3b73f5b87d78464827aeaa6ee9593139a3",
+    "extensions/runs/H_s44/identity.json": "c0618ab6626e4583419649bcbe04c5e629f35e614746b6fe31bddac4c76b8ec2",
+    "extensions/runs/H_s44/updates.jsonl": "454807fa724fcd560b81a5f705e7acebbb86abc6a4d4b56beac05075a3c583ce"
+  },
+  "init_sha256": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc",
+  "last_batch": 11,
+  "mean_first20_loss": 5.079846513271332,
+  "mean_last20_kl": 0.0,
+  "mean_last20_loss": 0.6565967474132777,
+  "mean_last20_tree": 0.6559782784432173,
+  "micro_batch": 4,
+  "n": 9003,
+  "order_sha256": "b0a0249c690127ae909cd75848eabbb3a3299b2996103c1e7670d9f682580d20",
+  "peak_MiB": 1617.23583984375,
+  "run_name": "H_s44",
+  "seed": 44,
+  "spec": {
+    "beta": 0.25,
+    "family": "multiseed",
+    "seed": 44
+  },
+  "total_updates": 563,
+  "updates": 563,
+  "wall_s": 1050.2087401170284
+}

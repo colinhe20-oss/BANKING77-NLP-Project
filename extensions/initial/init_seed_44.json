@@ -1,0 +1,21 @@
+{
+  "adapter_sha256": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc",
+  "files": {
+    "extensions/initial/seed_44/README.md": "32f831990f25cc0e0b0bba3c102c901051a91fa23858cc59c432105b049c5709",
+    "extensions/initial/seed_44/adapter_config.json": "36ffa179c97ed1f777d83eeeb9b43e6854b7ff6706fd1c165c0582196a428476",
+    "extensions/initial/seed_44/adapter_model.safetensors": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc"
+  },
+  "lora": {
+    "bias": "none",
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "r": 8,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "task_type": "CAUSAL_LM"
+  },
+  "seed": 44,
+  "trainable_count": 1146880
+}

@@ -1,0 +1,124 @@
+{
+  "benchmark_adapter": "initial (unmerged)",
+  "budget": [
+    {
+      "evaluation_h": 1.8205038993055556,
+      "n": 9003,
+      "total_with_margin_h": 4.204575911486313,
+      "train_h": 1.5431568298834948,
+      "updates": 563
+    },
+    {
+      "evaluation_h": 1.8205038993055556,
+      "n": 3072,
+      "total_with_margin_h": 2.9334587181320133,
+      "train_h": 0.5262630752000551,
+      "updates": 192
+    },
+    {
+      "evaluation_h": 1.8205038993055556,
+      "n": 1536,
+      "total_with_margin_h": 2.6045442961319787,
+      "train_h": 0.26313153760002755,
+      "updates": 96
+    }
+  ],
+  "cfg": "662d47cf8177d964744d9bbd610772f75d93acb8b891fbc695a60e64b041b502",
+  "completed": "2026-12-20T07:54:40+00:00",
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.8",
+    "driver": "621.47",
+    "host": "Colinhe06",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "total_MiB": 8187.5,
+    "uuid": "c063690e-f7af-6300-9502-585f799b7eac",
+    "visible": "default"
+  },
+  "eval": {
+    "G": {
+      "mean_ms": 197.4251921875,
+      "n": 128,
+      "p50_ms": 195.30689999999998,
+      "p95_ms": 216.543815,
+      "peak_MiB": 2569.859375,
+      "reserved_MiB": 2614.0,
+      "valid_rate": 1.0,
+      "warmup": 20
+    },
+    "P": {
+      "mean_ms": 200.25769843749998,
+      "n": 128,
+      "p50_ms": 196.86845,
+      "p95_ms": 223.84838499999998,
+      "peak_MiB": 2632.57666015625,
+      "reserved_MiB": 2766.0,
+      "valid_rate": 1.0,
+      "warmup": 20
+    }
+  },
+  "max_train_s": 3.289144220000344,
+  "paired": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "common": {
+      "G_ece_on_P": 0.42433772911317647,
+      "P_ece_on_P": 0.4293713168008253,
+      "n": 128
+    },
+    "delta": 0.0,
+    "g_correct": 13,
+    "g_p_disagreement": 0.0703125,
+    "g_r_violations": [],
+    "mean_gold_m": [
+      0.9989507077261806,
+      0.9977064006961882,
+      0.9999475479125977
+    ],
+    "n": 128,
+    "net": 0,
+    "p_correct": 13,
+    "p_minus_r": 0,
+    "p_q_disagreement": 0.0078125,
+    "q_correct": 13,
+    "r_correct": 13,
+    "r_minus_g": 0
+  },
+  "passed": true,
+  "training": {
+    "H": {
+      "init": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+      "mean_s": 3.289144220000344,
+      "p95_s": 3.512323595000089,
+      "peak_MiB": 1279.97265625,
+      "reserved_MiB": 1302.0,
+      "updates": 10,
+      "warmup": 3
+    },
+    "S": {
+      "init": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+      "longest_example_peak_MiB": 1283.67236328125,
+      "mean_s": 3.2355586400000904,
+      "p95_s": 3.4862216200003786,
+      "peak_MiB": 1279.97265625,
+      "reserved_MiB": 1302.0,
+      "updates": 10,
+      "warmup": 3
+    },
+    "T": {
+      "init": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+      "mean_s": 3.186001739999847,
+      "p95_s": 3.4341741349991937,
+      "peak_MiB": 1279.97265625,
+      "reserved_MiB": 1302.0,
+      "updates": 10,
+      "warmup": 3
+    }
+  }
+}

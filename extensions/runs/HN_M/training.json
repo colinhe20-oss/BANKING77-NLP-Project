@@ -1,0 +1,52 @@
+{
+  "arm": "HN_M",
+  "completed": "2026-12-23T19:06:39+00:00",
+  "compute_s": 1112.1828625862254,
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "driver": "595.58.03",
+    "host": "node04",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.9.1+cu126",
+    "total_MiB": 24126.1875,
+    "uuid": "72489934-8f82-ad8e-f0c2-6c2e8aa3bde5",
+    "visible": "GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5"
+  },
+  "effective_batch": 16,
+  "ext_config_sha256": "baa97b9a2321cd6288e22a85907659975804b20838be8d1ed5662256a506551d",
+  "files": {
+    "extensions/runs/HN_M/adapter/README.md": "64a87e4967ba749d0c295552cce1843b38e3cd64a2111d137a301431f1ef44d9",
+    "extensions/runs/HN_M/adapter/adapter_config.json": "75124e08e033cb0da8dd119813f61529d1ca5fa0001fe3bab9fbed1bdfb4fa48",
+    "extensions/runs/HN_M/adapter/adapter_model.safetensors": "546bd58bda512845a75061ceb1d72606ff829b09c8d0d053cbaffdae44679ce4",
+    "extensions/runs/HN_M/identity.json": "586c0d89706ed72d6cb216a5695cd2f63899b251c9d2e975e53bb223e31e9dd2",
+    "extensions/runs/HN_M/updates.jsonl": "9bb50fe4e2578e2fae4f64d2825a183266594e9f627c4fd8ed5821b6613ecb40"
+  },
+  "init_sha256": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+  "last_batch": 11,
+  "mean_first20_loss": 7.8210238218307495,
+  "mean_last20_kl": 0.0,
+  "mean_last20_loss": 1.5490885376930237,
+  "mean_last20_tree": 0.9860403820872307,
+  "micro_batch": 4,
+  "n": 9003,
+  "order_sha256": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+  "peak_MiB": 1616.9189453125,
+  "run_name": "HN_M",
+  "seed": 42,
+  "spec": {
+    "beta": 0.0,
+    "family": "hn",
+    "hn_alpha": 0.5,
+    "hn_margin": 1.0,
+    "hn_mode": "soft_margin",
+    "seed": 42
+  },
+  "total_updates": 563,
+  "updates": 563,
+  "wall_s": 1121.664941761992
+}

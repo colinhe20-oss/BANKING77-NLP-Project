@@ -1,0 +1,5 @@
+B verified 3080 pairs {'A': 7, 'B': 29, 'C': 7, 'net': 29, 'r_minus_g': 7, 'p_minus_r': 22}
+S verified 3080 pairs {'A': 0, 'B': 25, 'C': 10, 'net': 15, 'r_minus_g': 0, 'p_minus_r': 15}
+T verified 3080 pairs {'A': 0, 'B': 29, 'C': 16, 'net': 13, 'r_minus_g': 0, 'p_minus_r': 13}
+H verified 3080 pairs {'A': 0, 'B': 17, 'C': 12, 'net': 5, 'r_minus_g': 0, 'p_minus_r': 5}
+PASS 24640

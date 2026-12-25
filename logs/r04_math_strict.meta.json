@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-20T15:47:19.7347126+08:00",
+  "pid": 29324,
+  "command": "python -B -u -m tests.numeric math-strict",
+  "host": "COLINHE06"
+}

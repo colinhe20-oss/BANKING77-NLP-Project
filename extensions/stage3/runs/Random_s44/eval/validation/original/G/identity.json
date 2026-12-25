@@ -1,0 +1,9 @@
+{
+  "adapter_sha": "6d308fa589a07ad64aae9370648849fa85c3f13e77a3911c938c6ef56ed99922",
+  "condition": "original",
+  "mapping_sha": "4d9be6fae7469ce52b48e00852c3375f36f90110cd5b3378388361d5138d27f6",
+  "mode": "G",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "run": "Random_s44",
+  "split": "validation"
+}

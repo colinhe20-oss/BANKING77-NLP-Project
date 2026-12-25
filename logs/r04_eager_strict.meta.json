@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-20T15:47:56.9148278+08:00",
+  "pid": 34440,
+  "command": "python -B -u -m tests.numeric eager-strict",
+  "host": "COLINHE06"
+}

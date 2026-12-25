@@ -1,0 +1,22 @@
+2026-12-20T15:48:55+08:00
+index, memory.used [MiB], memory.free [MiB], utilization.gpu [%], power.draw [W]
+0, 13660 MiB, 18572 MiB, 67 %, 206.61 W
+1, 46794 MiB, 1751 MiB, 100 %, 280.85 W
+2, 14964 MiB, 17268 MiB, 100 %, 228.58 W
+3, 18469 MiB, 13762 MiB, 99 %, 193.70 W
+4, 12401 MiB, 19830 MiB, 46 %, 146.34 W
+5, 46671 MiB, 1873 MiB, 100 %, 264.16 W
+6, 38047 MiB, 10495 MiB, 100 %, 250.94 W
+7, 20574 MiB, 3553 MiB, 76 %, 318.75 W
+8, 11791 MiB, 12337 MiB, 43 %, 218.96 W
+2026-12-20T15:54:08+08:00
+index, memory.used [MiB], memory.free [MiB], utilization.gpu [%], power.draw [W]
+0, 13660 MiB, 18572 MiB, 71 %, 187.33 W
+1, 46794 MiB, 1751 MiB, 100 %, 282.33 W
+2, 17058 MiB, 15174 MiB, 100 %, 220.96 W
+3, 20529 MiB, 11702 MiB, 100 %, 222.08 W
+4, 12401 MiB, 19830 MiB, 0 %, 18.54 W
+5, 46671 MiB, 1873 MiB, 100 %, 283.40 W
+6, 38047 MiB, 10495 MiB, 11 %, 188.80 W
+7, 20574 MiB, 3553 MiB, 100 %, 308.72 W
+8, 11791 MiB, 12337 MiB, 69 %, 306.80 W

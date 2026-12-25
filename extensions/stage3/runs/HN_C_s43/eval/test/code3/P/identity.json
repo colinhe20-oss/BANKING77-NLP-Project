@@ -1,0 +1,9 @@
+{
+  "adapter_sha": "9a8397009edbf78e75e58dcbddf8cef3c0701f46a085347e9f98b797009d909a",
+  "condition": "code3",
+  "mapping_sha": "a4f1fa416ae075ad40e62cc586d3b3079eaaaffee80adf67847dbdcd67f23045",
+  "mode": "P",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "run": "HN_C_s43",
+  "split": "test"
+}

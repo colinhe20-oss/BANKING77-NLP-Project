@@ -1,0 +1,10 @@
+{
+  "n": 1000,
+  "offset": 0,
+  "peak_MiB": 2621.24169921875,
+  "peak_reserved_MiB": 2908.0,
+  "sha256": "5e82706939d9c304cefb10ade0c71efb9770f92f6c38b24dade4440abb12b035",
+  "utc": "2026-12-20T08:01:24+00:00",
+  "wall_last_session_s": 187.65212600000086,
+  "weight": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+}

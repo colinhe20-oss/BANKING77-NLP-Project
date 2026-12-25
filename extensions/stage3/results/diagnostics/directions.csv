@@ -1,0 +1,34 @@
+source,rival,support,T_errors,Pair_errors,avoided,net_correct
+atm support,declined cash withdrawal,3,6,4,2,-1
+balance not updated after bank transfer,transfer not received by recipient,6,9,6,3,-1
+beneficiary not allowed,declined transfer,2,11,8,3,1
+cancel transfer,receiving money,2,0,0,0,1
+card about to expire,getting spare card,2,6,3,3,3
+card arrival,card delivery estimate,2,29,24,5,3
+card delivery estimate,card arrival,5,49,45,4,3
+card not working,declined card payment,2,5,2,3,6
+cash withdrawal not recognised,compromised card,2,3,3,0,-3
+declined transfer,declined card payment,2,20,17,3,0
+direct debit payment not recognised,request refund,3,3,0,3,1
+disposable card limits,get disposable virtual card,2,13,10,3,3
+edit personal details,lost or stolen phone,2,4,3,1,2
+extra charge on statement,card payment fee charged,2,12,6,6,5
+failed transfer,balance not updated after bank transfer,2,9,6,3,6
+order physical card,card arrival,2,6,4,2,3
+pending top up,balance not updated after cheque or cash deposit,2,0,0,0,-1
+pending transfer,balance not updated after bank transfer,3,9,7,2,2
+pin blocked,change pin,2,9,8,1,1
+Refund not showing up,request refund,3,7,4,3,1
+supported cards and currencies,topping up by card,3,9,4,5,4
+top up by bank transfer charge,transfer fee charged,3,25,18,7,6
+top up reverted,top up failed,2,10,8,2,-5
+topping up by card,top up reverted,2,18,16,2,0
+transaction charged twice,reverted card payment?,2,3,3,0,2
+transfer fee charged,transfer not received by recipient,3,2,0,2,-7
+transfer into account,topping up by card,2,4,3,1,2
+transfer not received by recipient,wrong amount of cash received,2,0,0,0,-8
+transfer timing,balance not updated after bank transfer,2,8,11,-3,8
+unable to verify identity,verify my identity,4,21,14,7,7
+visa or mastercard,card acceptance,2,0,0,0,-1
+wrong amount of cash received,cash withdrawal not recognised,2,14,8,6,8
+wrong exchange rate for cash withdrawal,card payment wrong exchange rate,3,8,7,1,2

@@ -1,0 +1,34 @@
+{
+  "adapter_config": "75124e08e033cb0da8dd119813f61529d1ca5fa0001fe3bab9fbed1bdfb4fa48",
+  "adapter_sha": "386e4ddaa4309e88f5259221187f44b35b567953b8b14ddc388498e6ea9892a2",
+  "arm": "Pair",
+  "completed": "2026-12-24T17:37:59+00:00",
+  "compute_s": 1975.4380576945841,
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.4",
+    "driver": "580.126.20",
+    "host": "w2o38Y",
+    "name": "NVIDIA GeForce RTX 4090",
+    "torch": "2.6.0+cu124",
+    "total_MiB": 24077.875,
+    "uuid": "48947895-ee47-79b7-57e1-2536a3075724",
+    "visible": "GPU-48947895-ee47-79b7-57e1-2536a3075724"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "history_sha": "9af0f54d7d739f0151a46029c15109fd348e94b520ac1de3de35c62b34c12e03",
+  "init": "fa976673c1a1125c5a3df965160bd4ca8ec94e6b3f1925c7b88df632c8f852fc",
+  "micro": 4,
+  "n": 9003,
+  "n_negative": 4159,
+  "order": "b0a0249c690127ae909cd75848eabbb3a3299b2996103c1e7670d9f682580d20",
+  "peak_MiB": 1851.29150390625,
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "seed": 44,
+  "steps": 563,
+  "torch": "2.6.0+cu124"
+}

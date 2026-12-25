@@ -1,0 +1,11 @@
+{
+  "arm": "Random",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "init": "4ea4feaaadf022d722779a6f23835a8030afa5c577cba182af3c4f0223b112af",
+  "micro": 4,
+  "order": "ad0df2ab87ed7b591a80b6a63f6fcb1936382a79df85af1c959130386c7e27cb",
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "seed": 43,
+  "steps": 563,
+  "torch": "2.6.0+cu124"
+}

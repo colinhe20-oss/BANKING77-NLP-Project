@@ -1,0 +1,4 @@
+curl: (28) Operation too slow. Less than 3000 bytes/sec transferred the last 90 seconds
+downloaded=1503300328 avg=9240209 time=162.691157
+assets/qwen/model.safetensors.partial: 成功
+ALREADY VERIFIED model.safetensors

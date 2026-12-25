@@ -1,0 +1,20 @@
+{
+  "assigned": [
+    "T_s43",
+    "HN_C_s43",
+    "Random_s43",
+    "Pair_s43",
+    "Remap_s43",
+    "PairRemap_s43",
+    "HN_C_s44",
+    "Random_s44"
+  ],
+  "deterministic": true,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "jobs": 8,
+  "protocol": "650201fa41f6fb9388bee5d44435418e0a3f34d9521f66f6508b28e6ef0151cb",
+  "torch": "2.6.0+cu124",
+  "uuid": "955f452e-1198-9afb-1705-c26dd2140cf4",
+  "when": "2026-12-24T21:57:03+00:00",
+  "worker": "3090"
+}

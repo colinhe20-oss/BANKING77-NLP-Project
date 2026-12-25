@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-20T15:45:04.8492686+08:00",
+  "gpu": [
+    "index, name, uuid, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%], power.draw [W], pstate",
+    "0, NVIDIA GeForce RTX 4070 Laptop GPU, GPU-c063690e-f7af-6300-9502-585f799b7eac, 621.47, 8188 MiB, 6204 MiB, 43 %, 11.43 W, P4"
+  ],
+  "power": "电源方案 GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)",
+  "power_online": "Online",
+  "ram_free_KiB": 2948928,
+  "storage": {
+    "Name": "C",
+    "Free": 72196751360,
+    "Used": 396631347200
+  },
+  "python": "C:\\ZJU\\Junior\\NLP\\banking77\\.venv\\Scripts\\python.exe"
+}

@@ -1,0 +1,2 @@
+{"chunk":4,"dtype":"torch.float32","fast_top":4,"max_probability_error":2.514570951461792e-08,"max_score_error":1.9073486328125e-06,"max_step_logp_error":9.5367431640625e-07,"phase":"R04_tiny","prefix_length":12,"r":8,"reference_top":4,"utc":"2026-12-20T07:41:30+00:00"}
+{"chunk":8,"dtype":"torch.float32","fast_top":4,"max_probability_error":2.514570951461792e-08,"max_score_error":1.9073486328125e-06,"max_step_logp_error":9.5367431640625e-07,"phase":"R04_tiny","prefix_length":12,"r":8,"reference_top":4,"utc":"2026-12-20T07:41:30+00:00"}

@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-24T10:36:02.5311443+08:00",
+  "pid": 13784,
+  "command": "python -B -u -m extensions.eval B --splits boolq --force",
+  "host": "COLINHE06"
+}

@@ -1,0 +1,51 @@
+{
+  "arm": "KL005",
+  "completed": "2026-12-23T15:00:36+00:00",
+  "compute_s": 1938.5857870435575,
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "driver": "595.58.03",
+    "host": "node04",
+    "name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.9.1+cu126",
+    "total_MiB": 24126.1875,
+    "uuid": "72489934-8f82-ad8e-f0c2-6c2e8aa3bde5",
+    "visible": "GPU-72489934-8f82-ad8e-f0c2-6c2e8aa3bde5"
+  },
+  "effective_batch": 16,
+  "ext_config_sha256": "baa97b9a2321cd6288e22a85907659975804b20838be8d1ed5662256a506551d",
+  "files": {
+    "extensions/runs/KL005/adapter/README.md": "64a87e4967ba749d0c295552cce1843b38e3cd64a2111d137a301431f1ef44d9",
+    "extensions/runs/KL005/adapter/adapter_config.json": "75124e08e033cb0da8dd119813f61529d1ca5fa0001fe3bab9fbed1bdfb4fa48",
+    "extensions/runs/KL005/adapter/adapter_model.safetensors": "87cc7c47f8bdfda6f097307129e30bd6e629db7d26a2fe3c280cc1b5aee9b02d",
+    "extensions/runs/KL005/identity.json": "14136507a7fa1ec754e855295858a8a3c80d48588e1a10090b2ddc7331c833d0",
+    "extensions/runs/KL005/updates.jsonl": "a3af3c1002649e262aed47a31b0dfa0a060b03dbd1544fa2de6f06c481c092b4"
+  },
+  "init_sha256": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+  "last_batch": 11,
+  "mean_first20_loss": 5.05556229352951,
+  "mean_last20_kl": 4.332765412330628,
+  "mean_last20_loss": 1.1312355697154999,
+  "mean_last20_tree": 0.9145972773432731,
+  "micro_batch": 4,
+  "n": 9003,
+  "order_sha256": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+  "peak_MiB": 1623.05224609375,
+  "run_name": "KL005",
+  "seed": 42,
+  "spec": {
+    "beta": 0.0,
+    "family": "kl",
+    "kl_lambda": 0.05,
+    "kl_type": "reverse",
+    "seed": 42
+  },
+  "total_updates": 563,
+  "updates": 563,
+  "wall_s": 1950.6553974710405
+}

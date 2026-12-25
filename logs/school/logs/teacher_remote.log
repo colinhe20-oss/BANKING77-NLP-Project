@@ -1,0 +1,1 @@
+{"batch_loss":14.542503356933594,"full_loss":14.542503356933594,"max_logit_error":0.0,"max_lora_grad_error":5.960464477539063e-08,"passed":true,"phase":"teacher_forcing","source":"synthetic_Qwen3_FP32_with_LoRA","utc":"2026-12-20T07:43:41+00:00"}

@@ -1,0 +1,91 @@
+<|im_start|>user
+Select the single banking intent that best matches the customer message.
+Reply only with the two-digit identifier in square brackets.
+
+Options
+[01] activate my card
+[02] age limit
+[03] apple pay or google pay
+[04] atm support
+[05] automatic top up
+[06] balance not updated after bank transfer
+[07] balance not updated after cheque or cash deposit
+[08] beneficiary not allowed
+[09] cancel transfer
+[10] card about to expire
+[11] card acceptance
+[12] card arrival
+[13] card delivery estimate
+[14] card linking
+[15] card not working
+[16] card payment fee charged
+[17] card payment not recognised
+[18] card payment wrong exchange rate
+[19] card swallowed
+[20] cash withdrawal charge
+[21] cash withdrawal not recognised
+[22] change pin
+[23] compromised card
+[24] contactless not working
+[25] country support
+[26] declined card payment
+[27] declined cash withdrawal
+[28] declined transfer
+[29] direct debit payment not recognised
+[30] disposable card limits
+[31] edit personal details
+[32] exchange charge
+[33] exchange rate
+[34] exchange via app
+[35] extra charge on statement
+[36] failed transfer
+[37] fiat currency support
+[38] get disposable virtual card
+[39] get physical card
+[40] getting spare card
+[41] getting virtual card
+[42] lost or stolen card
+[43] lost or stolen phone
+[44] order physical card
+[45] passcode forgotten
+[46] pending card payment
+[47] pending cash withdrawal
+[48] pending top up
+[49] pending transfer
+[50] pin blocked
+[51] receiving money
+[52] Refund not showing up
+[53] request refund
+[54] reverted card payment?
+[55] supported cards and currencies
+[56] terminate account
+[57] top up by bank transfer charge
+[58] top up by card charge
+[59] top up by cash or cheque
+[60] top up failed
+[61] top up limits
+[62] top up reverted
+[63] topping up by card
+[64] transaction charged twice
+[65] transfer fee charged
+[66] transfer into account
+[67] transfer not received by recipient
+[68] transfer timing
+[69] unable to verify identity
+[70] verify my identity
+[71] verify source of funds
+[72] verify top up
+[73] virtual card not working
+[74] visa or mastercard
+[75] why verify identity
+[76] wrong amount of cash received
+[77] wrong exchange rate for cash withdrawal
+
+Customer message
+Hello, I wanted to get some more information about ATM Withdraw Fee. I have been withdrawing money for years and notice this charge on my account. I always thought it was no fee since its you guys ATM company that I am withdrawing. Can you please explain?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+Best answer: [

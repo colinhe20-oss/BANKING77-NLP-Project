@@ -1,0 +1,464 @@
+[
+  {
+    "code": "01",
+    "display": "activate my card",
+    "label_id": 0,
+    "label_name": "activate_my_card"
+  },
+  {
+    "code": "02",
+    "display": "age limit",
+    "label_id": 1,
+    "label_name": "age_limit"
+  },
+  {
+    "code": "03",
+    "display": "apple pay or google pay",
+    "label_id": 2,
+    "label_name": "apple_pay_or_google_pay"
+  },
+  {
+    "code": "04",
+    "display": "atm support",
+    "label_id": 3,
+    "label_name": "atm_support"
+  },
+  {
+    "code": "05",
+    "display": "automatic top up",
+    "label_id": 4,
+    "label_name": "automatic_top_up"
+  },
+  {
+    "code": "06",
+    "display": "balance not updated after bank transfer",
+    "label_id": 5,
+    "label_name": "balance_not_updated_after_bank_transfer"
+  },
+  {
+    "code": "07",
+    "display": "balance not updated after cheque or cash deposit",
+    "label_id": 6,
+    "label_name": "balance_not_updated_after_cheque_or_cash_deposit"
+  },
+  {
+    "code": "08",
+    "display": "beneficiary not allowed",
+    "label_id": 7,
+    "label_name": "beneficiary_not_allowed"
+  },
+  {
+    "code": "09",
+    "display": "cancel transfer",
+    "label_id": 8,
+    "label_name": "cancel_transfer"
+  },
+  {
+    "code": "10",
+    "display": "card about to expire",
+    "label_id": 9,
+    "label_name": "card_about_to_expire"
+  },
+  {
+    "code": "11",
+    "display": "card acceptance",
+    "label_id": 10,
+    "label_name": "card_acceptance"
+  },
+  {
+    "code": "12",
+    "display": "card arrival",
+    "label_id": 11,
+    "label_name": "card_arrival"
+  },
+  {
+    "code": "13",
+    "display": "card delivery estimate",
+    "label_id": 12,
+    "label_name": "card_delivery_estimate"
+  },
+  {
+    "code": "14",
+    "display": "card linking",
+    "label_id": 13,
+    "label_name": "card_linking"
+  },
+  {
+    "code": "15",
+    "display": "card not working",
+    "label_id": 14,
+    "label_name": "card_not_working"
+  },
+  {
+    "code": "16",
+    "display": "card payment fee charged",
+    "label_id": 15,
+    "label_name": "card_payment_fee_charged"
+  },
+  {
+    "code": "17",
+    "display": "card payment not recognised",
+    "label_id": 16,
+    "label_name": "card_payment_not_recognised"
+  },
+  {
+    "code": "18",
+    "display": "card payment wrong exchange rate",
+    "label_id": 17,
+    "label_name": "card_payment_wrong_exchange_rate"
+  },
+  {
+    "code": "19",
+    "display": "card swallowed",
+    "label_id": 18,
+    "label_name": "card_swallowed"
+  },
+  {
+    "code": "20",
+    "display": "cash withdrawal charge",
+    "label_id": 19,
+    "label_name": "cash_withdrawal_charge"
+  },
+  {
+    "code": "21",
+    "display": "cash withdrawal not recognised",
+    "label_id": 20,
+    "label_name": "cash_withdrawal_not_recognised"
+  },
+  {
+    "code": "22",
+    "display": "change pin",
+    "label_id": 21,
+    "label_name": "change_pin"
+  },
+  {
+    "code": "23",
+    "display": "compromised card",
+    "label_id": 22,
+    "label_name": "compromised_card"
+  },
+  {
+    "code": "24",
+    "display": "contactless not working",
+    "label_id": 23,
+    "label_name": "contactless_not_working"
+  },
+  {
+    "code": "25",
+    "display": "country support",
+    "label_id": 24,
+    "label_name": "country_support"
+  },
+  {
+    "code": "26",
+    "display": "declined card payment",
+    "label_id": 25,
+    "label_name": "declined_card_payment"
+  },
+  {
+    "code": "27",
+    "display": "declined cash withdrawal",
+    "label_id": 26,
+    "label_name": "declined_cash_withdrawal"
+  },
+  {
+    "code": "28",
+    "display": "declined transfer",
+    "label_id": 27,
+    "label_name": "declined_transfer"
+  },
+  {
+    "code": "29",
+    "display": "direct debit payment not recognised",
+    "label_id": 28,
+    "label_name": "direct_debit_payment_not_recognised"
+  },
+  {
+    "code": "30",
+    "display": "disposable card limits",
+    "label_id": 29,
+    "label_name": "disposable_card_limits"
+  },
+  {
+    "code": "31",
+    "display": "edit personal details",
+    "label_id": 30,
+    "label_name": "edit_personal_details"
+  },
+  {
+    "code": "32",
+    "display": "exchange charge",
+    "label_id": 31,
+    "label_name": "exchange_charge"
+  },
+  {
+    "code": "33",
+    "display": "exchange rate",
+    "label_id": 32,
+    "label_name": "exchange_rate"
+  },
+  {
+    "code": "34",
+    "display": "exchange via app",
+    "label_id": 33,
+    "label_name": "exchange_via_app"
+  },
+  {
+    "code": "35",
+    "display": "extra charge on statement",
+    "label_id": 34,
+    "label_name": "extra_charge_on_statement"
+  },
+  {
+    "code": "36",
+    "display": "failed transfer",
+    "label_id": 35,
+    "label_name": "failed_transfer"
+  },
+  {
+    "code": "37",
+    "display": "fiat currency support",
+    "label_id": 36,
+    "label_name": "fiat_currency_support"
+  },
+  {
+    "code": "38",
+    "display": "get disposable virtual card",
+    "label_id": 37,
+    "label_name": "get_disposable_virtual_card"
+  },
+  {
+    "code": "39",
+    "display": "get physical card",
+    "label_id": 38,
+    "label_name": "get_physical_card"
+  },
+  {
+    "code": "40",
+    "display": "getting spare card",
+    "label_id": 39,
+    "label_name": "getting_spare_card"
+  },
+  {
+    "code": "41",
+    "display": "getting virtual card",
+    "label_id": 40,
+    "label_name": "getting_virtual_card"
+  },
+  {
+    "code": "42",
+    "display": "lost or stolen card",
+    "label_id": 41,
+    "label_name": "lost_or_stolen_card"
+  },
+  {
+    "code": "43",
+    "display": "lost or stolen phone",
+    "label_id": 42,
+    "label_name": "lost_or_stolen_phone"
+  },
+  {
+    "code": "44",
+    "display": "order physical card",
+    "label_id": 43,
+    "label_name": "order_physical_card"
+  },
+  {
+    "code": "45",
+    "display": "passcode forgotten",
+    "label_id": 44,
+    "label_name": "passcode_forgotten"
+  },
+  {
+    "code": "46",
+    "display": "pending card payment",
+    "label_id": 45,
+    "label_name": "pending_card_payment"
+  },
+  {
+    "code": "47",
+    "display": "pending cash withdrawal",
+    "label_id": 46,
+    "label_name": "pending_cash_withdrawal"
+  },
+  {
+    "code": "48",
+    "display": "pending top up",
+    "label_id": 47,
+    "label_name": "pending_top_up"
+  },
+  {
+    "code": "49",
+    "display": "pending transfer",
+    "label_id": 48,
+    "label_name": "pending_transfer"
+  },
+  {
+    "code": "50",
+    "display": "pin blocked",
+    "label_id": 49,
+    "label_name": "pin_blocked"
+  },
+  {
+    "code": "51",
+    "display": "receiving money",
+    "label_id": 50,
+    "label_name": "receiving_money"
+  },
+  {
+    "code": "52",
+    "display": "Refund not showing up",
+    "label_id": 51,
+    "label_name": "Refund_not_showing_up"
+  },
+  {
+    "code": "53",
+    "display": "request refund",
+    "label_id": 52,
+    "label_name": "request_refund"
+  },
+  {
+    "code": "54",
+    "display": "reverted card payment?",
+    "label_id": 53,
+    "label_name": "reverted_card_payment?"
+  },
+  {
+    "code": "55",
+    "display": "supported cards and currencies",
+    "label_id": 54,
+    "label_name": "supported_cards_and_currencies"
+  },
+  {
+    "code": "56",
+    "display": "terminate account",
+    "label_id": 55,
+    "label_name": "terminate_account"
+  },
+  {
+    "code": "57",
+    "display": "top up by bank transfer charge",
+    "label_id": 56,
+    "label_name": "top_up_by_bank_transfer_charge"
+  },
+  {
+    "code": "58",
+    "display": "top up by card charge",
+    "label_id": 57,
+    "label_name": "top_up_by_card_charge"
+  },
+  {
+    "code": "59",
+    "display": "top up by cash or cheque",
+    "label_id": 58,
+    "label_name": "top_up_by_cash_or_cheque"
+  },
+  {
+    "code": "60",
+    "display": "top up failed",
+    "label_id": 59,
+    "label_name": "top_up_failed"
+  },
+  {
+    "code": "61",
+    "display": "top up limits",
+    "label_id": 60,
+    "label_name": "top_up_limits"
+  },
+  {
+    "code": "62",
+    "display": "top up reverted",
+    "label_id": 61,
+    "label_name": "top_up_reverted"
+  },
+  {
+    "code": "63",
+    "display": "topping up by card",
+    "label_id": 62,
+    "label_name": "topping_up_by_card"
+  },
+  {
+    "code": "64",
+    "display": "transaction charged twice",
+    "label_id": 63,
+    "label_name": "transaction_charged_twice"
+  },
+  {
+    "code": "65",
+    "display": "transfer fee charged",
+    "label_id": 64,
+    "label_name": "transfer_fee_charged"
+  },
+  {
+    "code": "66",
+    "display": "transfer into account",
+    "label_id": 65,
+    "label_name": "transfer_into_account"
+  },
+  {
+    "code": "67",
+    "display": "transfer not received by recipient",
+    "label_id": 66,
+    "label_name": "transfer_not_received_by_recipient"
+  },
+  {
+    "code": "68",
+    "display": "transfer timing",
+    "label_id": 67,
+    "label_name": "transfer_timing"
+  },
+  {
+    "code": "69",
+    "display": "unable to verify identity",
+    "label_id": 68,
+    "label_name": "unable_to_verify_identity"
+  },
+  {
+    "code": "70",
+    "display": "verify my identity",
+    "label_id": 69,
+    "label_name": "verify_my_identity"
+  },
+  {
+    "code": "71",
+    "display": "verify source of funds",
+    "label_id": 70,
+    "label_name": "verify_source_of_funds"
+  },
+  {
+    "code": "72",
+    "display": "verify top up",
+    "label_id": 71,
+    "label_name": "verify_top_up"
+  },
+  {
+    "code": "73",
+    "display": "virtual card not working",
+    "label_id": 72,
+    "label_name": "virtual_card_not_working"
+  },
+  {
+    "code": "74",
+    "display": "visa or mastercard",
+    "label_id": 73,
+    "label_name": "visa_or_mastercard"
+  },
+  {
+    "code": "75",
+    "display": "why verify identity",
+    "label_id": 74,
+    "label_name": "why_verify_identity"
+  },
+  {
+    "code": "76",
+    "display": "wrong amount of cash received",
+    "label_id": 75,
+    "label_name": "wrong_amount_of_cash_received"
+  },
+  {
+    "code": "77",
+    "display": "wrong exchange rate for cash withdrawal",
+    "label_id": 76,
+    "label_name": "wrong_exchange_rate_for_cash_withdrawal"
+  }
+]

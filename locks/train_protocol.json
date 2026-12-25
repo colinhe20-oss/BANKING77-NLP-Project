@@ -1,0 +1,227 @@
+{
+  "budget": {
+    "evaluation_h": 1.8205038993055556,
+    "n": 9003,
+    "total_with_margin_h": 4.204575911486313,
+    "train_h": 1.5431568298834948,
+    "updates": 563
+  },
+  "command": "python -m src.protocol train --hours 6.0",
+  "config": {
+    "adapter_eval": "unmerged",
+    "attention": "sdpa",
+    "benchmark_examples": 128,
+    "beta": {
+      "H": 0.25,
+      "S": 1.0,
+      "T": 0.0
+    },
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 2026,
+    "branch_chunk": 8,
+    "dataset": "PolyAI/banking77",
+    "decision": {
+      "G": "unmasked greedy, stop at right bracket or EOS or longest code length",
+      "P": "FP32 global softmax over 77 complete suffix log probabilities",
+      "Q": "product of local legal softmaxes",
+      "R": "legal greedy"
+    },
+    "ece_bins": 15,
+    "effective_batch": 16,
+    "epochs": 1,
+    "eval_batch_size": 1,
+    "eval_precision": "float32",
+    "eval_tf32": false,
+    "extensions": [],
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0001,
+    "lora": {
+      "bias": "none",
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "r": 8,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "task_type": "CAUSAL_LM"
+    },
+    "max_grad_norm": 1.0,
+    "max_toy_steps": 40,
+    "micro_batch": 1,
+    "model": "Qwen/Qwen3-0.6B",
+    "n_test": 3080,
+    "n_validation": 1000,
+    "optimizer": "AdamW",
+    "precision": "bfloat16",
+    "primary": "H-P minus T-P accuracy",
+    "scheduler": "linear",
+    "sequence_cap": 1024,
+    "split_seed": 2026,
+    "train_measure_updates": 10,
+    "train_options": [
+      9003,
+      3072,
+      1536
+    ],
+    "train_seed": 42,
+    "train_warmup_updates": 3,
+    "warmup_examples": 20,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.0
+  },
+  "device": {
+    "bf16_supported": true,
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.8",
+    "driver": "621.47",
+    "host": "Colinhe06",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "total_MiB": 8187.5,
+    "uuid": "c063690e-f7af-6300-9502-585f799b7eac",
+    "visible": "default"
+  },
+  "evaluation": "FP32 after BF16 failed the fixed 3x77 cache equivalence tolerance; BF16 base tensors cast losslessly. All 8 rows use the same SDPA, batch=1 and 20 training warmups.",
+  "files": {
+    "assets/qwen/LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "assets/qwen/config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "assets/qwen/generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "assets/qwen/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "assets/qwen/model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "assets/qwen/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "assets/qwen/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "assets/qwen/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "checks/R01.json": "79d416e16bafc058911f8fde42867d20085515c32e1d57e0c229ed774fe9e11a",
+    "checks/R02.json": "0c174687f170f3f806a68ee163c03091552b64b590dd02b014da4f92eb28fd4a",
+    "checks/R03.json": "2244cddbf0ee5fb0b28bcd159d6bd82513e8edcd653dc58c6ffd96b77e8d7431",
+    "checks/R04_bfloat16.json": "d81d63c534473de8d24b1543ba8e16d16a9b18f333bf065da26b1f0e8c398b05",
+    "checks/R04_float32.json": "1a11b78fa697d1e4160bf9133464436c2874659a235b5d307498a43ee92e0b7c",
+    "checks/R04_tiny_4.json": "0ed646be738d7d936f49c40327416afb9e6830366f17eb6cc1724e7b0394af5e",
+    "checks/R04_tiny_8.json": "ea85f14ef60a3cd05f3824c6d7ea70ef5226befaa79819d223f8daccb1ef2405",
+    "checks/R06.json": "3cc6e39a7476b87aca3a1780f34b97a169189decbebe941ed5653cb65d3bd57e",
+    "checks/environment_bfloat16.json": "9735b9339aa1d3ef56d9a2fb55773ebe7a5c444e3afb56425dc5761cd50573fe",
+    "checks/environment_float32.json": "d810e4c75d32d797c17fafd677e331485dbddbeb510342c34ecc9f0a4ce6eca7",
+    "checks/environment_speed.json": "0073ad65ba92efb1ac457075d1a77e8a51349d0d965968e063a1f934240e683e",
+    "checks/init.json": "949df21f1ff5fe99fdcc83be9482b3add3ad9c45c05e068a1a56a58733d16758",
+    "checks/memory/S/summary.json": "4e5086d7948829cf62aab7df5778bd7acc53c996d472704d6f6c197790847093",
+    "checks/memory/T/summary.json": "11503bac4d82749e24c26f5afd60ccbaad1b4855042bf0056e5523b9f0cf1f62",
+    "checks/speed/G.jsonl": "ae5a80c7ca269de256348028f0ebdb2d0b51052cb97ff08c90588bc3275f45ae",
+    "checks/speed/H.jsonl": "9083ca56ee5094a5c78789973616f855dc786492da6d66899e0213de9f6a5e47",
+    "checks/speed/P.jsonl": "ae6cc18617e6bfd3601bffd0cd4e32d0b55e9e17a2205e69fac7d3325b12ee50",
+    "checks/speed/S.jsonl": "e938752e3b1cce0b91ccfc8c3f6bd546c17181bf67b596ed52fba627ebf967be",
+    "checks/speed/T.jsonl": "c58488169737ebf0f7d5a7d5762c05ab334a67f6497e5fd5238250ca893e1445",
+    "checks/teacher_forcing.json": "f6c2018c98f6159238db66b1d7cfeedb756ab48759d85e448a432fa4ade2419e",
+    "configs/experiment.json": "662d47cf8177d964744d9bbd610772f75d93acb8b891fbc695a60e64b041b502",
+    "configs/sources.json": "3966461f6831f264be80cf3544ef1db61be0800e17be51da054fb54d2b77747e",
+    "data/example_prompt.txt": "9672e762e0a6413ab325523dadf1eb780f50a09180e7ed8ff373b64cf151d9e5",
+    "data/mapping.json": "ab48d6ea42fb6a46aeece92ed38d1f11c975e7e8787cc237b1c57610339e1cac",
+    "data/pilot_ids.json": "df597bec8d337d4505f309ab245cbe1532a37e777eba0f890d66e9fdee5e9988",
+    "data/raw/train-00000-of-00001.parquet": "8dc89b87a188509c42cce5a086e8f7c1ff4a225bdd9ae3f23e6cdfa5806e363a",
+    "data/selected.jsonl": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+    "data/tokens.json": "b73f1576b725ca8d9aa7c3b4b7433eac04d3a324ec5c98e6a14a200c456b0ead",
+    "data/train.jsonl": "4ff4435b6d11ac20324e436ee0011f331df52ebf1871626141d3a67f4f89d410",
+    "data/validation.jsonl": "21f6e2870990622d677c2d0644ce40848bbb96f38314b470b0c63d31c00589bf",
+    "initial/README.md": "c9931f86992aa7df173bfcdec1c0feb627cfd18ea38788e1c46243802900989f",
+    "initial/adapter_config.json": "36ffa179c97ed1f777d83eeeb9b43e6854b7ff6706fd1c165c0582196a428476",
+    "initial/adapter_model.safetensors": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+    "requirements.txt": "879a7bd44908f290686df967489bebd0a7223fdb091d21d9be892cb639d46c7c",
+    "scripts/check_cv.py": "e4d6faed646254cd544c8a69e3a081c3524a1eba033af5b29a871071f6e51790",
+    "scripts/fetch.py": "06ed949acd540fa977c020ae86a5643625c81127e077e4c72daee78dc59fce2d",
+    "scripts/setup_linux.py": "f6560965bdd59107e2f3d6c479125db0be20848e617e522e896c0bf70c683cbb",
+    "src/__init__.py": "aa8566dc05decbb60efa98fed1ba87bb74eb43651d551dc6d5f758d37eadd2b1",
+    "src/common.py": "50855fd08a5f6e07805db29ffb3b6c254587ffbf8ef330bf99367134b5d0d139",
+    "src/data.py": "ba22ced3eceebcf0ca59d76e13374c11262c3151c9243ca413c5317cc05a714e",
+    "src/evaluation.py": "59ecda0d4e4ddae629fedea94c1b303ee2cb8b7802780ed2df75b347f7408e0b",
+    "src/infer.py": "ea2423be5f60797a9269258c7932bd78925a532e36e8e1248ab3f0290eef78ed",
+    "src/metrics.py": "7c90a1f9ac0b2a13b49ddd770d24e757ee89ee2ca2c78b859b0a9035e48eda24",
+    "src/model.py": "2ff3d358bb9625ebcef1205e23e8e1ae3e27e6128a7559cd97da835170af91c6",
+    "src/pilot.py": "9ce5d576a4f325ac18f4e459a74b6543ef97b7cac15a5fbf56da1a21f6a21134",
+    "src/protocol.py": "d24cfd814127d7625a670d50dc2307edf77cc94e6eb166faa1e17cc8046ff8df",
+    "src/training.py": "5d578945442254079fcbd0008b5f5107823ae1e4d04a31471df707a88e831307",
+    "src/tree.py": "1c405bab8b86e76ec0f80f2fd91fd4ab4a49ecb71e8d3266864148cc505d3745",
+    "tests/__init__.py": "0ae1e71405dffabe8fb1a7ccce25c37642777f011da4988697e79e7446f00f55",
+    "tests/cache.py": "eaf96a5f5a2bf31916be3aad4f7153884329615b6234b577f06761e6de50621b",
+    "tests/checks.py": "e1e58d9fbe8040ab0911486acce6d35bf3359962db7174cdee7f0981e62a7dc5",
+    "tests/numeric.py": "9b6235d2f16a14b7c0975bc04c9daf12c9ccc941dc59524e6174c8be811c0a36",
+    "tests/teacher.py": "288c11e45405258bccfdf8387b9b5ff6fa4843840f670d4b41529b654976869c"
+  },
+  "init_source": "same initial adapter for each independent one-epoch run",
+  "initial_sha256": "059bacb19c152c72d72d454ced7ccce3c9ee32b9b6c65e9cd36ae13c8b5a30fe",
+  "n_test": 3080,
+  "n_train": 9003,
+  "n_validation": 1000,
+  "net_gpu_hours": 6.0,
+  "sources": {
+    "dataset": {
+      "files": {
+        "data/test-00000-of-00001.parquet": {
+          "git": "c10dda963d9d898607571cac650e30b2e01239b7",
+          "sha256": "1f40f777c33f0edfa6c530ff84fe2878db6490838c12d22d036f626948905341",
+          "size": 92409
+        },
+        "data/train-00000-of-00001.parquet": {
+          "git": "1237cc220531f1650b3fda05e977c47627e03636",
+          "sha256": "8dc89b87a188509c42cce5a086e8f7c1ff4a225bdd9ae3f23e6cdfa5806e363a",
+          "size": 293553
+        }
+      },
+      "repo": "PolyAI/banking77",
+      "revision": "1846984189f2bc0ac51c6fc3a600fa9e1714e0c6"
+    },
+    "model": {
+      "files": {
+        "LICENSE": {
+          "git": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+          "sha256": null,
+          "size": 11343
+        },
+        "config.json": {
+          "git": "f5c3703b78ae2a478ae15b247e9f855e0ce2107b",
+          "sha256": null,
+          "size": 726
+        },
+        "generation_config.json": {
+          "git": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+          "sha256": null,
+          "size": 239
+        },
+        "merges.txt": {
+          "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "sha256": null,
+          "size": 1671853
+        },
+        "model.safetensors": {
+          "git": "a0458bbfda764d86cf930900d5f0f933933da9a3",
+          "sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+          "size": 1503300328
+        },
+        "tokenizer.json": {
+          "git": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "size": 11422654
+        },
+        "tokenizer_config.json": {
+          "git": "417d038a63fa3de29cfde265caedae14d1a58d92",
+          "sha256": null,
+          "size": 9732
+        },
+        "vocab.json": {
+          "git": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "sha256": null,
+          "size": 2776833
+        }
+      },
+      "repo": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+    }
+  },
+  "test_data_downloaded": false,
+  "timestamp": "2026-12-20T07:54:49+00:00",
+  "timing": "CUDA synchronized before rendering and after parsing and CPU transfer. No cross-question cache. Diagnostic replay and disk I/O are outside.",
+  "training": "sum over 3 suffix tokens, mean over actual update size incl last, right padding after last supervised position; warmup ceil(5%); decay to zero after last step",
+  "updates": 563
+}
